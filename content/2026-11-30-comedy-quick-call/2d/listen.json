@@ -1,0 +1,86 @@
+{
+ "L0": {
+  "expected": "రమేష్! ఎక్కడికి? జస్ట్ ఫైవ్ మినిట్స్… క్విక్ కాల్!",
+  "heard": "రమేష్ ఎక్కడికి? Just 5 minutes quick call.",
+  "issue": "none",
+  "sim": 0.36,
+  "by": "gemini-3.5-flash"
+ },
+ "L1": {
+  "expected": "సార్… ఫైవ్ మినిట్స్ అంటే… నిజంగా ఫైవే కదా?",
+  "heard": "సర్ 5 minutes అంటే నిజంగా 5ఏ కదా?",
+  "issue": "none",
+  "sim": 0.56,
+  "by": "gemini-3.5-flash"
+ },
+ "L2": {
+  "expected": "ప్రామిస్ రమేష్! స్ట్రిక్ట్‌గా ఫైవ్!",
+  "heard": "Promise రమేష్, strictly 5.",
+  "issue": "none",
+  "sim": 0.2,
+  "by": "gemini-3.5-flash"
+ },
+ "L3": {
+  "expected": "అండ్… వన్ మోర్ స్మాల్ పాయింట్…",
+  "heard": "And one more small point",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash"
+ },
+ "L4": {
+  "expected": "రమేష్… మీ అమ్మ కాల్! ఇది పదో మిస్డ్ కాల్!",
+  "heard": "రమేష్ మీ అమ్మ కాల్, ఇది 10వ missed call.",
+  "issue": "none",
+  "sim": 0.6,
+  "by": "gemini-3.5-flash"
+ },
+ "L5": {
+  "expected": "సార్, ఫైవ్ మినిట్స్ అన్నారు… ఇప్పుడు టూ అవర్స్ అయింది!",
+  "heard": "సార్ 5 minutes అన్నారు. ఇప్పుడు 2 hours అయింది.",
+  "issue": "none",
+  "sim": 0.6,
+  "by": "gemini-3.5-flash"
+ },
+ "L6": {
+  "expected": "రమేష్, టైమ్ కాదు… కమిట్‌మెంట్ ముఖ్యం!",
+  "heard": "రమేష్, time కాదు commitment ముఖ్యం.",
+  "issue": "none",
+  "sim": 0.52,
+  "by": "gemini-3.5-flash"
+ },
+ "L7": {
+  "expected": "అరే! తొమ్మిది అయిందా? ఇంకా ఆఫీస్‌లోనే ఉన్నావా రమేష్?",
+  "heard": "అరే తొమ్మిది అయిందా? ఇంకా ఆఫీస్లోనే ఉన్నావా రమేష్? గో హోమ్! వర్క్ లైఫ్ బ్యాలెన్స్ చాలా ముఖ్యం.",
+  "issue": "none",
+  "sim": 0.71,
+  "by": "gemini-3.5-flash"
+ },
+ "L8": {
+  "expected": "గో హోమ్! వర్క్ లైఫ్ బ్యాలెన్స్… చాలా ముఖ్యం!",
+  "heard": "",
+  "issue": "empty clip",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash"
+ },
+ "L9": {
+  "expected": "బ్యాలెన్సా సార్? మాకు బ్యాంక్ బ్యాలెన్సే లేదు!",
+  "heard": "హాహా balance ఆ sir, మాకు bank balance ఏ లేదు.",
+  "issue": "none",
+  "sim": 0.27,
+  "by": "gemini-3.5-flash"
+ },
+ "L10": {
+  "expected": "మేనేజర్ ఫైవ్ మినిట్స్‌కి… వాచ్ కాదు… క్యాలెండర్ కావాలి!",
+  "heard": "Manager 5 minutes కి watch కాదు, calendar కావాలి.",
+  "issue": "none",
+  "sim": 0.29,
+  "by": "gemini-3.5-flash"
+ },
+ "L11": {
+  "expected": "Quick call అంటే భయపడే colleague ని… tag చేయండి!",
+  "heard": "హాహాహా Quick call అంటే భయపడే colleague ని tag చేయండి.",
+  "issue": "none",
+  "sim": 0.93,
+  "by": "gemini-3.5-flash"
+ }
+}

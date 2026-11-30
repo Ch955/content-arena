@@ -1,0 +1,331 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "రమేష్! ఎక్కడికి? జస్ట్ ఫైవ్ మినిట్స్… క్విక్ కాల్!",
+   "say": "[loudly] రమేష్! [suspiciously] ఎక్కడికి? [sweetly] జస్ట్ ఫైవ్ మినిట్స్… క్విక్ కాల్!",
+   "act": "popping up in the doorway just as Ramesh tiptoes out at 6:59 PM: a loud call, then honey-sweet; stress on ఫైవ్",
+   "beat": "hook",
+   "sfx": [
+    {
+     "cue": "tiptoe",
+     "sound": "sneaky tiptoe pizzicato + clock tick-tock (original synth)",
+     "on": "pre-roll",
+     "at": "before",
+     "level": "low",
+     "dur_s": 1.3
+    },
+    {
+     "cue": "dhoom",
+     "sound": "DHOOM: sub boom + cymbal as the manager pops in",
+     "on": "రమేష్!",
+     "at": "on",
+     "level": "max",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 1.4,
+   "dur_s": 2.877
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్… ఫైవ్ మినిట్స్ అంటే… నిజంగా ఫైవే కదా?",
+   "say": "[nervously] సార్… ఫైవ్ మినిట్స్ అంటే… [suspiciously] నిజంగా ఫైవే కదా?",
+   "act": "frozen mid-tiptoe, nervous, then a suspicious squint; stress on నిజంగా",
+   "beat": "suspicion",
+   "sfx": [],
+   "start_s": 4.727,
+   "dur_s": 2.723
+  },
+  {
+   "who": "manager",
+   "text": "ప్రామిస్ రమేష్! స్ట్రిక్ట్‌గా ఫైవ్!",
+   "say": "[confidently] ప్రామిస్ రమేష్! స్ట్రిక్ట్‌గా ఫైవ్!",
+   "act": "hand on heart, a confident salesman's promise, brisk; stress on ప్రామిస్",
+   "beat": "promise",
+   "sfx": [
+    {
+     "cue": "promise-ding",
+     "sound": "sparkle ding on the hand-on-heart promise",
+     "on": "ప్రామిస్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "follow-pop",
+     "sound": "FOLLOW button pops in (silent follow tap)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.2
+    },
+    {
+     "cue": "follow-tap",
+     "sound": "finger tap + ding",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "time-lapse",
+     "sound": "clock ticks accelerating to a whirr + rising whoosh (7:00 -> 8:15 PM)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.9
+    }
+   ],
+   "start_s": 7.75,
+   "dur_s": 1.598
+  },
+  {
+   "who": "manager",
+   "text": "అండ్… వన్ మోర్ స్మాల్ పాయింట్…",
+   "say": "[slowly] అండ్… వన్ మోర్ [casually] స్మాల్ పాయింట్…",
+   "act": "droning, slow and endless, totally unaware of the time; stress on స్మాల్",
+   "beat": "drone",
+   "sfx": [
+    {
+     "cue": "crickets",
+     "sound": "bored crickets under the drone",
+     "on": "whole line",
+     "at": "under",
+     "level": "low",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 11.648,
+   "dur_s": 2.553
+  },
+  {
+   "who": "suresh",
+   "text": "రమేష్… మీ అమ్మ కాల్! ఇది పదో మిస్డ్ కాల్!",
+   "say": "[whispers] రమేష్… మీ అమ్మ కాల్! [worried] ఇది పదో మిస్డ్ కాల్!",
+   "act": "a loud whisper from the next chair, holding up Ramesh's buzzing phone, worried; stress on పదో",
+   "beat": "missed-call",
+   "sfx": [
+    {
+     "cue": "phone-buzz",
+     "sound": "phone on vibrate + ringtone blip (Amma's call)",
+     "on": "before the line",
+     "at": "before",
+     "level": "mid",
+     "dur_s": 0.9
+    }
+   ],
+   "start_s": 14.751,
+   "dur_s": 2.348
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్, ఫైవ్ మినిట్స్ అన్నారు… ఇప్పుడు టూ అవర్స్ అయింది!",
+   "say": "[frustrated] సార్, ఫైవ్ మినిట్స్ అన్నారు… [exasperated] ఇప్పుడు టూ అవర్స్ అయింది!",
+   "act": "polite but cracking, frustrated; stress on టూ అవర్స్",
+   "beat": "two-hours",
+   "sfx": [
+    {
+     "cue": "buzzer",
+     "sound": "wrong-answer buzzer as 5 MIN flips to 2 HRS",
+     "on": "టూ అవర్స్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    }
+   ],
+   "start_s": 17.649,
+   "dur_s": 2.84
+  },
+  {
+   "who": "manager",
+   "text": "రమేష్, టైమ్ కాదు… కమిట్‌మెంట్ ముఖ్యం!",
+   "say": "[calmly] రమేష్, టైమ్ కాదు… [proudly] కమిట్‌మెంట్ ముఖ్యం!",
+   "act": "a wise guru, calm and preachy, one finger up; stress on కమిట్‌మెంట్",
+   "beat": "commitment",
+   "sfx": [
+    {
+     "cue": "needle-stop",
+     "sound": "music needle-stop",
+     "on": "ముఖ్యం!",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.25
+    },
+    {
+     "cue": "twitch",
+     "sound": "eye-twitch tinks",
+     "on": "after the needle-stop",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.6
+    },
+    {
+     "cue": "clock-dong",
+     "sound": "wall-clock DONG: 9:00 PM",
+     "on": "before L8",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 20.839,
+   "dur_s": 2.148
+  },
+  {
+   "who": "manager",
+   "text": "అరే! తొమ్మిది అయిందా? ఇంకా ఆఫీస్‌లోనే ఉన్నావా రమేష్?",
+   "say": "[surprised] అరే! తొమ్మిది అయిందా? [shocked] ఇంకా ఆఫీస్‌లోనే ఉన్నావా రమేష్?",
+   "act": "glancing at his watch, genuinely surprised, as if Ramesh chose to stay; stress on ఇంకా",
+   "beat": "nine-pm",
+   "sfx": [],
+   "start_s": 24.687,
+   "dur_s": 2.739
+  },
+  {
+   "who": "manager",
+   "text": "గో హోమ్! వర్క్-లైఫ్ బ్యాలెన్స్ చాలా ముఖ్యం!",
+   "say": "[warmly] గో హోమ్! [wisely] వర్క్ లైఫ్ బ్యాలెన్స్… చాలా ముఖ్యం!",
+   "act": "a caring life coach, preachy and sincere, picking up his own bag; stress on బ్యాలెన్స్",
+   "beat": "craziest",
+   "sfx": [
+    {
+     "cue": "FAAAH",
+     "sound": "the series FAAAH (tools/anim2d/sfx/faaah.wav), music cut",
+     "on": "ముఖ్యం!",
+     "at": "after",
+     "level": "max",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 27.726,
+   "dur_s": 2.059
+  },
+  {
+   "who": "suresh",
+   "text": "బ్యాలెన్సా సార్? మాకు బ్యాంక్ బ్యాలెన్సే లేదు!",
+   "say": "[nervous laugh] బ్యాలెన్సా సార్? [sadly] మాకు బ్యాంక్ బ్యాలెన్సే లేదు!",
+   "act": "a nervous laugh, then a sad, honest confession; stress on బ్యాంక్",
+   "beat": "bank-balance",
+   "sfx": [
+    {
+     "cue": "rimshot",
+     "sound": "ba-dum-tss",
+     "on": "లేదు!",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.7
+    }
+   ],
+   "start_s": 31.535,
+   "dur_s": 3.117
+  },
+  {
+   "who": "ramesh",
+   "text": "మేనేజర్ ఫైవ్ మినిట్స్‌కి… వాచ్ కాదు, క్యాలెండర్ కావాలి!",
+   "say": "[deadpan] మేనేజర్ ఫైవ్ మినిట్స్‌కి… [dramatic pause] వాచ్ కాదు… [sarcastically] క్యాలెండర్ కావాలి!",
+   "act": "to the camera, calm and knowing, a slow sweet knife; stress on క్యాలెండర్",
+   "beat": "punch",
+   "sfx": [
+    {
+     "cue": "freeze",
+     "sound": "record scratch + flash pop, FREEZE",
+     "on": "కావాలి!",
+     "at": "after",
+     "level": "max",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "silence",
+     "sound": "all sound out",
+     "on": "freeze",
+     "at": "after",
+     "level": "silence",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "sad-trombone",
+     "sound": "wah-wah-waaah: the manager checks his watch, moustache droops",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.3
+    },
+    {
+     "cue": "comedy-sting",
+     "sound": "tuba bom-bom-ba-BOM (series)",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.0
+    },
+    {
+     "cue": "page-flips",
+     "sound": "calendar pages flipping",
+     "on": "reaction",
+     "at": "after",
+     "level": "low",
+     "dur_s": 0.9
+    },
+    {
+     "cue": "laugh-track",
+     "sound": "in-house Gemini crowd laugh",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.6
+    },
+    {
+     "cue": "card-stamps",
+     "sound": "whoosh + 2 STAMPS on the ending card",
+     "on": "ending card",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 35.701,
+   "dur_s": 3.311
+  },
+  {
+   "who": "gopi",
+   "text": "Quick call అంటే భయపడే colleague ని… tag చేయండి!",
+   "say": "[laughs] Quick call అంటే భయపడే colleague ని… [mischievously] tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say Quick call, colleague and tag clearly",
+   "beat": "cta",
+   "sfx": [
+    {
+     "cue": "bubble-pops",
+     "sound": "comment bubbles pop in",
+     "on": "tag",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "end-sting",
+     "sound": "end-card sting",
+     "on": "end card",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 44.312,
+   "dur_s": 3.881
+  }
+ ],
+ "ending_text": "6:59 PM 'క్విక్ కాల్'... ఎప్పుడూ క్విక్ కాదు! 😂",
+ "visual_plan": [
+  "0-1.4 s: 6:59 PM on the big wall clock; Ramesh tiptoes to the door with his backpack + helmet; text hook '6:59 PM… \"QUICK CALL?\" 😱', title 'జస్ట్ ఫైవ్ మినిట్స్! ⏰'",
+  "L1: the manager pops out of his cabin, DHOOM punch-in; holds up five fingers, honey-sweet",
+  "L2-L3: Ramesh frozen mid-tiptoe, squints; the manager's hand on his heart, sparkles, a '⏱ 5 MIN 🤞' chip",
+  "silent follow tap, then TIME-LAPSE: the clock whirrs 7:00 -> 8:15, the room goes dark, Ramesh trudges back, Suresh yawns, panda eyes grow",
+  "L4: droning at the whiteboard (crickets); L5: Suresh holds up Ramesh's buzzing phone, card 'అమ్మ 📞 10 MISSED CALLS'",
+  "L6: the chip flips to '⏱ 2 HRS 😩' (buzzer); L7: finger up, needle-stop, crash zoom on Ramesh's eye twitch; clock DONG 9:00",
+  "L8: the manager glances at his watch, surprised; L9: arms wide 'work-life balance' -> crash zoom + FAAAH burst behind Ramesh (hands on cheeks)",
+  "L10: Suresh's nervous laugh -> sad; rimshot, Ramesh grins",
+  "L11 punch to camera -> FREEZE -> 0.3 s silence -> reaction: the manager checks his watch, a calendar flips DAY 1->30, moustache droops; Suresh giggles",
+  "ending card: 2 stamps (3 s) -> Gopi badge + 'QUICK CALL అంటే భయపడే COLLEAGUE ని TAG చేయండి! 👇' + comment bubbles -> end card"
+ ]
+}
