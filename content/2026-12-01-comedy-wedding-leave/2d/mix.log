@@ -1,0 +1,32 @@
+voice phone-band 50 ms RMS p90 (pre-master): -20.8 dBFS
+pre: I=-17.4 LUFS TP=0.6 dBTP | gain +2.4 dB | final: I=-16.9 LUFS TP=-3.5 dBTP LRA=5.5 | max limiter GR -8.4 dB
+    1.85  low   -22.6  hopeful harp gliss (the wedding card)
+    4.42  max    -4.8  DHOOM (త్రీ డేస్?!)
+    5.44  mid   -15.4  RELEASE WEEK chip whoosh + ding
+    8.43  mid   -16.1  quiz ding (APPLIED 90 DAYS AGO)
+   12.56  high   -9.1  needle-stop (పోస్ట్‌పోన్ చేయొచ్చుగా?)
+   12.78  mid   -13.4  eye-twitch tinks
+   16.29  high   -3.9  glass BOINNG (స్ప్రింట్ ప్లాన్‌లో?)
+   16.76  mid   -18.6  Suresh's gulp
+   18.47  high   -4.1  APPROVED stamp (అప్రూవ్డ్!)
+   18.86  mid   -15.0  ta-daa (Ramesh celebrates)
+   19.23  mid   -17.4  follow pop
+   19.76  mid   -15.4  follow tap + ding
+   21.23  mid   -13.4  laptop toss whoosh
+   21.59  high   -3.8  laptop THUD into Ramesh's arms
+   22.92  mid   -13.2  wrong-answer buzzer (10 AM STANDUP)
+   25.21  low   -11.5  clock tick-tock (ముహూర్తం 10:30)
+   27.45  mid    -6.2  chip flip 10:30 -> 11:00
+   28.32  max    -3.5  FAAAH (ముహూర్తం ఎలెవెన్‌కి!)
+   32.23  high   -5.6  rimshot ba-dum-tss (పెళ్ళికొడుకుని స్టాండప్‌కి?)
+   35.79  max    -3.6  FREEZE: record scratch + flash pop
+   36.56  mid   -15.4  notification ping (the invite: JOIN ONLINE)
+   37.06  high  -11.6  sad trombone wah-wah-waaah (lunch: screenshot only)
+   37.26  high   -6.7  comedy sting: tuba bom-bom-ba-BOM (series)
+   37.11  high   -9.4  laugh track (reaction)
+   38.21  high   -3.6  ending card: whoosh + 2 STAMPS
+   42.96  mid   -16.3  comment-bubble pops
+   43.73  mid   -15.3  end-card sting
+voice peaks: [-6.6, -6.6, -6.6, -6.6, -6.6, -6.6, -6.6, -6.6, -6.6, -6.6, -6.6, -6.6] | bed under voice -22.6 open -13.6
+silence 0.3 s, max 0.0
+mix ok 45.53

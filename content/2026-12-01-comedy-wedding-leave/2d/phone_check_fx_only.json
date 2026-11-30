@@ -1,0 +1,282 @@
+{
+ "full": {
+  "voice_p90": -12.9,
+  "hits": {
+   "hopeful harp gliss (the wedding card)": {
+    "level": "low",
+    "t": 1.85,
+    "vs_voice_p90_db": -16.6
+   },
+   "DHOOM (త్రీ డేస్?!)": {
+    "level": "max",
+    "t": 4.42,
+    "vs_voice_p90_db": 9.1
+   },
+   "RELEASE WEEK chip whoosh + ding": {
+    "level": "mid",
+    "t": 5.44,
+    "vs_voice_p90_db": -7.6
+   },
+   "quiz ding (APPLIED 90 DAYS AGO)": {
+    "level": "mid",
+    "t": 8.43,
+    "vs_voice_p90_db": -7.6
+   },
+   "needle-stop (పోస్ట్‌పోన్ చేయొచ్చుగా?)": {
+    "level": "high",
+    "t": 12.56,
+    "vs_voice_p90_db": -1.1
+   },
+   "eye-twitch tinks": {
+    "level": "mid",
+    "t": 12.78,
+    "vs_voice_p90_db": -7.5
+   },
+   "glass BOINNG (స్ప్రింట్ ప్లాన్‌లో?)": {
+    "level": "high",
+    "t": 16.29,
+    "vs_voice_p90_db": 1.5
+   },
+   "Suresh's gulp": {
+    "level": "mid",
+    "t": 16.76,
+    "vs_voice_p90_db": -6.1
+   },
+   "APPROVED stamp (అప్రూవ్డ్!)": {
+    "level": "high",
+    "t": 18.47,
+    "vs_voice_p90_db": -1.4
+   },
+   "ta-daa (Ramesh celebrates)": {
+    "level": "mid",
+    "t": 18.86,
+    "vs_voice_p90_db": -5.2
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 19.23,
+    "vs_voice_p90_db": -5.2
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 19.76,
+    "vs_voice_p90_db": -7.5
+   },
+   "laptop toss whoosh": {
+    "level": "mid",
+    "t": 21.23,
+    "vs_voice_p90_db": -7.5
+   },
+   "laptop THUD into Ramesh's arms": {
+    "level": "high",
+    "t": 21.59,
+    "vs_voice_p90_db": 2.2
+   },
+   "wrong-answer buzzer (10 AM STANDUP)": {
+    "level": "mid",
+    "t": 22.92,
+    "vs_voice_p90_db": 1.4
+   },
+   "clock tick-tock (ముహూర్తం 10:30)": {
+    "level": "low",
+    "t": 25.21,
+    "vs_voice_p90_db": -16.6
+   },
+   "chip flip 10:30 -> 11:00": {
+    "level": "mid",
+    "t": 27.45,
+    "vs_voice_p90_db": -7.4
+   },
+   "FAAAH (ముహూర్తం ఎలెవెన్‌కి!)": {
+    "level": "max",
+    "t": 28.32,
+    "vs_voice_p90_db": 4.7
+   },
+   "rimshot ba-dum-tss (పెళ్ళికొడుకుని స్టాండప్‌కి?)": {
+    "level": "high",
+    "t": 32.23,
+    "vs_voice_p90_db": -1.2
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 35.79,
+    "vs_voice_p90_db": 4.0
+   },
+   "notification ping (the invite: JOIN ONLINE)": {
+    "level": "mid",
+    "t": 36.56,
+    "vs_voice_p90_db": -7.2
+   },
+   "sad trombone wah-wah-waaah (lunch: screenshot only)": {
+    "level": "high",
+    "t": 37.06,
+    "vs_voice_p90_db": 4.3
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 37.26,
+    "vs_voice_p90_db": 4.3
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 37.11,
+    "vs_voice_p90_db": 4.2
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 38.21,
+    "vs_voice_p90_db": 0.3
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 42.96,
+    "vs_voice_p90_db": -7.4
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 43.73,
+    "vs_voice_p90_db": -7.5
+   }
+  }
+ },
+ "phone>250Hz": {
+  "voice_p90": -15.5,
+  "hits": {
+   "hopeful harp gliss (the wedding card)": {
+    "level": "low",
+    "t": 1.85,
+    "vs_voice_p90_db": -13.9
+   },
+   "DHOOM (త్రీ డేస్?!)": {
+    "level": "max",
+    "t": 4.42,
+    "vs_voice_p90_db": 6.2
+   },
+   "RELEASE WEEK chip whoosh + ding": {
+    "level": "mid",
+    "t": 5.44,
+    "vs_voice_p90_db": -4.9
+   },
+   "quiz ding (APPLIED 90 DAYS AGO)": {
+    "level": "mid",
+    "t": 8.43,
+    "vs_voice_p90_db": -4.9
+   },
+   "needle-stop (పోస్ట్‌పోన్ చేయొచ్చుగా?)": {
+    "level": "high",
+    "t": 12.56,
+    "vs_voice_p90_db": 1.4
+   },
+   "eye-twitch tinks": {
+    "level": "mid",
+    "t": 12.78,
+    "vs_voice_p90_db": -4.9
+   },
+   "glass BOINNG (స్ప్రింట్ ప్లాన్‌లో?)": {
+    "level": "high",
+    "t": 16.29,
+    "vs_voice_p90_db": 1.5
+   },
+   "Suresh's gulp": {
+    "level": "mid",
+    "t": 16.76,
+    "vs_voice_p90_db": -4.9
+   },
+   "APPROVED stamp (అప్రూవ్డ్!)": {
+    "level": "high",
+    "t": 18.47,
+    "vs_voice_p90_db": 0.3
+   },
+   "ta-daa (Ramesh celebrates)": {
+    "level": "mid",
+    "t": 18.86,
+    "vs_voice_p90_db": -2.7
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 19.23,
+    "vs_voice_p90_db": -2.7
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 19.76,
+    "vs_voice_p90_db": -4.9
+   },
+   "laptop toss whoosh": {
+    "level": "mid",
+    "t": 21.23,
+    "vs_voice_p90_db": -4.9
+   },
+   "laptop THUD into Ramesh's arms": {
+    "level": "high",
+    "t": 21.59,
+    "vs_voice_p90_db": -0.2
+   },
+   "wrong-answer buzzer (10 AM STANDUP)": {
+    "level": "mid",
+    "t": 22.92,
+    "vs_voice_p90_db": -4.9
+   },
+   "clock tick-tock (ముహూర్తం 10:30)": {
+    "level": "low",
+    "t": 25.21,
+    "vs_voice_p90_db": -14.0
+   },
+   "chip flip 10:30 -> 11:00": {
+    "level": "mid",
+    "t": 27.45,
+    "vs_voice_p90_db": -4.7
+   },
+   "FAAAH (ముహూర్తం ఎలెవెన్‌కి!)": {
+    "level": "max",
+    "t": 28.32,
+    "vs_voice_p90_db": 6.5
+   },
+   "rimshot ba-dum-tss (పెళ్ళికొడుకుని స్టాండప్‌కి?)": {
+    "level": "high",
+    "t": 32.23,
+    "vs_voice_p90_db": 1.4
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 35.79,
+    "vs_voice_p90_db": 6.5
+   },
+   "notification ping (the invite: JOIN ONLINE)": {
+    "level": "mid",
+    "t": 36.56,
+    "vs_voice_p90_db": -4.9
+   },
+   "sad trombone wah-wah-waaah (lunch: screenshot only)": {
+    "level": "high",
+    "t": 37.06,
+    "vs_voice_p90_db": 4.2
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 37.26,
+    "vs_voice_p90_db": 4.2
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 37.11,
+    "vs_voice_p90_db": 3.8
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 38.21,
+    "vs_voice_p90_db": 0.6
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 42.96,
+    "vs_voice_p90_db": -4.9
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 43.73,
+    "vs_voice_p90_db": -4.9
+   }
+  }
+ }
+}
