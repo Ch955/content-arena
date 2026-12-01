@@ -1,0 +1,282 @@
+{
+ "full": {
+  "voice_p90": -13.4,
+  "hits": {
+   "file stack THWUMP on the table": {
+    "level": "high",
+    "t": 1.07,
+    "vs_voice_p90_db": 1.8
+   },
+   "ta-daa + sparkle (SUPER STAR)": {
+    "level": "mid",
+    "t": 3.43,
+    "vs_voice_p90_db": -6.9
+   },
+   "STAMP: MEETS EXPECTATIONS": {
+    "level": "high",
+    "t": 6.32,
+    "vs_voice_p90_db": -0.4
+   },
+   "needle-stop (మీట్స్ ఎక్స్‌పెక్టేషన్స్!)": {
+    "level": "high",
+    "t": 7.97,
+    "vs_voice_p90_db": -0.7
+   },
+   "eye-twitch tinks": {
+    "level": "mid",
+    "t": 8.19,
+    "vs_voice_p90_db": -7.0
+   },
+   "quiz ding (5 PROJECTS · SOLO)": {
+    "level": "mid",
+    "t": 9.96,
+    "vs_voice_p90_db": -7.0
+   },
+   "crickets (అదే కదా మా ఎక్స్‌పెక్టేషన్!)": {
+    "level": "mid",
+    "t": 14.1,
+    "vs_voice_p90_db": -7.1
+   },
+   "glass BOINNG (టూ మచ్ వర్క్!)": {
+    "level": "high",
+    "t": 17.77,
+    "vs_voice_p90_db": 2.7
+   },
+   "Suresh's gulp": {
+    "level": "mid",
+    "t": 18.25,
+    "vs_voice_p90_db": -5.6
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 18.46,
+    "vs_voice_p90_db": -6.9
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 18.95,
+    "vs_voice_p90_db": -7.0
+   },
+   "party poppers (HIKE: 2%)": {
+    "level": "mid",
+    "t": 21.65,
+    "vs_voice_p90_db": -6.4
+   },
+   "DHOOM (ట్వో పర్సెంట్?!)": {
+    "level": "max",
+    "t": 22.67,
+    "vs_voice_p90_db": 9.8
+   },
+   "wrong-answer buzzer (RENT +10%)": {
+    "level": "mid",
+    "t": 24.25,
+    "vs_voice_p90_db": 1.9
+   },
+   "shift chip whoosh + ding": {
+    "level": "mid",
+    "t": 26.47,
+    "vs_voice_p90_db": -7.0
+   },
+   "chip flip: RENT down, WORK up": {
+    "level": "mid",
+    "t": 28.13,
+    "vs_voice_p90_db": -7.0
+   },
+   "FAAAH (పని ఎక్కువ!)": {
+    "level": "max",
+    "t": 29.75,
+    "vs_voice_p90_db": 5.4
+   },
+   "rimshot ba-dum-tss (ఆఫీస్‌లోనే బెడ్?)": {
+    "level": "high",
+    "t": 33.68,
+    "vs_voice_p90_db": -0.7
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 38.11,
+    "vs_voice_p90_db": 5.5
+   },
+   "files slide over to the manager (whoosh + thump)": {
+    "level": "mid",
+    "t": 38.95,
+    "vs_voice_p90_db": 4.0
+   },
+   "notification ping (NEXT YEAR PLAN card)": {
+    "level": "mid",
+    "t": 39.13,
+    "vs_voice_p90_db": -5.5
+   },
+   "sad trombone wah-wah-waaah (the moustache droops)": {
+    "level": "high",
+    "t": 39.58,
+    "vs_voice_p90_db": 4.7
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 39.88,
+    "vs_voice_p90_db": 4.7
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 39.68,
+    "vs_voice_p90_db": 4.7
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 40.83,
+    "vs_voice_p90_db": 1.5
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 45.95,
+    "vs_voice_p90_db": -5.1
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 46.15,
+    "vs_voice_p90_db": -5.5
+   }
+  }
+ },
+ "phone>250Hz": {
+  "voice_p90": -15.3,
+  "hits": {
+   "file stack THWUMP on the table": {
+    "level": "high",
+    "t": 1.07,
+    "vs_voice_p90_db": -0.6
+   },
+   "ta-daa + sparkle (SUPER STAR)": {
+    "level": "mid",
+    "t": 3.43,
+    "vs_voice_p90_db": -5.1
+   },
+   "STAMP: MEETS EXPECTATIONS": {
+    "level": "high",
+    "t": 6.32,
+    "vs_voice_p90_db": 1.0
+   },
+   "needle-stop (మీట్స్ ఎక్స్‌పెక్టేషన్స్!)": {
+    "level": "high",
+    "t": 7.97,
+    "vs_voice_p90_db": 1.3
+   },
+   "eye-twitch tinks": {
+    "level": "mid",
+    "t": 8.19,
+    "vs_voice_p90_db": -5.0
+   },
+   "quiz ding (5 PROJECTS · SOLO)": {
+    "level": "mid",
+    "t": 9.96,
+    "vs_voice_p90_db": -5.1
+   },
+   "crickets (అదే కదా మా ఎక్స్‌పెక్టేషన్!)": {
+    "level": "mid",
+    "t": 14.1,
+    "vs_voice_p90_db": -5.1
+   },
+   "glass BOINNG (టూ మచ్ వర్క్!)": {
+    "level": "high",
+    "t": 17.77,
+    "vs_voice_p90_db": 2.1
+   },
+   "Suresh's gulp": {
+    "level": "mid",
+    "t": 18.25,
+    "vs_voice_p90_db": -5.0
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 18.46,
+    "vs_voice_p90_db": -5.0
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 18.95,
+    "vs_voice_p90_db": -5.0
+   },
+   "party poppers (HIKE: 2%)": {
+    "level": "mid",
+    "t": 21.65,
+    "vs_voice_p90_db": -5.1
+   },
+   "DHOOM (ట్వో పర్సెంట్?!)": {
+    "level": "max",
+    "t": 22.67,
+    "vs_voice_p90_db": 6.0
+   },
+   "wrong-answer buzzer (RENT +10%)": {
+    "level": "mid",
+    "t": 24.25,
+    "vs_voice_p90_db": -5.1
+   },
+   "shift chip whoosh + ding": {
+    "level": "mid",
+    "t": 26.47,
+    "vs_voice_p90_db": -5.1
+   },
+   "chip flip: RENT down, WORK up": {
+    "level": "mid",
+    "t": 28.13,
+    "vs_voice_p90_db": -5.1
+   },
+   "FAAAH (పని ఎక్కువ!)": {
+    "level": "max",
+    "t": 29.75,
+    "vs_voice_p90_db": 6.3
+   },
+   "rimshot ba-dum-tss (ఆఫీస్‌లోనే బెడ్?)": {
+    "level": "high",
+    "t": 33.68,
+    "vs_voice_p90_db": 1.3
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 38.11,
+    "vs_voice_p90_db": 6.7
+   },
+   "files slide over to the manager (whoosh + thump)": {
+    "level": "mid",
+    "t": 38.95,
+    "vs_voice_p90_db": 2.2
+   },
+   "notification ping (NEXT YEAR PLAN card)": {
+    "level": "mid",
+    "t": 39.13,
+    "vs_voice_p90_db": -3.8
+   },
+   "sad trombone wah-wah-waaah (the moustache droops)": {
+    "level": "high",
+    "t": 39.58,
+    "vs_voice_p90_db": 3.7
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 39.88,
+    "vs_voice_p90_db": 3.7
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 39.68,
+    "vs_voice_p90_db": 3.7
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 40.83,
+    "vs_voice_p90_db": 0.8
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 45.95,
+    "vs_voice_p90_db": -3.3
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 46.15,
+    "vs_voice_p90_db": -3.7
+   }
+  }
+ }
+}

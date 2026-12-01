@@ -1,0 +1,357 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "రమేష్! నువ్వే మన టీమ్ సూపర్ స్టార్!",
+   "say": "[grandly] రమేష్! [warmly] నువ్వే మన టీమ్ సూపర్ స్టార్!",
+   "act": "grand and warm, arms wide, like announcing an award; stress on సూపర్ స్టార్",
+   "beat": "star",
+   "sfx": [
+    {
+     "cue": "thwump",
+     "sound": "the file stack THWUMPs on the table (intro, before the line)",
+     "on": "intro",
+     "at": "before",
+     "level": "high",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "tada",
+     "sound": "ta-daa + sparkle, '⭐ SUPER STAR ⭐' chip",
+     "on": "సూపర్ స్టార్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.6
+    }
+   ],
+   "start_s": 1.4,
+   "dur_s": 2.717
+  },
+  {
+   "who": "manager",
+   "text": "అందుకే... నీ రేటింగ్... మీట్స్ ఎక్స్‌పెక్టేషన్స్!",
+   "say": "[sweetly] అందుకే… నీ రేటింగ్… [proudly] మీట్స్ ఎక్స్‌పెక్టేషన్స్!",
+   "act": "sweet and proud, opening the appraisal envelope slowly, as if it were great news; stress on మీట్స్",
+   "beat": "hook",
+   "sfx": [
+    {
+     "cue": "stamp",
+     "sound": "STAMP + sparkle: '⭐⭐⭐ MEETS EXPECTATIONS'",
+     "on": "మీట్స్ ఎక్స్‌పెక్టేషన్స్",
+     "at": "on",
+     "level": "high",
+     "dur_s": 0.6
+    },
+    {
+     "cue": "needle-stop",
+     "sound": "music needle-stop",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.22
+    },
+    {
+     "cue": "twitch",
+     "sound": "eye-twitch tinks (Ramesh's crash zoom)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.6
+    }
+   ],
+   "start_s": 4.567,
+   "dur_s": 3.32
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్! ఫైవ్ ప్రాజెక్ట్స్ ఒక్కడినే చేశాను!",
+   "say": "[shocked] సార్! [pleading] ఫైవ్ ప్రాజెక్ట్స్… ఒక్కడినే చేశాను!",
+   "act": "shocked and pleading, pointing at his tall stack of files; stress on ఫైవ్ and ఒక్కడినే",
+   "beat": "five",
+   "sfx": [
+    {
+     "cue": "five-ding",
+     "sound": "quiz ding, '📁 5 PROJECTS · SOLO 💪' chip",
+     "on": "ఫైవ్ ప్రాజెక్ట్స్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    }
+   ],
+   "start_s": 9.336,
+   "dur_s": 2.304
+  },
+  {
+   "who": "manager",
+   "text": "అవును... అదే కదా మా ఎక్స్‌పెక్టేషన్!",
+   "say": "[calmly] అవును… [smugly] అదే కదా మా ఎక్స్‌పెక్టేషన్!",
+   "act": "calm and smug, sipping his tea, as if it were obvious; stress on అదే",
+   "beat": "expectation",
+   "sfx": [
+    {
+     "cue": "crickets",
+     "sound": "crickets + Ramesh's blank stare",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 12.041,
+   "dur_s": 1.929
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... ఇంప్రూవ్‌మెంట్‌లో 'టూ మచ్ వర్క్' అని రాశారు!",
+   "say": "[whispers] సార్… [innocently] ఇంప్రూవ్‌మెంట్‌లో టూ మచ్ వర్క్ అని రాశారు!",
+   "act": "an innocent, nervous whisper, reading from the appraisal form over Ramesh's shoulder; stress on టూ మచ్ వర్క్",
+   "beat": "too-much-work",
+   "sfx": [
+    {
+     "cue": "boing",
+     "sound": "glass BOINNG + the manager's glare ('📝 IMPROVE: TOO MUCH WORK' chip on the line)",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.75
+    },
+    {
+     "cue": "gulp",
+     "sound": "Suresh's gulp",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "follow",
+     "sound": "silent follow tap (pop + tap ding)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.5
+    }
+   ],
+   "start_s": 15.269,
+   "dur_s": 2.426
+  },
+  {
+   "who": "manager",
+   "text": "డోంట్ వర్రీ! హైక్ కూడా ఇచ్చా... ట్వో పర్సెంట్!",
+   "say": "[generously] డోంట్ వర్రీ! హైక్ కూడా ఇచ్చా… [proudly] ట్వో పర్సెంట్!",
+   "act": "generous and grand, like a king giving a gift, then proudly naming a tiny number; stress on ట్వో",
+   "beat": "hike",
+   "sfx": [
+    {
+     "cue": "poppers",
+     "sound": "tiny party poppers, '📈 HIKE: 2% 🎉' chip",
+     "on": "ట్వో పర్సెంట్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    }
+   ],
+   "start_s": 19.695,
+   "dur_s": 2.658
+  },
+  {
+   "who": "ramesh",
+   "text": "ట్వో పర్సెంట్?! సార్, మా రెంటే టెన్ పర్సెంట్ పెరిగింది!",
+   "say": "[shocked] ట్వో పర్సెంట్?! [desperately] సార్, మా రెంటే టెన్ పర్సెంట్ పెరిగింది!",
+   "act": "explodes in disbelief, then a desperate complaint; stress on ట్వో and రెంటే",
+   "beat": "rent",
+   "sfx": [
+    {
+     "cue": "dhoom",
+     "sound": "DHOOM: sub boom + cymbal + crack as Ramesh explodes",
+     "on": "ట్వో పర్సెంట్?!",
+     "at": "on",
+     "level": "max",
+     "dur_s": 1.0
+    },
+    {
+     "cue": "buzzer",
+     "sound": "wrong-answer buzzer, '🏠 RENT: +10% 📈' chip",
+     "on": "మా రెంటే",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.45
+    }
+   ],
+   "start_s": 22.703,
+   "dur_s": 3.166
+  },
+  {
+   "who": "manager",
+   "text": "అయితే ఆఫీస్ పక్కకే షిఫ్ట్ అయిపో... రెంట్ తక్కువ, పని ఎక్కువ!",
+   "say": "[helpfully] అయితే ఆఫీస్ పక్కకే షిఫ్ట్ అయిపో… [cheerfully] రెంట్ తక్కువ, పని ఎక్కువ!",
+   "act": "calm and practical, solving it like a simple problem, then cheerful; stress on పని ఎక్కువ",
+   "beat": "shift",
+   "sfx": [
+    {
+     "cue": "shift",
+     "sound": "whoosh + ding, '🏢 OFFICE · 🏠 NEXT DOOR' chip",
+     "on": "షిఫ్ట్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "flip",
+     "sound": "chip flips to 'RENT ⬇️ · WORK ⬆️⬆️ 🤯'",
+     "on": "పని ఎక్కువ",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "faaah",
+     "sound": "FAAAH (tools/anim2d/sfx/faaah.wav) + crash zoom on Ramesh",
+     "on": "after the line",
+     "at": "after",
+     "level": "max",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 26.269,
+   "dur_s": 3.361
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... ఆఫీస్‌లోనే బెడ్ వేయించనా? రెంట్ జీరో!",
+   "say": "[eagerly] సార్… ఆఫీస్‌లోనే బెడ్ వేయించనా? [helpfully] రెంట్ జీరో!",
+   "act": "eager and over-helpful, already writing it on his notepad; stress on బెడ్ and జీరో",
+   "beat": "office-bed",
+   "sfx": [
+    {
+     "cue": "rimshot",
+     "sound": "ba-dum-tss ('🛏️ OFFICE BED · RENT ₹0' chip on the line)",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.7
+    }
+   ],
+   "start_s": 31.38,
+   "dur_s": 2.217
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... నెక్స్ట్ ఇయర్ నా పని కూడా... మీట్స్ ఎక్స్‌పెక్టేషన్సే!",
+   "say": "[deadpan] సార్… నెక్స్ట్ ఇయర్ నా పని కూడా… [dramatic pause] [sarcastically] మీట్స్ ఎక్స్‌పెక్టేషన్సే!",
+   "act": "to the camera, calm and knowing, a slow sweet knife; stress on నా పని and మీట్స్",
+   "beat": "punch",
+   "sfx": [
+    {
+     "cue": "freeze",
+     "sound": "record scratch + flash pop, FREEZE",
+     "on": "after the line",
+     "at": "after",
+     "level": "max",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "silence",
+     "sound": "0.3 s total silence",
+     "on": "after the freeze",
+     "at": "after",
+     "level": "low",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "slide",
+     "sound": "whoosh + thump: Ramesh slides four files over to the manager",
+     "on": "reaction",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.8
+    },
+    {
+     "cue": "ping",
+     "sound": "notification ping: the 'NEXT YEAR PLAN' card",
+     "on": "reaction",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "trombone",
+     "sound": "sad trombone (the moustache droops)",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    },
+    {
+     "cue": "sting",
+     "sound": "tuba bom-bom-ba-BOM (series sting)",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.3
+    },
+    {
+     "cue": "laugh",
+     "sound": "in-house crowd laugh",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.9
+    },
+    {
+     "cue": "stamps",
+     "sound": "ending card: whoosh + 2 stamps",
+     "on": "ending card",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 34.797,
+   "dur_s": 3.229
+  },
+  {
+   "who": "gopi",
+   "text": "మీ రేటింగ్ ఏంటి? Colleague ని tag చేయండి!",
+   "say": "[laughs] మీ రేటింగ్ ఏంటి? [mischievously] Colleague ని tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say Colleague and tag clearly",
+   "beat": "cta",
+   "sfx": [
+    {
+     "cue": "bubbles",
+     "sound": "comment-bubble pops",
+     "on": "tag",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "end-sting",
+     "sound": "end-card sting",
+     "on": "end",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 43.826,
+   "dur_s": 2.624
+  }
+ ],
+ "ending_text": "రేటింగ్ ఎంతో... పని కూడా అంతే! 😎📉",
+ "visual_plan": [
+  "0-1.4 s: Ramesh walks in carrying a tall stack of five coloured project files and THUDs it on the meeting table; the manager sips tea, the appraisal letter in his hand; text hook '5 PROJECTS… \"RATING?!\" 😱', title 'అప్రైజల్ రేటింగ్! ⭐'",
+  "L1: the manager, arms wide: 'super star!' — '⭐ SUPER STAR ⭐' chip, sparkles, Ramesh laughs and hops",
+  "L2: the manager reads the letter sweetly; the '⭐⭐⭐ MEETS EXPECTATIONS' stamp slams down; needle-stop, crash zoom on Ramesh's eye twitch; the letter passes to Ramesh",
+  "L3: Ramesh points at his stack: '📁 5 PROJECTS · SOLO 💪' + ding",
+  "L4: the manager's smug sip, then an open palm; crickets, Ramesh's blank stare (a cricket hops by)",
+  "L5: Suresh leans in and reads the form: '📝 IMPROVE: \"TOO MUCH WORK\" 🙃'; BOING, the manager glares, Suresh gulps; silent follow tap",
+  "L6: the manager, grand: '📈 HIKE: 2% 🎉' (tiny party poppers); Ramesh's face goes blank",
+  "L7: DHOOM punch-in on Ramesh, arms up: 'two percent?!'; '🏠 RENT: +10% 📈' + buzzer, he drops the letter on the table",
+  "L8: the manager, finger up: '🏢 OFFICE · 🏠 NEXT DOOR' flips to 'RENT ⬇️ · WORK ⬆️⬆️ 🤯' -> FAAAH: crash zoom, Ramesh's hands to his cheeks, red burst",
+  "L9: Suresh, eager, writing it down: '🛏️ OFFICE BED · RENT ₹0'; rimshot, Ramesh's dead eyes, the manager nods along",
+  "L10 PUNCH to camera, a hand on his stack -> FREEZE -> 0.3 s silence -> reaction: Ramesh slides four files over to the manager; card '📋 NEXT YEAR PLAN · రమేష్: 1 ప్రాజెక్ట్ 😎 · 4 PROJECTS → MANAGER 📁 · 🕕 6 PM కి లాగౌట్!'; the manager's tea trembles, moustache droops",
+  "ending card (2 stamps): 'రేటింగ్ ఎంతో...' / 'పని కూడా అంతే! 😎📉'",
+  "L11 Gopi badge + tag prompt + comment bubbles; end card 'SERIES: OFFICE POLITICS · EP 8' + follow/subscribe"
+ ]
+}

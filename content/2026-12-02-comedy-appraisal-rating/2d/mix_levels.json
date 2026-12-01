@@ -1,0 +1,286 @@
+{
+ "integrated_lufs": -17.1,
+ "true_peak_dbtp": -3.5,
+ "lra": 6.9,
+ "master_gain_db": 2.6,
+ "max_gr_db": -8.54,
+ "cues": [
+  {
+   "cue": "file stack THWUMP on the table",
+   "level": "high",
+   "t": 1.07,
+   "dur": 0.5,
+   "cue_peak_dbfs": -4.1,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "ta-daa + sparkle (SUPER STAR)",
+   "level": "mid",
+   "t": 3.43,
+   "dur": 0.6,
+   "cue_peak_dbfs": -14.6,
+   "mix_peak_in_window_dbfs": -5.7
+  },
+  {
+   "cue": "STAMP: MEETS EXPECTATIONS",
+   "level": "high",
+   "t": 6.32,
+   "dur": 0.7,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "needle-stop (మీట్స్ ఎక్స్‌పెక్టేషన్స్!)",
+   "level": "high",
+   "t": 7.97,
+   "dur": 0.22,
+   "cue_peak_dbfs": -8.6,
+   "mix_peak_in_window_dbfs": -8.5
+  },
+  {
+   "cue": "eye-twitch tinks",
+   "level": "mid",
+   "t": 8.19,
+   "dur": 0.8,
+   "cue_peak_dbfs": -13.4,
+   "mix_peak_in_window_dbfs": -13.0
+  },
+  {
+   "cue": "quiz ding (5 PROJECTS · SOLO)",
+   "level": "mid",
+   "t": 9.96,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.1,
+   "mix_peak_in_window_dbfs": -5.8
+  },
+  {
+   "cue": "crickets (అదే కదా మా ఎక్స్‌పెక్టేషన్!)",
+   "level": "mid",
+   "t": 14.1,
+   "dur": 1.0,
+   "cue_peak_dbfs": -17.2,
+   "mix_peak_in_window_dbfs": -16.0
+  },
+  {
+   "cue": "glass BOINNG (టూ మచ్ వర్క్!)",
+   "level": "high",
+   "t": 17.77,
+   "dur": 0.75,
+   "cue_peak_dbfs": -4.8,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "Suresh's gulp",
+   "level": "mid",
+   "t": 18.25,
+   "dur": 0.3,
+   "cue_peak_dbfs": -18.6,
+   "mix_peak_in_window_dbfs": -12.9
+  },
+  {
+   "cue": "follow pop",
+   "level": "mid",
+   "t": 18.46,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.4,
+   "mix_peak_in_window_dbfs": -12.9
+  },
+  {
+   "cue": "follow tap + ding",
+   "level": "mid",
+   "t": 18.95,
+   "dur": 0.5,
+   "cue_peak_dbfs": -14.6,
+   "mix_peak_in_window_dbfs": -12.6
+  },
+  {
+   "cue": "party poppers (HIKE: 2%)",
+   "level": "mid",
+   "t": 21.65,
+   "dur": 0.5,
+   "cue_peak_dbfs": -6.8,
+   "mix_peak_in_window_dbfs": -6.4
+  },
+  {
+   "cue": "DHOOM (ట్వో పర్సెంట్?!)",
+   "level": "max",
+   "t": 22.67,
+   "dur": 1.1,
+   "cue_peak_dbfs": -4.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "wrong-answer buzzer (RENT +10%)",
+   "level": "mid",
+   "t": 24.25,
+   "dur": 0.45,
+   "cue_peak_dbfs": -13.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "shift chip whoosh + ding",
+   "level": "mid",
+   "t": 26.47,
+   "dur": 0.55,
+   "cue_peak_dbfs": -15.0,
+   "mix_peak_in_window_dbfs": -8.7
+  },
+  {
+   "cue": "chip flip: RENT down, WORK up",
+   "level": "mid",
+   "t": 28.13,
+   "dur": 0.4,
+   "cue_peak_dbfs": -6.1,
+   "mix_peak_in_window_dbfs": -3.9
+  },
+  {
+   "cue": "FAAAH (పని ఎక్కువ!)",
+   "level": "max",
+   "t": 29.75,
+   "dur": 1.2,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "rimshot ba-dum-tss (ఆఫీస్‌లోనే బెడ్?)",
+   "level": "high",
+   "t": 33.68,
+   "dur": 0.75,
+   "cue_peak_dbfs": -4.0,
+   "mix_peak_in_window_dbfs": -4.6
+  },
+  {
+   "cue": "FREEZE: record scratch + flash pop",
+   "level": "max",
+   "t": 38.11,
+   "dur": 0.3,
+   "cue_peak_dbfs": -3.9,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "files slide over to the manager (whoosh + thump)",
+   "level": "mid",
+   "t": 38.95,
+   "dur": 0.8,
+   "cue_peak_dbfs": -8.8,
+   "mix_peak_in_window_dbfs": -6.1
+  },
+  {
+   "cue": "notification ping (NEXT YEAR PLAN card)",
+   "level": "mid",
+   "t": 39.13,
+   "dur": 0.6,
+   "cue_peak_dbfs": -15.4,
+   "mix_peak_in_window_dbfs": -6.5
+  },
+  {
+   "cue": "sad trombone wah-wah-waaah (the moustache droops)",
+   "level": "high",
+   "t": 39.58,
+   "dur": 1.2,
+   "cue_peak_dbfs": -12.4,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comedy sting: tuba bom-bom-ba-BOM (series)",
+   "level": "high",
+   "t": 39.88,
+   "dur": 1.35,
+   "cue_peak_dbfs": -7.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "laugh track (reaction)",
+   "level": "high",
+   "t": 39.68,
+   "dur": 2.2,
+   "cue_peak_dbfs": -10.2,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "ending card: whoosh + 2 STAMPS",
+   "level": "high",
+   "t": 40.83,
+   "dur": 1.4,
+   "cue_peak_dbfs": -3.2,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comment-bubble pops",
+   "level": "mid",
+   "t": 45.95,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.3,
+   "mix_peak_in_window_dbfs": -6.3
+  },
+  {
+   "cue": "end-card sting",
+   "level": "mid",
+   "t": 46.15,
+   "dur": 1.1,
+   "cue_peak_dbfs": -14.9,
+   "mix_peak_in_window_dbfs": -8.2
+  }
+ ],
+ "voices": [
+  {
+   "line": 0,
+   "who": "manager",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 1,
+   "who": "manager",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 2,
+   "who": "ramesh",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 3,
+   "who": "manager",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 4,
+   "who": "suresh",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 5,
+   "who": "manager",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 6,
+   "who": "ramesh",
+   "final_peak_dbfs": -6.6
+  },
+  {
+   "line": 7,
+   "who": "manager",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 8,
+   "who": "suresh",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 9,
+   "who": "ramesh",
+   "final_peak_dbfs": -6.4
+  },
+  {
+   "line": 10,
+   "who": "gopi",
+   "final_peak_dbfs": -6.4
+  }
+ ],
+ "music_bed_peak_under_voice_dbfs": -22.5,
+ "music_bed_peak_open_dbfs": -13.4,
+ "silence_before_punch_s": 0.3,
+ "silence_max_abs": 0.0
+}

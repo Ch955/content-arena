@@ -1,0 +1,15 @@
+{
+ "by": "gemini-3-flash-preview",
+ "res": {
+  "vo_orig/L2_raw.wav:0:1.85": "Meets expectations",
+  "vo_orig/L2_raw.wav:2.21:3.82": "సర్, five projects~",
+  "vo_orig/L2_raw.wav:2.95:3.82": "five projects~",
+  "vo_orig/L3_raw.wav:0:1.02": "ఒక్కడినే చేశాను",
+  "vo_orig/L3_raw.wav:1.36:2.03": "అవును",
+  "vo_orig/L5_raw.wav:0:1.55": "అదే కదా మా expectation",
+  "vo_orig/L5_raw.wav:1.79:2.5": "Don't worry",
+  "vo_orig/L5_raw.wav:2.8:3.91": "hike కూడా ఇచ్చా",
+  "vo_orig/L6_raw.wav:0:0.94": "2 percent",
+  "vo_orig/L6_raw.wav:1.36:5.15": "2 percent ఆ? సర్, మా rent ఏ 10 percent పెరిగింది"
+ }
+}

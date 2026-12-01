@@ -1,0 +1,79 @@
+{
+ "L0": {
+  "expected": "రమేష్! నువ్వే మన టీమ్ సూపర్ స్టార్!",
+  "heard": "రమేష్, నువ్వే మన టీమ్ సూపర్ స్టార్!",
+  "issue": "none",
+  "sim": 1.0,
+  "by": "gemini-3-flash-preview"
+ },
+ "L1": {
+  "expected": "అందుకే… నీ రేటింగ్… మీట్స్ ఎక్స్‌పెక్టేషన్స్!",
+  "heard": "అందుకే నీ రేటింగ్ Meets Expectations",
+  "issue": "none",
+  "sim": 0.43,
+  "by": "gemini-3-flash-preview"
+ },
+ "L2": {
+  "expected": "సార్! ఫైవ్ ప్రాజెక్ట్స్… ఒక్కడినే చేశాను!",
+  "heard": "Sir 5 Projects ఒక్కడినే చేశాను",
+  "issue": "none",
+  "sim": 0.47,
+  "by": "gemini-3-flash-preview"
+ },
+ "L3": {
+  "expected": "అవును… అదే కదా మా ఎక్స్‌పెక్టేషన్!",
+  "heard": "అవును అదే కదా మా Expectation",
+  "issue": "none",
+  "sim": 0.51,
+  "by": "gemini-3-flash-preview"
+ },
+ "L4": {
+  "expected": "సార్… ఇంప్రూవ్‌మెంట్‌లో టూ మచ్ వర్క్ అని రాశారు!",
+  "heard": "సార్, improvement లో too much work అని రాశారు.",
+  "issue": "none",
+  "sim": 0.4,
+  "by": "gemini-3-flash-preview"
+ },
+ "L5": {
+  "expected": "డోంట్ వర్రీ! హైక్ కూడా ఇచ్చా… ట్వో పర్సెంట్!",
+  "heard": "Don't worry Hike కూడా ఇచ్చా 2%",
+  "issue": "none",
+  "sim": 0.32,
+  "by": "gemini-3-flash-preview"
+ },
+ "L6": {
+  "expected": "ట్వో పర్సెంట్?! సార్, మా రెంటే టెన్ పర్సెంట్ పెరిగింది!",
+  "heard": "2% ఆ Sir మా Rent ఏ 10% పెరిగింది",
+  "issue": "none",
+  "sim": 0.34,
+  "by": "gemini-3-flash-preview"
+ },
+ "L7": {
+  "expected": "అయితే ఆఫీస్ పక్కకే షిఫ్ట్ అయిపో… రెంట్ తక్కువ, పని ఎక్కువ!",
+  "heard": "అయితే ఆఫీస్ పక్కకి షిఫ్ట్ అయిపో. రెంట్ తక్కువ, పని ఎక్కువ.",
+  "issue": "none",
+  "sim": 0.98,
+  "by": "gemini-3-flash-preview"
+ },
+ "L8": {
+  "expected": "సార్… ఆఫీస్‌లోనే బెడ్ వేయించనా? రెంట్ జీరో!",
+  "heard": "సార్, ఆఫీస్ లోనే బెడ్ వేయించనా? రెంట్ zero.",
+  "issue": "none",
+  "sim": 0.88,
+  "by": "gemini-3-flash-preview"
+ },
+ "L9": {
+  "expected": "సార్… నెక్స్ట్ ఇయర్ నా పని కూడా… మీట్స్ ఎక్స్‌పెక్టేషన్సే!",
+  "heard": "సార్, నెక్స్ట్ ఇయర్ నా పని కూడా meets expectations ఏ.",
+  "issue": "none",
+  "sim": 0.56,
+  "by": "gemini-3-flash-preview"
+ },
+ "L10": {
+  "expected": "మీ రేటింగ్ ఏంటి? Colleague ని tag చేయండి!",
+  "heard": "మీ Rating ఏంటి Colleague ని Tag చేయండి",
+  "issue": "none",
+  "sim": 0.8,
+  "by": "gemini-3-flash-preview"
+ }
+}
