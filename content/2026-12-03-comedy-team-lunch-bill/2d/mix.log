@@ -1,0 +1,39 @@
+voice phone-band 50 ms RMS p90 (pre-master): -19.7 dBFS
+pre: I=-16.2 LUFS TP=0.4 dBTP | gain +1.2 dB | final: I=-16.8 LUFS TP=-3.5 dBTP LRA=6.1 | max limiter GR -9.0 dB
+    0.97  high   -4.7  delivery bag THWUMP on the table
+    2.38  mid   -14.7  ta-daa + sparkle (TEAM LUNCH)
+    5.88  mid   -15.1  KA-CHING 1 (the manager's dish)
+    6.89  mid   -16.4  KA-CHING 2 (the manager's dish)
+    8.01  mid   -15.8  KA-CHING 3 (the manager's dish)
+   10.87  mid   -16.3  quiz ding (CURD RICE · ₹80)
+   12.62  mid    -7.4  receipt printer zip (the bill unrolls)
+   13.47  mid   -13.8  wrong-answer buzzer (BILL ₹2,400)
+   17.19  high   -3.3  STAMP: EQUAL SPLIT
+   18.15  high   -8.1  needle-stop (ఈక్వల్ స్ప్లిట్!)
+   18.37  mid   -13.5  eye-twitch tinks
+   19.34  max    -3.7  DHOOM (ఈక్వల్ ఆ?!)
+   21.32  mid   -13.4  wrong-answer buzzer (₹80 -> ₹800)
+   26.27  mid   -17.3  crickets (టీమ్‌లో I ఉండదు!)
+   26.86  mid   -17.5  follow pop
+   27.34  mid   -16.8  follow tap + ding
+   28.79  mid   -19.7  family pack falls (whoosh)
+   29.09  high   -4.4  family pack THWUMP
+   30.78  mid    -6.0  chip flip: THAT TOO: SPLIT
+   31.45  max    -3.5  FAAAH (అది కూడా స్ప్లిట్!)
+   33.96  mid   -15.5  UPI notification ping
+   35.05  mid   -16.0  ka-ching (₹1,000 chip)
+   35.60  high   -5.7  rimshot ba-dum-tss (నువ్వు నాకు వెయ్యి!)
+   39.49  max    -3.8  FREEZE: record scratch + flash pop
+   40.51  mid    -7.3  CHOP 1 (a family-pack portion flies out)
+   40.76  mid    -8.5  CHOP 2 (a family-pack portion flies out)
+   41.01  mid    -9.0  CHOP 3 (a family-pack portion flies out)
+   40.46  mid   -15.5  notification ping (FAMILY PACK ÷ 3 card)
+   41.16  high  -11.2  sad trombone wah-wah-waaah (the moustache droops)
+   41.31  high   -6.3  comedy sting: tuba bom-bom-ba-BOM (series)
+   41.06  high  -10.1  laugh track (reaction)
+   42.21  high   -3.5  ending card: whoosh + 2 STAMPS
+   45.64  mid   -16.5  comment-bubble pops
+   47.86  mid   -15.2  end-card sting
+voice peaks: [-7.8, -7.8, -7.8, -7.8, -7.8, -7.8, -7.8, -7.8, -7.8, -7.8, -7.8] | bed under voice -23.9 open -14.8
+silence 0.3 s, max 0.0
+mix ok 49.56

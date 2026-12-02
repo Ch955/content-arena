@@ -1,0 +1,342 @@
+{
+ "integrated_lufs": -16.8,
+ "true_peak_dbtp": -3.5,
+ "lra": 6.1,
+ "master_gain_db": 1.2,
+ "max_gr_db": -9.0,
+ "cues": [
+  {
+   "cue": "delivery bag THWUMP on the table",
+   "level": "high",
+   "t": 0.97,
+   "dur": 0.5,
+   "cue_peak_dbfs": -4.7,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "ta-daa + sparkle (TEAM LUNCH)",
+   "level": "mid",
+   "t": 2.38,
+   "dur": 0.6,
+   "cue_peak_dbfs": -14.7,
+   "mix_peak_in_window_dbfs": -5.4
+  },
+  {
+   "cue": "KA-CHING 1 (the manager's dish)",
+   "level": "mid",
+   "t": 5.88,
+   "dur": 0.6,
+   "cue_peak_dbfs": -15.1,
+   "mix_peak_in_window_dbfs": -7.5
+  },
+  {
+   "cue": "KA-CHING 2 (the manager's dish)",
+   "level": "mid",
+   "t": 6.89,
+   "dur": 0.6,
+   "cue_peak_dbfs": -16.4,
+   "mix_peak_in_window_dbfs": -7.9
+  },
+  {
+   "cue": "KA-CHING 3 (the manager's dish)",
+   "level": "mid",
+   "t": 8.01,
+   "dur": 0.6,
+   "cue_peak_dbfs": -15.8,
+   "mix_peak_in_window_dbfs": -7.9
+  },
+  {
+   "cue": "quiz ding (CURD RICE · ₹80)",
+   "level": "mid",
+   "t": 10.87,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.3,
+   "mix_peak_in_window_dbfs": -7.4
+  },
+  {
+   "cue": "receipt printer zip (the bill unrolls)",
+   "level": "mid",
+   "t": 12.62,
+   "dur": 1.6,
+   "cue_peak_dbfs": -7.4,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "wrong-answer buzzer (BILL ₹2,400)",
+   "level": "mid",
+   "t": 13.47,
+   "dur": 0.4,
+   "cue_peak_dbfs": -13.8,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "STAMP: EQUAL SPLIT",
+   "level": "high",
+   "t": 17.19,
+   "dur": 0.7,
+   "cue_peak_dbfs": -3.3,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "needle-stop (ఈక్వల్ స్ప్లిట్!)",
+   "level": "high",
+   "t": 18.15,
+   "dur": 0.22,
+   "cue_peak_dbfs": -8.1,
+   "mix_peak_in_window_dbfs": -7.6
+  },
+  {
+   "cue": "eye-twitch tinks",
+   "level": "mid",
+   "t": 18.37,
+   "dur": 0.8,
+   "cue_peak_dbfs": -13.5,
+   "mix_peak_in_window_dbfs": -13.1
+  },
+  {
+   "cue": "DHOOM (ఈక్వల్ ఆ?!)",
+   "level": "max",
+   "t": 19.34,
+   "dur": 1.1,
+   "cue_peak_dbfs": -3.7,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "wrong-answer buzzer (₹80 -> ₹800)",
+   "level": "mid",
+   "t": 21.32,
+   "dur": 0.45,
+   "cue_peak_dbfs": -13.4,
+   "mix_peak_in_window_dbfs": -4.7
+  },
+  {
+   "cue": "crickets (టీమ్‌లో I ఉండదు!)",
+   "level": "mid",
+   "t": 26.27,
+   "dur": 1.0,
+   "cue_peak_dbfs": -17.3,
+   "mix_peak_in_window_dbfs": -11.9
+  },
+  {
+   "cue": "follow pop",
+   "level": "mid",
+   "t": 26.86,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.5,
+   "mix_peak_in_window_dbfs": -11.9
+  },
+  {
+   "cue": "follow tap + ding",
+   "level": "mid",
+   "t": 27.34,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.8,
+   "mix_peak_in_window_dbfs": -13.2
+  },
+  {
+   "cue": "family pack falls (whoosh)",
+   "level": "mid",
+   "t": 28.79,
+   "dur": 0.3,
+   "cue_peak_dbfs": -19.7,
+   "mix_peak_in_window_dbfs": -6.4
+  },
+  {
+   "cue": "family pack THWUMP",
+   "level": "high",
+   "t": 29.09,
+   "dur": 0.5,
+   "cue_peak_dbfs": -4.4,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "chip flip: THAT TOO: SPLIT",
+   "level": "mid",
+   "t": 30.78,
+   "dur": 0.4,
+   "cue_peak_dbfs": -6.0,
+   "mix_peak_in_window_dbfs": -3.7
+  },
+  {
+   "cue": "FAAAH (అది కూడా స్ప్లిట్!)",
+   "level": "max",
+   "t": 31.45,
+   "dur": 1.2,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "UPI notification ping",
+   "level": "mid",
+   "t": 33.96,
+   "dur": 0.6,
+   "cue_peak_dbfs": -15.5,
+   "mix_peak_in_window_dbfs": -8.9
+  },
+  {
+   "cue": "ka-ching (₹1,000 chip)",
+   "level": "mid",
+   "t": 35.05,
+   "dur": 0.6,
+   "cue_peak_dbfs": -16.0,
+   "mix_peak_in_window_dbfs": -6.7
+  },
+  {
+   "cue": "rimshot ba-dum-tss (నువ్వు నాకు వెయ్యి!)",
+   "level": "high",
+   "t": 35.6,
+   "dur": 0.75,
+   "cue_peak_dbfs": -5.7,
+   "mix_peak_in_window_dbfs": -5.5
+  },
+  {
+   "cue": "FREEZE: record scratch + flash pop",
+   "level": "max",
+   "t": 39.49,
+   "dur": 0.3,
+   "cue_peak_dbfs": -3.8,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "CHOP 1 (a family-pack portion flies out)",
+   "level": "mid",
+   "t": 40.51,
+   "dur": 0.25,
+   "cue_peak_dbfs": -7.3,
+   "mix_peak_in_window_dbfs": -5.7
+  },
+  {
+   "cue": "CHOP 2 (a family-pack portion flies out)",
+   "level": "mid",
+   "t": 40.76,
+   "dur": 0.25,
+   "cue_peak_dbfs": -8.5,
+   "mix_peak_in_window_dbfs": -8.7
+  },
+  {
+   "cue": "CHOP 3 (a family-pack portion flies out)",
+   "level": "mid",
+   "t": 41.01,
+   "dur": 0.25,
+   "cue_peak_dbfs": -9.0,
+   "mix_peak_in_window_dbfs": -4.0
+  },
+  {
+   "cue": "notification ping (FAMILY PACK ÷ 3 card)",
+   "level": "mid",
+   "t": 40.46,
+   "dur": 0.6,
+   "cue_peak_dbfs": -15.5,
+   "mix_peak_in_window_dbfs": -5.7
+  },
+  {
+   "cue": "sad trombone wah-wah-waaah (the moustache droops)",
+   "level": "high",
+   "t": 41.16,
+   "dur": 1.2,
+   "cue_peak_dbfs": -11.2,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comedy sting: tuba bom-bom-ba-BOM (series)",
+   "level": "high",
+   "t": 41.31,
+   "dur": 1.35,
+   "cue_peak_dbfs": -6.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "laugh track (reaction)",
+   "level": "high",
+   "t": 41.06,
+   "dur": 2.2,
+   "cue_peak_dbfs": -10.1,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "ending card: whoosh + 2 STAMPS",
+   "level": "high",
+   "t": 42.21,
+   "dur": 1.4,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "comment-bubble pops",
+   "level": "mid",
+   "t": 45.64,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.5,
+   "mix_peak_in_window_dbfs": -6.2
+  },
+  {
+   "cue": "end-card sting",
+   "level": "mid",
+   "t": 47.86,
+   "dur": 1.1,
+   "cue_peak_dbfs": -15.2,
+   "mix_peak_in_window_dbfs": -10.0
+  }
+ ],
+ "voices": [
+  {
+   "line": 0,
+   "who": "manager",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 1,
+   "who": "manager",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 2,
+   "who": "ramesh",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 3,
+   "who": "suresh",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 4,
+   "who": "manager",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 5,
+   "who": "ramesh",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 6,
+   "who": "manager",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 7,
+   "who": "manager",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 8,
+   "who": "suresh",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 9,
+   "who": "ramesh",
+   "final_peak_dbfs": -7.8
+  },
+  {
+   "line": 10,
+   "who": "gopi",
+   "final_peak_dbfs": -7.8
+  }
+ ],
+ "music_bed_peak_under_voice_dbfs": -23.9,
+ "music_bed_peak_open_dbfs": -14.8,
+ "silence_before_punch_s": 0.3,
+ "silence_max_abs": 0.0
+}

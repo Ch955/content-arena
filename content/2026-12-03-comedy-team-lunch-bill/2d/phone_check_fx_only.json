@@ -1,0 +1,352 @@
+{
+ "full": {
+  "voice_p90": -12.8,
+  "hits": {
+   "delivery bag THWUMP on the table": {
+    "level": "high",
+    "t": 0.97,
+    "vs_voice_p90_db": 0.5
+   },
+   "ta-daa + sparkle (TEAM LUNCH)": {
+    "level": "mid",
+    "t": 2.38,
+    "vs_voice_p90_db": -7.7
+   },
+   "KA-CHING 1 (the manager's dish)": {
+    "level": "mid",
+    "t": 5.88,
+    "vs_voice_p90_db": -7.8
+   },
+   "KA-CHING 2 (the manager's dish)": {
+    "level": "mid",
+    "t": 6.89,
+    "vs_voice_p90_db": -7.8
+   },
+   "KA-CHING 3 (the manager's dish)": {
+    "level": "mid",
+    "t": 8.01,
+    "vs_voice_p90_db": -7.9
+   },
+   "quiz ding (CURD RICE · ₹80)": {
+    "level": "mid",
+    "t": 10.87,
+    "vs_voice_p90_db": -7.7
+   },
+   "receipt printer zip (the bill unrolls)": {
+    "level": "mid",
+    "t": 12.62,
+    "vs_voice_p90_db": -7.1
+   },
+   "wrong-answer buzzer (BILL ₹2,400)": {
+    "level": "mid",
+    "t": 13.47,
+    "vs_voice_p90_db": 1.7
+   },
+   "STAMP: EQUAL SPLIT": {
+    "level": "high",
+    "t": 17.19,
+    "vs_voice_p90_db": 0.8
+   },
+   "needle-stop (ఈక్వల్ స్ప్లిట్!)": {
+    "level": "high",
+    "t": 18.15,
+    "vs_voice_p90_db": -1.4
+   },
+   "eye-twitch tinks": {
+    "level": "mid",
+    "t": 18.37,
+    "vs_voice_p90_db": -7.7
+   },
+   "DHOOM (ఈక్వల్ ఆ?!)": {
+    "level": "max",
+    "t": 19.34,
+    "vs_voice_p90_db": 9.4
+   },
+   "wrong-answer buzzer (₹80 -> ₹800)": {
+    "level": "mid",
+    "t": 21.32,
+    "vs_voice_p90_db": 1.2
+   },
+   "crickets (టీమ్‌లో I ఉండదు!)": {
+    "level": "mid",
+    "t": 26.27,
+    "vs_voice_p90_db": -7.3
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 26.86,
+    "vs_voice_p90_db": -7.3
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 27.34,
+    "vs_voice_p90_db": -7.7
+   },
+   "family pack falls (whoosh)": {
+    "level": "mid",
+    "t": 28.79,
+    "vs_voice_p90_db": -7.7
+   },
+   "family pack THWUMP": {
+    "level": "high",
+    "t": 29.09,
+    "vs_voice_p90_db": 1.0
+   },
+   "chip flip: THAT TOO: SPLIT": {
+    "level": "mid",
+    "t": 30.78,
+    "vs_voice_p90_db": -8.7
+   },
+   "FAAAH (అది కూడా స్ప్లిట్!)": {
+    "level": "max",
+    "t": 31.45,
+    "vs_voice_p90_db": 4.8
+   },
+   "UPI notification ping": {
+    "level": "mid",
+    "t": 33.96,
+    "vs_voice_p90_db": -7.5
+   },
+   "ka-ching (₹1,000 chip)": {
+    "level": "mid",
+    "t": 35.05,
+    "vs_voice_p90_db": -7.8
+   },
+   "rimshot ba-dum-tss (నువ్వు నాకు వెయ్యి!)": {
+    "level": "high",
+    "t": 35.6,
+    "vs_voice_p90_db": -1.4
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 39.49,
+    "vs_voice_p90_db": 4.6
+   },
+   "CHOP 1 (a family-pack portion flies out)": {
+    "level": "mid",
+    "t": 40.51,
+    "vs_voice_p90_db": -4.7
+   },
+   "CHOP 2 (a family-pack portion flies out)": {
+    "level": "mid",
+    "t": 40.76,
+    "vs_voice_p90_db": -5.5
+   },
+   "CHOP 3 (a family-pack portion flies out)": {
+    "level": "mid",
+    "t": 41.01,
+    "vs_voice_p90_db": 1.7
+   },
+   "notification ping (FAMILY PACK ÷ 3 card)": {
+    "level": "mid",
+    "t": 40.46,
+    "vs_voice_p90_db": -4.7
+   },
+   "sad trombone wah-wah-waaah (the moustache droops)": {
+    "level": "high",
+    "t": 41.16,
+    "vs_voice_p90_db": 4.9
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 41.31,
+    "vs_voice_p90_db": 4.9
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 41.06,
+    "vs_voice_p90_db": 4.9
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 42.21,
+    "vs_voice_p90_db": 1.2
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 45.64,
+    "vs_voice_p90_db": -7.6
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 47.86,
+    "vs_voice_p90_db": -7.7
+   }
+  }
+ },
+ "phone>250Hz": {
+  "voice_p90": -15.6,
+  "hits": {
+   "delivery bag THWUMP on the table": {
+    "level": "high",
+    "t": 0.97,
+    "vs_voice_p90_db": -1.0
+   },
+   "ta-daa + sparkle (TEAM LUNCH)": {
+    "level": "mid",
+    "t": 2.38,
+    "vs_voice_p90_db": -5.0
+   },
+   "KA-CHING 1 (the manager's dish)": {
+    "level": "mid",
+    "t": 5.88,
+    "vs_voice_p90_db": -5.0
+   },
+   "KA-CHING 2 (the manager's dish)": {
+    "level": "mid",
+    "t": 6.89,
+    "vs_voice_p90_db": -5.0
+   },
+   "KA-CHING 3 (the manager's dish)": {
+    "level": "mid",
+    "t": 8.01,
+    "vs_voice_p90_db": -5.1
+   },
+   "quiz ding (CURD RICE · ₹80)": {
+    "level": "mid",
+    "t": 10.87,
+    "vs_voice_p90_db": -4.9
+   },
+   "receipt printer zip (the bill unrolls)": {
+    "level": "mid",
+    "t": 12.62,
+    "vs_voice_p90_db": -5.6
+   },
+   "wrong-answer buzzer (BILL ₹2,400)": {
+    "level": "mid",
+    "t": 13.47,
+    "vs_voice_p90_db": -1.7
+   },
+   "STAMP: EQUAL SPLIT": {
+    "level": "high",
+    "t": 17.19,
+    "vs_voice_p90_db": 1.0
+   },
+   "needle-stop (ఈక్వల్ స్ప్లిట్!)": {
+    "level": "high",
+    "t": 18.15,
+    "vs_voice_p90_db": 1.4
+   },
+   "eye-twitch tinks": {
+    "level": "mid",
+    "t": 18.37,
+    "vs_voice_p90_db": -4.9
+   },
+   "DHOOM (ఈక్వల్ ఆ?!)": {
+    "level": "max",
+    "t": 19.34,
+    "vs_voice_p90_db": 6.4
+   },
+   "wrong-answer buzzer (₹80 -> ₹800)": {
+    "level": "mid",
+    "t": 21.32,
+    "vs_voice_p90_db": -5.0
+   },
+   "crickets (టీమ్‌లో I ఉండదు!)": {
+    "level": "mid",
+    "t": 26.27,
+    "vs_voice_p90_db": -4.6
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 26.86,
+    "vs_voice_p90_db": -4.6
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 27.34,
+    "vs_voice_p90_db": -4.9
+   },
+   "family pack falls (whoosh)": {
+    "level": "mid",
+    "t": 28.79,
+    "vs_voice_p90_db": -4.9
+   },
+   "family pack THWUMP": {
+    "level": "high",
+    "t": 29.09,
+    "vs_voice_p90_db": -0.4
+   },
+   "chip flip: THAT TOO: SPLIT": {
+    "level": "mid",
+    "t": 30.78,
+    "vs_voice_p90_db": -6.0
+   },
+   "FAAAH (అది కూడా స్ప్లిట్!)": {
+    "level": "max",
+    "t": 31.45,
+    "vs_voice_p90_db": 6.6
+   },
+   "UPI notification ping": {
+    "level": "mid",
+    "t": 33.96,
+    "vs_voice_p90_db": -5.0
+   },
+   "ka-ching (₹1,000 chip)": {
+    "level": "mid",
+    "t": 35.05,
+    "vs_voice_p90_db": -5.0
+   },
+   "rimshot ba-dum-tss (నువ్వు నాకు వెయ్యి!)": {
+    "level": "high",
+    "t": 35.6,
+    "vs_voice_p90_db": 1.4
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 39.49,
+    "vs_voice_p90_db": 6.2
+   },
+   "CHOP 1 (a family-pack portion flies out)": {
+    "level": "mid",
+    "t": 40.51,
+    "vs_voice_p90_db": -3.9
+   },
+   "CHOP 2 (a family-pack portion flies out)": {
+    "level": "mid",
+    "t": 40.76,
+    "vs_voice_p90_db": -4.8
+   },
+   "CHOP 3 (a family-pack portion flies out)": {
+    "level": "mid",
+    "t": 41.01,
+    "vs_voice_p90_db": 0.6
+   },
+   "notification ping (FAMILY PACK ÷ 3 card)": {
+    "level": "mid",
+    "t": 40.46,
+    "vs_voice_p90_db": -3.6
+   },
+   "sad trombone wah-wah-waaah (the moustache droops)": {
+    "level": "high",
+    "t": 41.16,
+    "vs_voice_p90_db": 4.0
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 41.31,
+    "vs_voice_p90_db": 4.0
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 41.06,
+    "vs_voice_p90_db": 4.0
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 42.21,
+    "vs_voice_p90_db": 1.0
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 45.64,
+    "vs_voice_p90_db": -4.9
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 47.86,
+    "vs_voice_p90_db": -4.9
+   }
+  }
+ }
+}

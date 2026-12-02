@@ -1,0 +1,381 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "టీమ్! ఈ రోజు టీమ్ లంచ్... బిల్ గురించి టెన్షన్ వద్దు!",
+   "say": "[grandly] టీమ్! ఈ రోజు టీమ్ లంచ్… [generously] బిల్ గురించి టెన్షన్ వద్దు!",
+   "act": "grand and generous, arms wide like a big-hearted host; stress on టెన్షన్ వద్దు",
+   "beat": "lunch",
+   "sfx": [
+    {
+     "cue": "thwump",
+     "sound": "Suresh's delivery bag THWUMPs on the table (intro, before the line)",
+     "on": "intro",
+     "at": "before",
+     "level": "high",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "tada",
+     "sound": "ta-daa + sparkle, '🍽️ TEAM LUNCH 🎉' chip; Ramesh + Suresh cheer",
+     "on": "టీమ్ లంచ్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.6
+    }
+   ],
+   "start_s": 1.4,
+   "dur_s": 3.248
+  },
+  {
+   "who": "manager",
+   "text": "నాకు స్పెషల్ బిర్యానీ... చికెన్ సిక్స్టీ ఫైవ్... డబుల్ కా మీఠా!",
+   "say": "[happily] నాకు స్పెషల్ బిర్యానీ… చికెన్ సిక్స్టీ ఫైవ్… [greedily] డబుల్ కా మీఠా!",
+   "act": "happy and greedy, counting the dishes on his fingers, savouring each name; stress on స్పెషల్ and డబుల్",
+   "beat": "feast",
+   "sfx": [
+    {
+     "cue": "ka-ching",
+     "sound": "three cash-register KA-CHINGs, one per dish ('MANAGER: 🍛 + 🍗 + 🍮' chip)",
+     "on": "బిర్యానీ / సిక్స్టీ ఫైవ్ / మీఠా",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    }
+   ],
+   "start_s": 5.098,
+   "dur_s": 3.36
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... నెలాఖరు! నాకు ఒక్క కర్డ్ రైస్ చాలు!",
+   "say": "[sheepishly] సార్… నెలాఖరు! [humbly] నాకు ఒక్క కర్డ్ రైస్ చాలు!",
+   "act": "sheepish and humble, a small smile, holding up one finger; stress on నెలాఖరు and ఒక్క",
+   "beat": "curd",
+   "sfx": [
+    {
+     "cue": "curd-ding",
+     "sound": "quiz ding, '🍚 CURD RICE · ₹80' chip",
+     "on": "కర్డ్ రైస్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    }
+   ],
+   "start_s": 8.858,
+   "dur_s": 2.923
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... బిల్ వచ్చింది! రెండు వేల నాలుగు వందలు!",
+   "say": "[nervously] సార్… బిల్ వచ్చింది! [surprised] రెండు వేల నాలుగు వందలు!",
+   "act": "nervous, reading a very long bill as it unrolls; stress on రెండు వేల",
+   "beat": "bill",
+   "sfx": [
+    {
+     "cue": "receipt",
+     "sound": "receipt-printer zip as the long bill unrolls",
+     "on": "బిల్ వచ్చింది",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.9
+    },
+    {
+     "cue": "buzzer",
+     "sound": "wrong-answer buzzer, '🧾 BILL: ₹2,400' chip",
+     "on": "రెండు వేల",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    }
+   ],
+   "start_s": 12.231,
+   "dur_s": 2.897
+  },
+  {
+   "who": "manager",
+   "text": "సింపుల్! టీమ్ లంచ్ కదా... ఈక్వల్ స్ప్లిట్!",
+   "say": "[cheerfully] సింపుల్! టీమ్ లంచ్ కదా… [proudly] ఈక్వల్ స్ప్లిట్!",
+   "act": "cheerful and proud, as if announcing a generous rule; stress on ఈక్వల్",
+   "beat": "hook",
+   "sfx": [
+    {
+     "cue": "stamp",
+     "sound": "STAMP + sparkle: 'TEAM LUNCH RULE · ➗ EQUAL SPLIT!'",
+     "on": "ఈక్వల్ స్ప్లిట్",
+     "at": "on",
+     "level": "high",
+     "dur_s": 0.6
+    },
+    {
+     "cue": "needle-stop",
+     "sound": "music needle-stop",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.22
+    },
+    {
+     "cue": "twitch",
+     "sound": "eye-twitch tinks (Ramesh's crash zoom)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.6
+    }
+   ],
+   "start_s": 15.528,
+   "dur_s": 2.541
+  },
+  {
+   "who": "ramesh",
+   "text": "ఈక్వల్ ఆ?! సార్, నేను తిన్నది ఎనభై రూపాయల కర్డ్ రైస్!",
+   "say": "[shocked] ఈక్వల్ ఆ?! [desperately] సార్, నేను తిన్నది ఎనభై రూపాయల కర్డ్ రైస్!",
+   "act": "explodes in disbelief, then a desperate complaint; stress on ఈక్వల్ and ఎనభై",
+   "beat": "dhoom",
+   "sfx": [
+    {
+     "cue": "dhoom",
+     "sound": "DHOOM: sub boom + cymbal + crack as Ramesh explodes",
+     "on": "ఈక్వల్ ఆ?!",
+     "at": "on",
+     "level": "max",
+     "dur_s": 1.0
+    },
+    {
+     "cue": "buzzer",
+     "sound": "wrong-answer buzzer, '🍚 ₹80 → 💸 ₹800 EACH?!' chip",
+     "on": "ఎనభై",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.45
+    }
+   ],
+   "start_s": 19.369,
+   "dur_s": 2.978
+  },
+  {
+   "who": "manager",
+   "text": "రమేష్... టీమ్‌లో 'I' ఉండదు... బిల్‌లో కూడా ఉండదు!",
+   "say": "[wisely] రమేష్… టీమ్‌లో… 'I'… ఉండదు… [smugly] బిల్‌లో కూడా ఉండదు!",
+   "act": "calm and wise like a guru, then smug; say the English letter I clearly and separately, like the word 'eye'; stress on I and బిల్‌లో",
+   "beat": "no-i",
+   "sfx": [
+    {
+     "cue": "crickets",
+     "sound": "crickets + Ramesh's blank stare ('🙅 NO \"I\" IN TEAM' chip on the line)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.0
+    },
+    {
+     "cue": "follow",
+     "sound": "silent follow tap (pop + tap ding)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.5
+    }
+   ],
+   "start_s": 22.747,
+   "dur_s": 3.39
+  },
+  {
+   "who": "manager",
+   "text": "అండ్... ఇంటికి ఫ్యామిలీ ప్యాక్ పార్సెల్ ఆర్డర్ చేశా... అది కూడా స్ప్లిట్!",
+   "say": "[casually] అండ్… ఇంటికి ఫ్యామిలీ ప్యాక్ పార్సెల్ ఆర్డర్ చేశా… [cheerfully] అది కూడా స్ప్లిట్!",
+   "act": "casual, as if it were nothing, then cheerful; stress on ఫ్యామిలీ ప్యాక్ and స్ప్లిట్",
+   "beat": "family-pack",
+   "sfx": [
+    {
+     "cue": "fall",
+     "sound": "descending whoosh: the FAMILY PACK falls in",
+     "on": "ఫ్యామిలీ ప్యాక్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "thwump",
+     "sound": "family pack THWUMP, '🍗 FAMILY PACK 🏠 +₹600' chip",
+     "on": "ఫ్యామిలీ ప్యాక్",
+     "at": "on",
+     "level": "high",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "flip",
+     "sound": "chip flips to '➗ THAT TOO: SPLIT! 🤯'",
+     "on": "స్ప్లిట్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "faaah",
+     "sound": "FAAAH (tools/anim2d/sfx/faaah.wav) + crash zoom on Ramesh",
+     "on": "after the line",
+     "at": "after",
+     "level": "max",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 28.037,
+   "dur_s": 3.291
+  },
+  {
+   "who": "suresh",
+   "text": "సార్, నేను యూపీఐ చేసేశా! రమేష్... నువ్వు నాకు వెయ్యి!",
+   "say": "[eagerly] సార్, నేను యూపీఐ చేసేశా! [cheerfully] రమేష్… నువ్వు నాకు వెయ్యి!",
+   "act": "eager and over-helpful, proudly showing his phone, then cheerfully collecting; stress on వెయ్యి",
+   "beat": "upi",
+   "sfx": [
+    {
+     "cue": "upi-ping",
+     "sound": "UPI notification ping (Suresh's phone)",
+     "on": "యూపీఐ చేసేశా",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "ka-ching",
+     "sound": "ka-ching, '📲 RAMESH → SURESH: ₹1,000' chip",
+     "on": "వెయ్యి",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "rimshot",
+     "sound": "ba-dum-tss",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.7
+    }
+   ],
+   "start_s": 32.928,
+   "dur_s": 2.596
+  },
+  {
+   "who": "ramesh",
+   "text": "సరే సార్... అయితే మీ ఫ్యామిలీ ప్యాక్ కూడా... ఈక్వల్ స్ప్లిట్!",
+   "say": "[deadpan] సరే సార్… అయితే మీ ఫ్యామిలీ ప్యాక్ కూడా… [dramatic pause] [sweetly] ఈక్వల్ స్ప్లిట్!",
+   "act": "to the camera, calm and sweet, a slow knife; stress on మీ ఫ్యామిలీ ప్యాక్ and ఈక్వల్",
+   "beat": "punch",
+   "sfx": [
+    {
+     "cue": "freeze",
+     "sound": "record scratch + flash pop, FREEZE",
+     "on": "after the line",
+     "at": "after",
+     "level": "max",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "silence",
+     "sound": "0.3 s total silence",
+     "on": "after the freeze",
+     "at": "after",
+     "level": "low",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "chops",
+     "sound": "three chops: the family pack's portions fly to Ramesh, Suresh and the manager",
+     "on": "reaction",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.8
+    },
+    {
+     "cue": "ping",
+     "sound": "notification ping: the 'FAMILY PACK ➗ 3' card",
+     "on": "reaction",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "trombone",
+     "sound": "sad trombone (the moustache droops)",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    },
+    {
+     "cue": "sting",
+     "sound": "tuba bom-bom-ba-BOM (series sting)",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.3
+    },
+    {
+     "cue": "laugh",
+     "sound": "in-house crowd laugh",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.9
+    },
+    {
+     "cue": "stamps",
+     "sound": "ending card: whoosh + 2 stamps",
+     "on": "ending card",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 36.724,
+   "dur_s": 2.69
+  },
+  {
+   "who": "gopi",
+   "text": "మీ ఆఫీస్‌లో బిల్ ఎవరు కడతారు? Colleague ని tag చేయండి!",
+   "say": "[laughs] మీ ఆఫీస్‌లో బిల్ ఎవరు కడతారు? [mischievously] Colleague ని tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say Colleague and tag clearly",
+   "beat": "cta",
+   "sfx": [
+    {
+     "cue": "bubbles",
+     "sound": "comment-bubble pops",
+     "on": "tag",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "end-sting",
+     "sound": "end-card sting",
+     "on": "end",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 44.914,
+   "dur_s": 3.247
+  }
+ ],
+ "ending_text": "బిల్ ఈక్వల్ అయితే... పార్సెల్ కూడా ఈక్వలే! 😎🍗",
+ "visual_plan": [
+  "0-1.4 s: Suresh hurries in with a plain teal delivery bag and THUDs it on the meeting table; the manager rubs his hands; clock 1:15 PM; text hook '₹80 CURD RICE… \"SHARE ₹1,000?!\" 😱', title 'టీమ్ లంచ్ బిల్! 🍽️'",
+  "L1: the manager, arms wide: 'team lunch... no tension about the bill!' — '🍽️ TEAM LUNCH 🎉' chip, sparkles, Ramesh and Suresh cheer and hop",
+  "L2: the manager counts on his fingers; with each KA-CHING a dish jumps out of the bag onto his side of the table (biryani pot, chicken 65, double ka meetha); 'MANAGER: 🍛 + 🍗 + 🍮'",
+  "L3: Ramesh, sheepish, one finger up: one small curd-rice cup lands in front of him: '🍚 CURD RICE · ₹80'",
+  "L4: Suresh reads the bill as it unrolls long (receipt printer): '🧾 BILL: ₹2,400' + buzzer",
+  "L5: the manager, cheerful finger up: 'TEAM LUNCH RULE · ➗ EQUAL SPLIT!' stamp slams down; needle-stop, crash zoom on Ramesh's eye twitch",
+  "L6: DHOOM punch-in on Ramesh, arms up: 'equal?!'; then he points at his one cup: '🍚 ₹80 → 💸 ₹800 EACH?!' + buzzer; Suresh puts the bill down",
+  "L7: the manager, guru-calm then smug: '🙅 NO \"I\" IN TEAM'; crickets, Ramesh's blank stare; silent follow tap",
+  "L8: a FAMILY PACK bag falls from above onto the table (whoosh + THWUMP): '🍗 FAMILY PACK 🏠 +₹600' flips to '➗ THAT TOO: SPLIT! 🤯' -> FAAAH: crash zoom, Ramesh's hands to his cheeks, red burst",
+  "L9: Suresh, eager, holding up his phone (green tick): UPI ping, '📲 RAMESH → SURESH: ₹1,000'; rimshot, Ramesh's dead eyes, the manager nods along",
+  "L10 PUNCH to camera, a hand on the family pack -> FREEZE -> 0.3 s silence -> reaction: chop, chop, chop: three portions jump out of the family pack to Ramesh, Suresh and the manager; card '🍗 FAMILY PACK ➗ 3 · రమేష్ షేర్: 1/3 😎 · MANAGER 1/3 😭 · 🏠 ఇంటికి 1/3 మాత్రమే!'; the moustache droops",
+  "ending card (2 stamps): 'బిల్ ఈక్వల్ అయితే...' / 'పార్సెల్ కూడా ఈక్వలే! 😎🍗'",
+  "L11 Gopi badge + tag prompt + comment bubbles; end card 'SERIES: OFFICE POLITICS · EP 9' + follow/subscribe"
+ ]
+}
