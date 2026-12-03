@@ -1,0 +1,329 @@
+{
+ "integrated_lufs": -17.1,
+ "true_peak_dbtp": -3.5,
+ "lra": 6.5,
+ "master_gain_db": 2.7,
+ "max_gr_db": -6.98,
+ "cues": [
+  {
+   "cue": "call join chime",
+   "level": "mid",
+   "t": 0.15,
+   "dur": 0.6,
+   "cue_peak_dbfs": -16.6,
+   "mix_peak_in_window_dbfs": -10.6
+  },
+  {
+   "cue": "STAMP: 5 DAYS OFFICE",
+   "level": "high",
+   "t": 3.39,
+   "dur": 0.7,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "needle-stop (వర్క్ ఫ్రమ్ ఆఫీస్!)",
+   "level": "high",
+   "t": 4.9,
+   "dur": 0.22,
+   "cue_peak_dbfs": -8.8,
+   "mix_peak_in_window_dbfs": -8.4
+  },
+  {
+   "cue": "eye-twitch tinks",
+   "level": "mid",
+   "t": 5.12,
+   "dur": 0.8,
+   "cue_peak_dbfs": -13.7,
+   "mix_peak_in_window_dbfs": -13.3
+  },
+  {
+   "cue": "DHOOM (ఫైవ్ డేస్ ఆ?!)",
+   "level": "max",
+   "t": 6.09,
+   "dur": 1.1,
+   "cue_peak_dbfs": -3.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "chip pop (MIYAPUR -> OFFICE)",
+   "level": "mid",
+   "t": 7.53,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.7,
+   "mix_peak_in_window_dbfs": -13.1
+  },
+  {
+   "cue": "car horns (2 HRS TRAFFIC)",
+   "level": "mid",
+   "t": 8.97,
+   "dur": 0.75,
+   "cue_peak_dbfs": -21.6,
+   "mix_peak_in_window_dbfs": -5.6
+  },
+  {
+   "cue": "sparkle ding (CULTURE!)",
+   "level": "mid",
+   "t": 12.71,
+   "dur": 0.5,
+   "cue_peak_dbfs": -14.2,
+   "mix_peak_in_window_dbfs": -6.3
+  },
+  {
+   "cue": "quiz ding (PRODUCTIVITY!)",
+   "level": "mid",
+   "t": 13.4,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.5,
+   "mix_peak_in_window_dbfs": -7.9
+  },
+  {
+   "cue": "quiz ding (CAMERA OFF)",
+   "level": "mid",
+   "t": 15.48,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.5,
+   "mix_peak_in_window_dbfs": -8.6
+  },
+  {
+   "cue": "chip pop (CLIENT MEETING)",
+   "level": "mid",
+   "t": 18.36,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.8,
+   "mix_peak_in_window_dbfs": -6.1
+  },
+  {
+   "cue": "pressure-cooker WHISTLE (చాలా బిజీ!)",
+   "level": "high",
+   "t": 20.15,
+   "dur": 0.95,
+   "cue_peak_dbfs": -7.3,
+   "mix_peak_in_window_dbfs": -6.3
+  },
+  {
+   "cue": "chip pop (COFFEE MACHINE?!)",
+   "level": "mid",
+   "t": 23.16,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.7,
+   "mix_peak_in_window_dbfs": -6.0
+  },
+  {
+   "cue": "crickets (కాఫీ మెషిన్ సౌండ్!)",
+   "level": "mid",
+   "t": 24.43,
+   "dur": 1.0,
+   "cue_peak_dbfs": -17.5,
+   "mix_peak_in_window_dbfs": -11.7
+  },
+  {
+   "cue": "follow pop",
+   "level": "mid",
+   "t": 25.02,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.7,
+   "mix_peak_in_window_dbfs": -11.7
+  },
+  {
+   "cue": "follow tap + ding",
+   "level": "mid",
+   "t": 25.5,
+   "dur": 0.5,
+   "cue_peak_dbfs": -15.0,
+   "mix_peak_in_window_dbfs": -12.8
+  },
+  {
+   "cue": "mouse click (CAMERA)",
+   "level": "mid",
+   "t": 29.9,
+   "dur": 0.08,
+   "cue_peak_dbfs": -7.2,
+   "mix_peak_in_window_dbfs": -6.4
+  },
+  {
+   "cue": "camera-on blip",
+   "level": "mid",
+   "t": 29.96,
+   "dur": 0.45,
+   "cue_peak_dbfs": -18.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "FAAAH (camera ON: the manager at home)",
+   "level": "max",
+   "t": 30.1,
+   "dur": 1.2,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "sparkle ding (HYBRID: MANAGERS ONLY)",
+   "level": "mid",
+   "t": 34.02,
+   "dur": 0.5,
+   "cue_peak_dbfs": -14.2,
+   "mix_peak_in_window_dbfs": -5.7
+  },
+  {
+   "cue": "rimshot ba-dum-tss (హైబ్రిడ్ పాలసీ!)",
+   "level": "high",
+   "t": 34.92,
+   "dur": 0.75,
+   "cue_peak_dbfs": -5.0,
+   "mix_peak_in_window_dbfs": -5.6
+  },
+  {
+   "cue": "FREEZE: record scratch + flash pop",
+   "level": "max",
+   "t": 38.71,
+   "dur": 0.3,
+   "cue_peak_dbfs": -3.9,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "pressure-cooker WHISTLE back (the client answers)",
+   "level": "high",
+   "t": 39.48,
+   "dur": 0.85,
+   "cue_peak_dbfs": -7.7,
+   "mix_peak_in_window_dbfs": -5.7
+  },
+  {
+   "cue": "notification ping (MINUTES OF MEETING card)",
+   "level": "mid",
+   "t": 39.68,
+   "dur": 0.6,
+   "cue_peak_dbfs": -15.7,
+   "mix_peak_in_window_dbfs": -5.7
+  },
+  {
+   "cue": "glitch stutter (the fake freeze)",
+   "level": "mid",
+   "t": 40.08,
+   "dur": 0.5,
+   "cue_peak_dbfs": -14.4,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "leave-meeting bloop",
+   "level": "mid",
+   "t": 40.68,
+   "dur": 0.5,
+   "cue_peak_dbfs": -19.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "high-five slap",
+   "level": "mid",
+   "t": 40.83,
+   "dur": 0.12,
+   "cue_peak_dbfs": -12.4,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "sad trombone wah-wah-waaah (the moustache droops)",
+   "level": "high",
+   "t": 40.38,
+   "dur": 1.2,
+   "cue_peak_dbfs": -12.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comedy sting: tuba bom-bom-ba-BOM (series)",
+   "level": "high",
+   "t": 40.53,
+   "dur": 1.35,
+   "cue_peak_dbfs": -7.1,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "laugh track (reaction)",
+   "level": "high",
+   "t": 40.28,
+   "dur": 2.2,
+   "cue_peak_dbfs": -11.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "ending card: whoosh + 2 STAMPS",
+   "level": "high",
+   "t": 41.43,
+   "dur": 1.4,
+   "cue_peak_dbfs": -3.9,
+   "mix_peak_in_window_dbfs": -3.6
+  },
+  {
+   "cue": "comment-bubble pops",
+   "level": "mid",
+   "t": 46.45,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.7,
+   "mix_peak_in_window_dbfs": -6.9
+  },
+  {
+   "cue": "end-card sting",
+   "level": "mid",
+   "t": 47.11,
+   "dur": 1.1,
+   "cue_peak_dbfs": -15.5,
+   "mix_peak_in_window_dbfs": -7.1
+  }
+ ],
+ "voices": [
+  {
+   "line": 0,
+   "who": "manager",
+   "final_peak_dbfs": -6.5
+  },
+  {
+   "line": 1,
+   "who": "ramesh",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 2,
+   "who": "manager",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 3,
+   "who": "suresh",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 4,
+   "who": "manager",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 5,
+   "who": "manager",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 6,
+   "who": "suresh",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 7,
+   "who": "manager",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 8,
+   "who": "ramesh",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 9,
+   "who": "gopi",
+   "final_peak_dbfs": -6.3
+  }
+ ],
+ "music_bed_peak_under_voice_dbfs": -22.3,
+ "music_bed_peak_open_dbfs": -13.3,
+ "silence_before_punch_s": 0.3,
+ "silence_max_abs": 0.0
+}

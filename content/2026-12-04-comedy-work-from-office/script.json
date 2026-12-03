@@ -1,0 +1,321 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "గుడ్ మార్నింగ్ టీమ్! ఈ రోజు నుండి... ఫైవ్ డేస్ వర్క్ ఫ్రమ్ ఆఫీస్!",
+   "say": "[firmly] గుడ్ మార్నింగ్ టీమ్! [grandly] ఈ రోజు నుండి… ఫైవ్ డేస్ వర్క్ ఫ్రమ్ ఆఫీస్!",
+   "act": "on a video call, firm and grand like announcing a big new rule; stress on ఫైవ్ డేస్",
+   "beat": "wfo",
+   "sfx": [
+    {
+     "cue": "chime",
+     "sound": "video-call join chime (intro)",
+     "on": "intro",
+     "at": "before",
+     "level": "mid",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "stamp",
+     "sound": "'FROM TODAY · 🏢 5 DAYS OFFICE!' stamp slams onto the wall screen",
+     "on": "వర్క్ ఫ్రమ్ ఆఫీస్",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.5
+    },
+    {
+     "cue": "needle_stop",
+     "sound": "needle-stop, crash zoom on Ramesh's eye twitch (+ tinks)",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.4
+    }
+   ],
+   "start_s": 1.4,
+   "dur_s": 3.416
+  },
+  {
+   "who": "ramesh",
+   "text": "ఫైవ్ డేస్ ఆ?! సార్, మియాపూర్ నుండి రోజూ... రెండు గంటల ట్రాఫిక్!",
+   "say": "[shocked] ఫైవ్ డేస్ ఆ?! [desperately] సార్, మియాపూర్ నుండి రోజూ… రెండు గంటల ట్రాఫిక్!",
+   "act": "explodes in disbelief, then a tired, desperate complaint; stress on ఫైవ్ డేస్ and రెండు గంటల",
+   "beat": "dhoom",
+   "sfx": [
+    {
+     "cue": "dhoom",
+     "sound": "DHOOM punch-in on Ramesh",
+     "on": "ఫైవ్ డేస్ ఆ?!",
+     "at": "on",
+     "level": "max",
+     "dur_s": 0.6
+    },
+    {
+     "cue": "pop",
+     "sound": "'🚗 MIYAPUR → OFFICE' chip pop",
+     "on": "మియాపూర్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "horns",
+     "sound": "two car horns, '2 HRS' traffic",
+     "on": "రెండు గంటల ట్రాఫిక్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.7
+    }
+   ],
+   "start_s": 6.116,
+   "dur_s": 3.945
+  },
+  {
+   "who": "manager",
+   "text": "నో ఎక్స్‌క్యూసెస్! ఆఫీస్‌లో ఉంటేనే... కల్చర్! ప్రొడక్టివిటీ!",
+   "say": "[strictly] నో ఎక్స్‌క్యూసెస్! [preachy] ఆఫీస్‌లో ఉంటేనే… కల్చర్! ప్రొడక్టివిటీ!",
+   "act": "strict and preachy, like a motivational speaker; stress on కల్చర్ and ప్రొడక్టివిటీ",
+   "beat": "culture",
+   "sfx": [
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, '✨ CULTURE!' chip",
+     "on": "కల్చర్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "ding",
+     "sound": "quiz ding",
+     "on": "ప్రొడక్టివిటీ",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    }
+   ],
+   "start_s": 10.461,
+   "dur_s": 3.576
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... మరి మీ కెమెరా ఆఫ్‌లో ఉంది... మీరు ఎక్కడున్నారు?",
+   "say": "[innocently] సార్… మరి మీ కెమెరా ఆఫ్‌లో ఉంది… [curiously] మీరు ఎక్కడున్నారు?",
+   "act": "innocent and polite, genuinely curious, no sarcasm; stress on కెమెరా ఆఫ్ and ఎక్కడ",
+   "beat": "camoff",
+   "sfx": [
+    {
+     "cue": "ding",
+     "sound": "quiz ding, '📷 MANAGER: CAMERA OFF 🤔' chip",
+     "on": "కెమెరా ఆఫ్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    }
+   ],
+   "start_s": 14.487,
+   "dur_s": 2.759
+  },
+  {
+   "who": "manager",
+   "text": "నేనా? క్లయింట్ మీటింగ్‌లో ఉన్నా... చాలా బిజీ!",
+   "say": "[caught off guard] నేనా? [importantly] క్లయింట్ మీటింగ్‌లో ఉన్నా… చాలా బిజీ!",
+   "act": "a little caught off guard, then smooth and self-important; stress on క్లయింట్ and బిజీ",
+   "beat": "client",
+   "sfx": [
+    {
+     "cue": "pop",
+     "sound": "'💼 \"CLIENT MEETING\" · BUSY' chip pop",
+     "on": "క్లయింట్ మీటింగ్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "cooker_whistle",
+     "sound": "a pressure-cooker WHISTLE through his mic (the M tile's speaking ring flashes); '🔊 WHEEEEE…! 🤨' chip; Ramesh and Suresh look at each other",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 17.646,
+   "dur_s": 2.405
+  },
+  {
+   "who": "manager",
+   "text": "అది... అది క్లయింట్ ఆఫీస్‌లో... కాఫీ మెషిన్ సౌండ్!",
+   "say": "[flustered] అది… అది క్లయింట్ ఆఫీస్‌లో… [overconfidently] కాఫీ మెషిన్ సౌండ్!",
+   "act": "flustered and fast, inventing an excuse on the spot, then over-confident; stress on కాఫీ మెషిన్",
+   "beat": "coffee",
+   "sfx": [
+    {
+     "cue": "pop",
+     "sound": "'☕ COFFEE MACHINE?! 🤨' chip",
+     "on": "కాఫీ మెషిన్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "crickets",
+     "sound": "crickets + blank stares; silent follow tap",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.0
+    }
+   ],
+   "start_s": 21.551,
+   "dur_s": 2.754
+  },
+  {
+   "who": "suresh",
+   "text": "సార్, ఒక్కసారి కెమెరా ఆన్ చేయండి... క్లయింట్ ఆఫీస్ చూస్తాం!",
+   "say": "[eagerly] సార్, ఒక్కసారి కెమెరా ఆన్ చేయండి… [excitedly] క్లయింట్ ఆఫీస్ చూస్తాం!",
+   "act": "eager and excited, over-helpful, like a kid who wants to see; stress on కెమెరా ఆన్ and చూస్తాం",
+   "beat": "camon",
+   "sfx": [
+    {
+     "cue": "click",
+     "sound": "the cursor slips from mic to CAMERA and clicks",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.1
+    },
+    {
+     "cue": "cam_on",
+     "sound": "camera-on blip",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.3
+    },
+    {
+     "cue": "faaah",
+     "sound": "FAAAH: the manager at home in checked shorts beside a whistling cooker, '🏠 \"CLIENT MEETING\" = HOME! 🩳'",
+     "on": "after the line",
+     "at": "after",
+     "level": "max",
+     "dur_s": 1.1
+    }
+   ],
+   "start_s": 26.205,
+   "dur_s": 2.996
+  },
+  {
+   "who": "manager",
+   "text": "ఇ... ఇది నా హోమ్ ఆఫీస్! మేనేజర్లకి... హైబ్రిడ్ పాలసీ!",
+   "say": "[stammering] ఇ… ఇది నా హోమ్ ఆఫీస్! [smugly] మేనేజర్లకి… హైబ్రిడ్ పాలసీ!",
+   "act": "caught, stammering at first, then recovering smugly as if it were an official rule; stress on హోమ్ ఆఫీస్ and హైబ్రిడ్",
+   "beat": "hybrid",
+   "sfx": [
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, '📜 HYBRID: MANAGERS ONLY 😎'",
+     "on": "హైబ్రిడ్",
+     "at": "on",
+     "level": "mid",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "rimshot",
+     "sound": "rimshot ba-dum-tss, Ramesh's dead eyes",
+     "on": "after the line",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.6
+    }
+   ],
+   "start_s": 31.301,
+   "dur_s": 3.536
+  },
+  {
+   "who": "ramesh",
+   "text": "సరే సార్... ఒక్క డౌట్... మీ క్లయింట్... కుక్కర్ ఆ?",
+   "say": "[deadpan] సరే సార్… ఒక్క డౌట్… [dramatic pause] మీ క్లయింట్… [innocently] కుక్కర్ ఆ?",
+   "act": "to the camera, calm and innocent-sounding, a slow knife; stress on క్లయింట్ and కుక్కర్",
+   "beat": "punch",
+   "sfx": [
+    {
+     "cue": "freeze",
+     "sound": "record scratch + flash pop on the freeze, then 0.3 s silence",
+     "on": "కుక్కర్ ఆ?",
+     "at": "after",
+     "level": "max",
+     "dur_s": 0.4
+    },
+    {
+     "cue": "cooker_whistle",
+     "sound": "the cooker whistles back (the client answers)",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 0.9
+    },
+    {
+     "cue": "glitch",
+     "sound": "the manager fakes a frozen screen (glitch), then 'left the meeting' bloop; Ramesh and Suresh high-five (slap)",
+     "on": "reaction",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 1.4
+    },
+    {
+     "cue": "trombone",
+     "sound": "sad trombone + tuba sting + laugh track; 'MINUTES OF MEETING' card",
+     "on": "reaction",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    },
+    {
+     "cue": "stamps",
+     "sound": "ending card: whoosh + 2 stamps",
+     "on": "card",
+     "at": "after",
+     "level": "high",
+     "dur_s": 1.2
+    }
+   ],
+   "start_s": 36.037,
+   "dur_s": 2.596
+  },
+  {
+   "who": "gopi",
+   "text": "మీ మేనేజర్ కూడా 'క్లయింట్ మీటింగ్'లో ఉంటారా? Colleague ని tag చేయండి!",
+   "say": "[playfully] మీ మేనేజర్ కూడా క్లయింట్ మీటింగ్‌లో ఉంటారా? [mischievously] Colleague ని tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say Colleague and tag clearly",
+   "beat": "cta",
+   "sfx": [
+    {
+     "cue": "bubbles",
+     "sound": "comment-bubble pops; end-card sting",
+     "on": "tag చేయండి",
+     "at": "after",
+     "level": "mid",
+     "dur_s": 0.6
+    }
+   ],
+   "start_s": 44.133,
+   "dur_s": 3.279
+  }
+ ],
+ "ending_text": "కల్చర్ ఆఫీస్‌లో... క్లయింట్ కిచెన్‌లో! 😎🍲",
+ "visual_plan": [
+  "0-1.4 s: the meeting room (window strip, clock 9:00, conference speaker, mug); the wall screen shows a video call 'TEAM SYNC · MON 9:00 AM' with the manager's camera-off 'M' tile; join chime; Ramesh and Suresh walk in; text hook '\"5 DAYS OFFICE!\"… / BOSS: CAMERA OFF 🙈', title 'వర్క్ ఫ్రమ్ ఆఫీస్! 🏢', tag 'OFFICE POLITICS · EP 10'",
+  "L1: the M tile's speaking ring pulses: 'good morning team... five days work from office!' -> 'FROM TODAY · 🏢 5 DAYS OFFICE!' stamp; needle-stop, crash zoom on Ramesh's eye twitch",
+  "L2: DHOOM punch-in on Ramesh: 'five days?!'; '🚗 MIYAPUR → OFFICE' chip, two car horns",
+  "L3: the tile preaches: 'no excuses... culture! productivity!' — '✨ CULTURE!' chip, sparkle + ding",
+  "L4: Suresh, innocent, points at the screen: '📷 MANAGER: CAMERA OFF 🤔'",
+  "L5: 'client meeting... very busy!' — '💼 \"CLIENT MEETING\" · BUSY' chip; then a pressure-cooker WHISTLE through his mic, '🔊 WHEEEEE…! 🤨'; side-eye between Ramesh and Suresh",
+  "L6: 'that's... the client office's coffee machine sound!' — '☕ COFFEE MACHINE?! 🤨', crickets, blank stares; silent follow tap",
+  "L7: Suresh, eager: 'switch the camera on once... we'll see the client office!' -> the cursor slips from mic to CAMERA and clicks -> camera on: the manager at home, checked shorts, sofa, kitchen counter, the cooker jiggling and steaming 'WHEEE!' -> FAAAH burst; '🏠 \"CLIENT MEETING\" = HOME! 🩳'",
+  "L8: the manager, stammering then smug, straightening his tie over the shorts: 'this is my home office! for managers... hybrid policy!' — '📜 HYBRID: MANAGERS ONLY 😎', rimshot",
+  "L9 PUNCH, Ramesh to camera: 'one doubt, sir... your client... is the cooker?' -> FREEZE -> 0.3 s silence -> reaction: the cooker whistles back; card '📝 MINUTES OF MEETING · క్లయింట్ = కుక్కర్ 🍲 · MANAGER WFH 🏠 · టీమ్‌కి మాత్రం 5 డేస్ ఆఫీస్! 😭'; the manager fakes a frozen screen (glitch), then 'left the meeting'; Ramesh and Suresh high-five; the moustache droops",
+  "ending card (2 stamps): 'కల్చర్ ఆఫీస్‌లో...' / 'క్లయింట్ కిచెన్‌లో! 😎🍲'",
+  "L10 Gopi badge + tag prompt + comment bubbles; end card 'SERIES: OFFICE POLITICS · EP 10' + follow/subscribe"
+ ]
+}

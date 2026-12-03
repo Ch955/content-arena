@@ -1,0 +1,38 @@
+voice phone-band 50 ms RMS p90 (pre-master): -21.4 dBFS
+pre: I=-17.7 LUFS TP=0.2 dBTP | gain +2.7 dB | final: I=-17.1 LUFS TP=-3.5 dBTP LRA=6.5 | max limiter GR -7.0 dB
+    0.15  mid   -16.6  call join chime
+    3.39  high   -3.5  STAMP: 5 DAYS OFFICE
+    4.90  high   -8.8  needle-stop (వర్క్ ఫ్రమ్ ఆఫీస్!)
+    5.12  mid   -13.7  eye-twitch tinks
+    6.09  max    -3.6  DHOOM (ఫైవ్ డేస్ ఆ?!)
+    7.53  mid   -17.7  chip pop (MIYAPUR -> OFFICE)
+    8.97  mid   -21.6  car horns (2 HRS TRAFFIC)
+   12.71  mid   -14.2  sparkle ding (CULTURE!)
+   13.40  mid   -16.5  quiz ding (PRODUCTIVITY!)
+   15.48  mid   -16.5  quiz ding (CAMERA OFF)
+   18.36  mid   -17.8  chip pop (CLIENT MEETING)
+   20.15  high   -7.3  pressure-cooker WHISTLE (చాలా బిజీ!)
+   23.16  mid   -17.7  chip pop (COFFEE MACHINE?!)
+   24.43  mid   -17.5  crickets (కాఫీ మెషిన్ సౌండ్!)
+   25.02  mid   -17.7  follow pop
+   25.50  mid   -15.0  follow tap + ding
+   29.90  mid    -7.2  mouse click (CAMERA)
+   29.96  mid   -18.3  camera-on blip
+   30.10  max    -3.5  FAAAH (camera ON: the manager at home)
+   34.02  mid   -14.2  sparkle ding (HYBRID: MANAGERS ONLY)
+   34.92  high   -5.0  rimshot ba-dum-tss (హైబ్రిడ్ పాలసీ!)
+   38.71  max    -3.9  FREEZE: record scratch + flash pop
+   39.48  high   -7.7  pressure-cooker WHISTLE back (the client answers)
+   39.68  mid   -15.7  notification ping (MINUTES OF MEETING card)
+   40.08  mid   -14.4  glitch stutter (the fake freeze)
+   40.68  mid   -19.6  leave-meeting bloop
+   40.83  mid   -12.4  high-five slap
+   40.38  high  -12.0  sad trombone wah-wah-waaah (the moustache droops)
+   40.53  high   -7.1  comedy sting: tuba bom-bom-ba-BOM (series)
+   40.28  high  -11.6  laugh track (reaction)
+   41.43  high   -3.9  ending card: whoosh + 2 STAMPS
+   46.45  mid   -16.7  comment-bubble pops
+   47.11  mid   -15.5  end-card sting
+voice peaks: [-6.5, -6.3, -6.3, -6.3, -6.3, -6.3, -6.3, -6.3, -6.3, -6.3] | bed under voice -22.3 open -13.3
+silence 0.3 s, max 0.0
+mix ok 48.81

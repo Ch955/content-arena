@@ -1,0 +1,72 @@
+{
+ "L0": {
+  "expected": "గుడ్ మార్నింగ్ టీమ్! ఈ రోజు నుండి… ఫైవ్ డేస్ వర్క్ ఫ్రమ్ ఆఫీస్!",
+  "heard": "Good morning team. ఈ రోజు నుండి 5 days work from office.",
+  "issue": "none",
+  "sim": 0.22,
+  "by": "gemini-3-flash-preview"
+ },
+ "L1": {
+  "expected": "ఫైవ్ డేస్ ఆ?! సార్, మియాపూర్ నుండి రోజూ… రెండు గంటల ట్రాఫిక్!",
+  "heard": "5 days ఆ? Sir, మియాపూర్ నుండి రోజు రెండు గంటల traffic.",
+  "issue": "second speaker",
+  "sim": 0.59,
+  "by": "gemini-3-flash-preview"
+ },
+ "L2": {
+  "expected": "నో ఎక్స్‌క్యూసెస్! ఆఫీస్‌లో ఉంటేనే… కల్చర్! ప్రొడక్టివిటీ!",
+  "heard": "No excuses. Office లో ఉంటేనే culture, productivity.",
+  "issue": "none",
+  "sim": 0.18,
+  "by": "gemini-3-flash-preview"
+ },
+ "L3": {
+  "expected": "సార్… మరి మీ కెమెరా ఆఫ్‌లో ఉంది… మీరు ఎక్కడున్నారు?",
+  "heard": "సర్, మరి మీ camera off లో ఉంది. మీరు ఎక్కడ ఉన్నారు?",
+  "issue": "none",
+  "sim": 0.73,
+  "by": "gemini-3-flash-preview"
+ },
+ "L4": {
+  "expected": "నేనా? క్లయింట్ మీటింగ్‌లో ఉన్నా… చాలా బిజీ!",
+  "heard": "నేనా? client meeting లో ఉన్నా. చాలా busy.",
+  "issue": "Background whistle sound",
+  "sim": 0.45,
+  "by": "gemini-3-flash-preview"
+ },
+ "L5": {
+  "expected": "అది… అది క్లయింట్ ఆఫీస్‌లో… కాఫీ మెషిన్ సౌండ్!",
+  "heard": "అది.. అది client office లో coffee machine sound.",
+  "issue": "none",
+  "sim": 0.22,
+  "by": "gemini-3-flash-preview"
+ },
+ "L6": {
+  "expected": "సార్, ఒక్కసారి కెమెరా ఆన్ చేయండి… క్లయింట్ ఆఫీస్ చూస్తాం!",
+  "heard": "సర్, ఒక్కసారి camera on చేయండి. client office చూస్తాం.",
+  "issue": "none",
+  "sim": 0.53,
+  "by": "gemini-3-flash-preview"
+ },
+ "L7": {
+  "expected": "ఇ… ఇది నా హోమ్ ఆఫీస్! మేనేజర్లకి… హైబ్రిడ్ పాలసీ!",
+  "heard": "ఇది.. ఇది నా home office. మేనేజర్లకి hybrid policy.",
+  "issue": "none",
+  "sim": 0.41,
+  "by": "gemini-3-flash-preview"
+ },
+ "L8": {
+  "expected": "సరే సార్… ఒక్క డౌట్… మీ క్లయింట్… కుక్కర్ ఆ?",
+  "heard": "సరే సర్, ఒక్క డౌట్. మీ client కుక్కరా?",
+  "issue": "Background dog barking sound",
+  "sim": 0.71,
+  "by": "gemini-3-flash-preview"
+ },
+ "L9": {
+  "expected": "మీ మేనేజర్ కూడా క్లయింట్ మీటింగ్‌లో ఉంటారా? Colleague ని tag చేయండి!",
+  "heard": "మీ మేనేజర్ కూడా client meeting లో ఉంటారా? colleague ని tag చేయండి.",
+  "issue": "Narration reading out instructions",
+  "sim": 0.75,
+  "by": "gemini-3-flash-preview"
+ }
+}

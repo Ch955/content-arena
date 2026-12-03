@@ -1,0 +1,200 @@
+[
+[
+"call join chime",
+"mid",
+0.15,
+0.55
+],
+[
+"STAMP: 5 DAYS OFFICE",
+"high",
+3.39,
+3.79
+],
+[
+"needle-stop (వర్క్ ఫ్రమ్ ఆఫీస్!)",
+"high",
+4.896,
+5.096
+],
+[
+"eye-twitch tinks",
+"mid",
+5.116,
+5.715999999999999
+],
+[
+"DHOOM (ఫైవ్ డేస్ ఆ?!)",
+"max",
+6.086,
+6.5360000000000005
+],
+[
+"chip pop (MIYAPUR -> OFFICE)",
+"mid",
+7.526,
+7.726
+],
+[
+"car horns (2 HRS TRAFFIC)",
+"mid",
+8.966,
+9.565999999999999
+],
+[
+"sparkle ding (CULTURE!)",
+"mid",
+12.711,
+13.111
+],
+[
+"quiz ding (PRODUCTIVITY!)",
+"mid",
+13.401000000000002,
+13.801000000000002
+],
+[
+"quiz ding (CAMERA OFF)",
+"mid",
+15.477,
+15.877
+],
+[
+"chip pop (CLIENT MEETING)",
+"mid",
+18.356,
+18.556
+],
+[
+"pressure-cooker WHISTLE (చాలా బిజీ!)",
+"high",
+20.151000000000003,
+21.051000000000002
+],
+[
+"chip pop (COFFEE MACHINE?!)",
+"mid",
+23.160999999999998,
+23.360999999999997
+],
+[
+"crickets (కాఫీ మెషిన్ సౌండ్!)",
+"mid",
+24.435,
+25.235
+],
+[
+"follow pop",
+"mid",
+25.025,
+25.224999999999998
+],
+[
+"follow tap + ding",
+"mid",
+25.505,
+26.005
+],
+[
+"mouse click (CAMERA)",
+"mid",
+29.900999999999996,
+29.960999999999995
+],
+[
+"camera-on blip",
+"mid",
+29.960999999999995,
+30.260999999999996
+],
+[
+"FAAAH (camera ON: the manager at home)",
+"max",
+30.100999999999996,
+31.100999999999996
+],
+[
+"sparkle ding (HYBRID: MANAGERS ONLY)",
+"mid",
+34.021,
+34.421
+],
+[
+"rimshot ba-dum-tss (హైబ్రిడ్ పాలసీ!)",
+"high",
+34.916999999999994,
+35.516999999999996
+],
+[
+"FREEZE: record scratch + flash pop",
+"max",
+38.712999999999994,
+39.01299999999999
+],
+[
+"pressure-cooker WHISTLE back (the client answers)",
+"high",
+39.48299999999999,
+40.28299999999999
+],
+[
+"notification ping (MINUTES OF MEETING card)",
+"mid",
+39.68299999999999,
+40.08299999999999
+],
+[
+"glitch stutter (the fake freeze)",
+"mid",
+40.08299999999999,
+40.48299999999999
+],
+[
+"leave-meeting bloop",
+"mid",
+40.68299999999999,
+41.08299999999999
+],
+[
+"high-five slap",
+"mid",
+40.83299999999999,
+40.93299999999999
+],
+[
+"sad trombone wah-wah-waaah (the moustache droops)",
+"high",
+40.382999999999996,
+41.382999999999996
+],
+[
+"comedy sting: tuba bom-bom-ba-BOM (series)",
+"high",
+40.532999999999994,
+41.532999999999994
+],
+[
+"laugh track (reaction)",
+"high",
+40.282999999999994,
+40.882999999999996
+],
+[
+"ending card: whoosh + 2 STAMPS",
+"high",
+41.43299999999999,
+42.632999999999996
+],
+[
+"comment-bubble pops",
+"mid",
+46.453,
+46.953
+],
+[
+"end-card sting",
+"mid",
+47.11200000000001,
+48.11200000000001
+]
+]
