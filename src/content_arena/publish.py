@@ -74,7 +74,8 @@ class MetaClient:
     def instagram_reel(self, ig_user_id: str, video_url: str, caption: str) -> str:
         cid = self._call("POST", f"{ig_user_id}/media", media_type="REELS", video_url=video_url,
                          caption=caption, share_to_feed="true")["id"]
-        self._wait_ready(cid, attempts=self.poll_attempts * 5)  # video processing takes minutes
+        # video processing takes minutes; 3 Dec 2026 a reel needed more than 5 (8 min fits the 15-min job)
+        self._wait_ready(cid, attempts=self.poll_attempts * 8)
         return self._call("POST", f"{ig_user_id}/media_publish", creation_id=cid)["id"]
 
     def instagram_story(self, ig_user_id: str, video_url: str) -> str:
