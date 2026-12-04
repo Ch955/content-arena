@@ -1,0 +1,412 @@
+{
+ "full": {
+  "voice_p90": -14.5,
+  "hits": {
+   "laptop slides across the table": {
+    "level": "mid",
+    "t": 0.15,
+    "vs_voice_p90_db": -7.0
+   },
+   "STAMP: DEMO BY MANAGER": {
+    "level": "high",
+    "t": 2.64,
+    "vs_voice_p90_db": 1.8
+   },
+   "sparkle ding (20 YRS EXPERIENCE)": {
+    "level": "mid",
+    "t": 6.74,
+    "vs_voice_p90_db": -7.0
+   },
+   "screen-share whoosh + blip": {
+    "level": "mid",
+    "t": 8.01,
+    "vs_voice_p90_db": -6.9
+   },
+   "chat ping ('Nice score')": {
+    "level": "mid",
+    "t": 8.76,
+    "vs_voice_p90_db": -6.6
+   },
+   "donk (NEW FEATURE?!)": {
+    "level": "mid",
+    "t": 10.19,
+    "vs_voice_p90_db": -4.8
+   },
+   "typing (password)": {
+    "level": "low",
+    "t": 11.12,
+    "vs_voice_p90_db": -16.0
+   },
+   "error buzz (WRONG 1/3)": {
+    "level": "mid",
+    "t": 11.62,
+    "vs_voice_p90_db": -3.8
+   },
+   "typing (password, again)": {
+    "level": "low",
+    "t": 11.67,
+    "vs_voice_p90_db": -3.8
+   },
+   "error buzz (WRONG 2/3)": {
+    "level": "mid",
+    "t": 12.02,
+    "vs_voice_p90_db": -4.0
+   },
+   "LOCKED: long buzzer + clunk": {
+    "level": "high",
+    "t": 12.42,
+    "vs_voice_p90_db": 9.4
+   },
+   "chip pop (SLOW)": {
+    "level": "mid",
+    "t": 13.63,
+    "vs_voice_p90_db": -6.9
+   },
+   "chip pop (WEAK)": {
+    "level": "mid",
+    "t": 15.21,
+    "vs_voice_p90_db": -7.0
+   },
+   "chip pop (DEAD)": {
+    "level": "mid",
+    "t": 15.9,
+    "vs_voice_p90_db": -7.0
+   },
+   "table slap THWUMP": {
+    "level": "high",
+    "t": 16.18,
+    "vs_voice_p90_db": 2.1
+   },
+   "quiz ding (Wi-Fi FULL)": {
+    "level": "mid",
+    "t": 18.6,
+    "vs_voice_p90_db": -7.0
+   },
+   "sparkle ding (CAPS LOCK: ON)": {
+    "level": "mid",
+    "t": 19.53,
+    "vs_voice_p90_db": -6.9
+   },
+   "crickets (Caps Lock ఆన్‌లో ఉంది!)": {
+    "level": "mid",
+    "t": 20.54,
+    "vs_voice_p90_db": -6.5
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 21.13,
+    "vs_voice_p90_db": -6.5
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 21.61,
+    "vs_voice_p90_db": -6.9
+   },
+   "needle-stop (రమేష్ కోడ్‌లో బగ్!)": {
+    "level": "high",
+    "t": 22.98,
+    "vs_voice_p90_db": 0.6
+   },
+   "FAAAH (Ramesh blamed for the Caps Lock)": {
+    "level": "max",
+    "t": 24.47,
+    "vs_voice_p90_db": 7.0
+   },
+   "chat ping ('Can Ramesh do the demo?')": {
+    "level": "mid",
+    "t": 25.32,
+    "vs_voice_p90_db": -1.5
+   },
+   "typing (Ramesh, fast)": {
+    "level": "mid",
+    "t": 26.22,
+    "vs_voice_p90_db": -7.0
+   },
+   "ta-daa (DEMO LIVE)": {
+    "level": "high",
+    "t": 26.77,
+    "vs_voice_p90_db": 0.6
+   },
+   "chat ping ('Excellent!')": {
+    "level": "mid",
+    "t": 27.02,
+    "vs_voice_p90_db": -1.3
+   },
+   "sparkle ding (MY TRAINING)": {
+    "level": "mid",
+    "t": 28.35,
+    "vs_voice_p90_db": -6.9
+   },
+   "rimshot ba-dum-tss (నా ట్రైనింగ్!)": {
+    "level": "high",
+    "t": 29.19,
+    "vs_voice_p90_db": 0.6
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 33.95,
+    "vs_voice_p90_db": 6.1
+   },
+   "maddela dhum-dhum (the drum pops up)": {
+    "level": "high",
+    "t": 34.72,
+    "vs_voice_p90_db": 7.7
+   },
+   "cracked maddela THWACK (ఓడు!)": {
+    "level": "max",
+    "t": 35.17,
+    "vs_voice_p90_db": 7.7
+   },
+   "notification ping (DEMO REPORT card)": {
+    "level": "mid",
+    "t": 35.02,
+    "vs_voice_p90_db": 7.7
+   },
+   "caps-lock key click (sheepish)": {
+    "level": "mid",
+    "t": 35.97,
+    "vs_voice_p90_db": 1.3
+   },
+   "high-five slap": {
+    "level": "mid",
+    "t": 36.17,
+    "vs_voice_p90_db": 5.1
+   },
+   "sad trombone wah-wah-waaah (the moustache droops)": {
+    "level": "high",
+    "t": 35.62,
+    "vs_voice_p90_db": 6.0
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 35.82,
+    "vs_voice_p90_db": 6.0
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 35.47,
+    "vs_voice_p90_db": 6.0
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 36.67,
+    "vs_voice_p90_db": 2.4
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 42.09,
+    "vs_voice_p90_db": -6.8
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 44.39,
+    "vs_voice_p90_db": -6.9
+   }
+  }
+ },
+ "phone>250Hz": {
+  "voice_p90": -15.8,
+  "hits": {
+   "laptop slides across the table": {
+    "level": "mid",
+    "t": 0.15,
+    "vs_voice_p90_db": -5.7
+   },
+   "STAMP: DEMO BY MANAGER": {
+    "level": "high",
+    "t": 2.64,
+    "vs_voice_p90_db": 1.2
+   },
+   "sparkle ding (20 YRS EXPERIENCE)": {
+    "level": "mid",
+    "t": 6.74,
+    "vs_voice_p90_db": -5.7
+   },
+   "screen-share whoosh + blip": {
+    "level": "mid",
+    "t": 8.01,
+    "vs_voice_p90_db": -5.7
+   },
+   "chat ping ('Nice score')": {
+    "level": "mid",
+    "t": 8.76,
+    "vs_voice_p90_db": -5.7
+   },
+   "donk (NEW FEATURE?!)": {
+    "level": "mid",
+    "t": 10.19,
+    "vs_voice_p90_db": -5.7
+   },
+   "typing (password)": {
+    "level": "low",
+    "t": 11.12,
+    "vs_voice_p90_db": -14.7
+   },
+   "error buzz (WRONG 1/3)": {
+    "level": "mid",
+    "t": 11.62,
+    "vs_voice_p90_db": -5.3
+   },
+   "typing (password, again)": {
+    "level": "low",
+    "t": 11.67,
+    "vs_voice_p90_db": -5.3
+   },
+   "error buzz (WRONG 2/3)": {
+    "level": "mid",
+    "t": 12.02,
+    "vs_voice_p90_db": -5.7
+   },
+   "LOCKED: long buzzer + clunk": {
+    "level": "high",
+    "t": 12.42,
+    "vs_voice_p90_db": 1.8
+   },
+   "chip pop (SLOW)": {
+    "level": "mid",
+    "t": 13.63,
+    "vs_voice_p90_db": -5.8
+   },
+   "chip pop (WEAK)": {
+    "level": "mid",
+    "t": 15.21,
+    "vs_voice_p90_db": -5.8
+   },
+   "chip pop (DEAD)": {
+    "level": "mid",
+    "t": 15.9,
+    "vs_voice_p90_db": -5.8
+   },
+   "table slap THWUMP": {
+    "level": "high",
+    "t": 16.18,
+    "vs_voice_p90_db": -0.7
+   },
+   "quiz ding (Wi-Fi FULL)": {
+    "level": "mid",
+    "t": 18.6,
+    "vs_voice_p90_db": -5.7
+   },
+   "sparkle ding (CAPS LOCK: ON)": {
+    "level": "mid",
+    "t": 19.53,
+    "vs_voice_p90_db": -5.7
+   },
+   "crickets (Caps Lock ఆన్‌లో ఉంది!)": {
+    "level": "mid",
+    "t": 20.54,
+    "vs_voice_p90_db": -5.3
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 21.13,
+    "vs_voice_p90_db": -5.3
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 21.61,
+    "vs_voice_p90_db": -5.7
+   },
+   "needle-stop (రమేష్ కోడ్‌లో బగ్!)": {
+    "level": "high",
+    "t": 22.98,
+    "vs_voice_p90_db": 1.8
+   },
+   "FAAAH (Ramesh blamed for the Caps Lock)": {
+    "level": "max",
+    "t": 24.47,
+    "vs_voice_p90_db": 6.8
+   },
+   "chat ping ('Can Ramesh do the demo?')": {
+    "level": "mid",
+    "t": 25.32,
+    "vs_voice_p90_db": -0.4
+   },
+   "typing (Ramesh, fast)": {
+    "level": "mid",
+    "t": 26.22,
+    "vs_voice_p90_db": -5.7
+   },
+   "ta-daa (DEMO LIVE)": {
+    "level": "high",
+    "t": 26.77,
+    "vs_voice_p90_db": 1.5
+   },
+   "chat ping ('Excellent!')": {
+    "level": "mid",
+    "t": 27.02,
+    "vs_voice_p90_db": -0.2
+   },
+   "sparkle ding (MY TRAINING)": {
+    "level": "mid",
+    "t": 28.35,
+    "vs_voice_p90_db": -5.7
+   },
+   "rimshot ba-dum-tss (నా ట్రైనింగ్!)": {
+    "level": "high",
+    "t": 29.19,
+    "vs_voice_p90_db": 1.8
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 33.95,
+    "vs_voice_p90_db": 6.5
+   },
+   "maddela dhum-dhum (the drum pops up)": {
+    "level": "high",
+    "t": 34.72,
+    "vs_voice_p90_db": 7.0
+   },
+   "cracked maddela THWACK (ఓడు!)": {
+    "level": "max",
+    "t": 35.17,
+    "vs_voice_p90_db": 7.0
+   },
+   "notification ping (DEMO REPORT card)": {
+    "level": "mid",
+    "t": 35.02,
+    "vs_voice_p90_db": 7.0
+   },
+   "caps-lock key click (sheepish)": {
+    "level": "mid",
+    "t": 35.97,
+    "vs_voice_p90_db": 1.6
+   },
+   "high-five slap": {
+    "level": "mid",
+    "t": 36.17,
+    "vs_voice_p90_db": 4.2
+   },
+   "sad trombone wah-wah-waaah (the moustache droops)": {
+    "level": "high",
+    "t": 35.62,
+    "vs_voice_p90_db": 4.5
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 35.82,
+    "vs_voice_p90_db": 4.5
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 35.47,
+    "vs_voice_p90_db": 4.0
+   },
+   "ending card: whoosh + 2 STAMPS": {
+    "level": "high",
+    "t": 36.67,
+    "vs_voice_p90_db": 0.7
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 42.09,
+    "vs_voice_p90_db": -5.7
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 44.39,
+    "vs_voice_p90_db": -5.7
+   }
+  }
+ }
+}

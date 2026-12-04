@@ -1,0 +1,45 @@
+voice phone-band 50 ms RMS p90 (pre-master): -21.6 dBFS
+pre: I=-17.1 LUFS TP=1.2 dBTP | gain +2.1 dB | final: I=-17.8 LUFS TP=-3.5 dBTP LRA=8.1 | max limiter GR -11.9 dB
+    0.15  mid   -13.2  laptop slides across the table
+    2.64  high   -3.5  STAMP: DEMO BY MANAGER
+    6.74  mid   -15.0  sparkle ding (20 YRS EXPERIENCE)
+    8.01  mid   -13.2  screen-share whoosh + blip
+    8.76  mid   -16.5  chat ping ('Nice score')
+   10.19  mid   -13.2  donk (NEW FEATURE?!)
+   11.12  low   -14.9  typing (password)
+   11.62  mid   -18.0  error buzz (WRONG 1/3)
+   11.67  low   -12.6  typing (password, again)
+   12.02  mid   -18.0  error buzz (WRONG 2/3)
+   12.42  high   -3.8  LOCKED: long buzzer + clunk
+   13.63  mid   -18.5  chip pop (SLOW)
+   15.21  mid   -18.5  chip pop (WEAK)
+   15.90  mid   -18.6  chip pop (DEAD)
+   16.18  high   -4.5  table slap THWUMP
+   18.60  mid   -17.2  quiz ding (Wi-Fi FULL)
+   19.53  mid   -15.0  sparkle ding (CAPS LOCK: ON)
+   20.54  mid   -18.3  crickets (Caps Lock ఆన్‌లో ఉంది!)
+   21.13  mid   -18.5  follow pop
+   21.61  mid   -15.5  follow tap + ding
+   22.98  high   -8.5  needle-stop (రమేష్ కోడ్‌లో బగ్!)
+   24.47  max    -3.5  FAAAH (Ramesh blamed for the Caps Lock)
+   25.32  mid   -19.4  chat ping ('Can Ramesh do the demo?')
+   26.22  mid    -7.3  typing (Ramesh, fast)
+   26.77  high   -8.8  ta-daa (DEMO LIVE)
+   27.02  mid   -16.5  chat ping ('Excellent!')
+   28.35  mid   -15.0  sparkle ding (MY TRAINING)
+   29.19  high   -5.6  rimshot ba-dum-tss (నా ట్రైనింగ్!)
+   33.95  max    -3.5  FREEZE: record scratch + flash pop
+   34.72  high   -3.9  maddela dhum-dhum (the drum pops up)
+   35.17  max    -7.2  cracked maddela THWACK (ఓడు!)
+   35.02  mid   -16.8  notification ping (DEMO REPORT card)
+   35.97  mid    -8.3  caps-lock key click (sheepish)
+   36.17  mid   -13.4  high-five slap
+   35.62  high  -13.5  sad trombone wah-wah-waaah (the moustache droops)
+   35.82  high   -8.6  comedy sting: tuba bom-bom-ba-BOM (series)
+   35.47  high  -13.0  laugh track (reaction)
+   36.67  high   -3.5  ending card: whoosh + 2 STAMPS
+   42.09  mid   -17.4  comment-bubble pops
+   44.39  mid   -16.2  end-card sting
+voice peaks: [-6.9, -6.9, -6.9, -6.9, -7.8, -6.9, -6.9, -6.9, -6.9, -6.9] | bed under voice -21.7 open -14.0
+silence 0.3 s, max 0.0
+mix ok 46.09

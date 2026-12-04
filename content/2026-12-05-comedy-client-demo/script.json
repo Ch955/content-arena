@@ -1,0 +1,289 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "రమేష్, పక్కకి జరుగు! క్లయింట్ డెమో... నేనే ఇస్తా!",
+   "say": "[bossily] రమేష్, పక్కకి జరుగు! [grandly] క్లయింట్ డెమో… నేనే ఇస్తా!",
+   "act": "bossy and grand, pulling the laptop away from a junior; stress on నేనే",
+   "beat": "demo",
+   "sfx": [
+    {
+     "cue": "slide",
+     "sound": "the laptop slides across the table (intro)",
+     "on": "intro",
+     "at": "before",
+     "level": "mid"
+    },
+    {
+     "cue": "stamp",
+     "sound": "'TONIGHT · US CLIENT · 🎤 DEMO BY: MANAGER 😎' stamp",
+     "on": "నేనే ఇస్తా",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 1.0,
+   "dur_s": 2.195
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్, ఒక్కసారి... ప్రాక్టీస్ చేద్దామా?",
+   "say": "[worried] సార్, ఒక్కసారి… [carefully] ప్రాక్టీస్ చేద్దామా?",
+   "act": "polite but worried, a careful suggestion; stress on ప్రాక్టీస్",
+   "beat": "practice",
+   "sfx": [],
+   "start_s": 3.545,
+   "dur_s": 1.872
+  },
+  {
+   "who": "manager",
+   "text": "ప్రాక్టీస్ ఆ? నాకు ఇరవై ఏళ్ళ ఎక్స్‌పీరియన్స్!",
+   "say": "[scoffing] ప్రాక్టీస్ ఆ? [proudly] నాకు ఇరవై ఏళ్ళ ఎక్స్‌పీరియన్స్!",
+   "act": "offended and proud, dismissive laugh in the voice; stress on ఇరవై ఏళ్ళ",
+   "beat": "twenty",
+   "sfx": [
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, '⭐ 20 YRS EXPERIENCE 😎' chip",
+     "on": "ఇరవై ఏళ్ళ",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "share",
+     "sound": "screen-share whoosh + blip: the shared window is a live cricket score; chat ping 'Nice score 🏏🙂'",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 5.767,
+   "dur_s": 2.247
+  },
+  {
+   "who": "manager",
+   "text": "అది... అది కొత్త ఫీచర్!",
+   "say": "[flustered] అది… అది కొత్త ఫీచర్!",
+   "act": "caught, flustered, inventing an excuse on the spot; stress on కొత్త ఫీచర్",
+   "beat": "feature",
+   "sfx": [
+    {
+     "cue": "donk",
+     "sound": "donk, '🆕 \"NEW FEATURE\"?! 🤨' chip",
+     "on": "కొత్త ఫీచర్",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "login",
+     "sound": "typing, error buzz x2 (WRONG 1/3, 2/3), LOCKED long buzzer + clunk",
+     "on": "after the line",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 9.514,
+   "dur_s": 1.508
+  },
+  {
+   "who": "manager",
+   "text": "ఈ ల్యాప్‌టాప్ స్లో! Wi-Fi వీక్! మౌస్ కూడా పని చేయట్లేదు!",
+   "say": "[irritated] ఈ ల్యాప్‌టాప్ స్లో! Wi-Fi వీక్! [annoyed] మౌస్ కూడా పని చేయట్లేదు!",
+   "act": "irritated, blaming everything fast, slapping the table; stress on స్లో, వీక్ and మౌస్",
+   "beat": "blame_tools",
+   "sfx": [
+    {
+     "cue": "pops",
+     "sound": "three chip pops: 💻 SLOW ❌ / 📶 WEAK ❌ / 🖱️ DEAD ❌",
+     "on": "స్లో / వీక్ / మౌస్",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "thwump",
+     "sound": "the manager slaps the table",
+     "on": "పని చేయట్లేదు",
+     "at": "on",
+     "level": "high"
+    }
+   ],
+   "start_s": 12.622,
+   "dur_s": 4.465
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... Wi-Fi ఫుల్ ఉంది... మీ Caps Lock ఆన్‌లో ఉంది!",
+   "say": "[innocently] సార్… Wi-Fi ఫుల్ ఉంది… [helpfully] మీ Caps Lock ఆన్‌లో ఉంది!",
+   "act": "innocent and helpful, genuinely trying to help, no sarcasm; say Wi-Fi and Caps Lock clearly in English",
+   "beat": "caps",
+   "sfx": [
+    {
+     "cue": "ding",
+     "sound": "quiz ding, the Wi-Fi chip flips to 📶 FULL ✅",
+     "on": "ఫుల్ ఉంది",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, '⇪ CAPS LOCK: ON 🤦' chip + the indicator on screen flashes",
+     "on": "Caps Lock",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "crickets",
+     "sound": "crickets, blank stares, then the silent follow tap",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 17.487,
+   "dur_s": 2.921
+  },
+  {
+   "who": "manager",
+   "text": "అయితే... ఇది రమేష్ కోడ్‌లో బగ్!",
+   "say": "[defensively] అయితే… [accusingly] ఇది రమేష్ కోడ్‌లో బగ్!",
+   "act": "pointing a finger, shamelessly shifting the blame, loud and certain; stress on రమేష్ and బగ్",
+   "beat": "bug",
+   "sfx": [
+    {
+     "cue": "needle_stop",
+     "sound": "needle-stop, '🐞 RAMESH'S CODE?! 😳' chip",
+     "on": "రమేష్ కోడ్‌లో బగ్",
+     "at": "on",
+     "level": "high"
+    },
+    {
+     "cue": "faaah",
+     "sound": "FAAAH: crash zoom on Ramesh",
+     "on": "after the line",
+     "at": "after",
+     "level": "max"
+    },
+    {
+     "cue": "takeover",
+     "sound": "chat ping 'Can Ramesh do the demo please? 🙏', fast typing, ta-daa DEMO LIVE, chat ping 'Excellent! 👏👏'",
+     "on": "after",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 22.308,
+   "dur_s": 2.08
+  },
+  {
+   "who": "manager",
+   "text": "చూశారా? నా టీమ్... నా ట్రైనింగ్!",
+   "say": "[smugly] చూశారా? [proudly] నా టీమ్… నా ట్రైనింగ్!",
+   "act": "instantly smug again, taking credit with a proud chest; stress on నా ట్రైనింగ్",
+   "beat": "training",
+   "sfx": [
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, '🏆 \"MY TRAINING\" 😎' chip",
+     "on": "నా ట్రైనింగ్",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "rimshot",
+     "sound": "rimshot ba-dum-tss",
+     "on": "after the line",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 27.088,
+   "dur_s": 2.025
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... ఆడలేక... మద్దెల ఓడు అన్నట్టుంది!",
+   "say": "[deadpan] సార్… [slowly] ఆడలేక… మద్దెల ఓడు అన్నట్టుంది!",
+   "act": "to the camera, calm, dry and slow like a knife, every word of the old proverb clear; stress on ఆడలేక and మద్దెల ఓడు",
+   "beat": "punch_sametha",
+   "sfx": [
+    {
+     "cue": "freeze",
+     "sound": "record scratch + FREEZE, 0.3 s silence",
+     "on": "after the line",
+     "at": "after",
+     "level": "max"
+    },
+    {
+     "cue": "maddela",
+     "sound": "the maddela pops up: dhum-dhum, then the cracked THWACK ('ఓడు! 💥')",
+     "on": "reaction",
+     "at": "after",
+     "level": "max"
+    },
+    {
+     "cue": "report",
+     "sound": "notification ping, the DEMO REPORT card; caps-lock key click; high five; sad trombone; tuba sting; laugh",
+     "on": "reaction",
+     "at": "after",
+     "level": "high"
+    },
+    {
+     "cue": "stamps",
+     "sound": "ending card: whoosh + 3 stamps 'ఆడలేక...' / 'మద్దెల ఓడు! 🥁' / 'CAN'T DANCE? BLAME THE DRUM.'",
+     "on": "card",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 30.213,
+   "dur_s": 3.654
+  },
+  {
+   "who": "gopi",
+   "text": "మీ ఆఫీస్‌లో కూడా 'Wi-Fi వీక్' బాస్ ఉన్నారా? Colleague ని tag చేయండి!",
+   "say": "[playfully] మీ ఆఫీస్‌లో కూడా Wi-Fi వీక్ బాస్ ఉన్నారా? [mischievously] Colleague ని tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say Colleague and tag clearly",
+   "beat": "cta",
+   "sfx": [
+    {
+     "cue": "bubbles",
+     "sound": "comment-bubble pops",
+     "on": "tag",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "end_sting",
+     "sound": "end-card sting",
+     "on": "end",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 39.367,
+   "dur_s": 5.324
+  }
+ ],
+ "ending_text": "ఆడలేక... మద్దెల ఓడు! 🥁 (CAN'T DANCE? BLAME THE DRUM.)",
+ "sametha": {
+  "text": "ఆడలేక మద్దెల ఓడు",
+  "spoken_as": "ఆడలేక మద్దెల ఓడు అన్నట్టుంది",
+  "meaning": "Unable to dance, (the dancer) says the maddela (drum) is cracked = a bad workman blames his tools",
+  "source": "https://te.wiktionary.org/wiki/ఆడలేక_మద్దెల_ఓడు_అన్నట్లు"
+ },
+ "visual_plan": [
+  "0-1.0 s: the meeting room at NIGHT (dark window with generic city lights + a moon, the clock at 9:00 PM); the wall screen: the client's call 'CLIENT DEMO · 9:00 PM IST', the client's camera-off 'C' tile 'Waiting for the presenter…'; the manager drags Ramesh's laptop over to himself; text hook '\"I'LL DO THE DEMO!\"… / BOSS vs CAPS LOCK 🔒', title 'క్లయింట్ డెమో! 💻', tag 'OFFICE POLITICS · EP 11'",
+  "L1: the manager, chest out -> 'TONIGHT · US CLIENT · 🎤 DEMO BY: MANAGER 😎' stamp",
+  "L2: Ramesh, worried, hands together: 'shall we practise once?'",
+  "L3: the manager scoffs, finger up -> '⭐ 20 YRS EXPERIENCE 😎' with sparkles",
+  "SHARE: the screen shows a generic LIVE SCORE (245/3, no teams) + 'You are sharing your screen'; the client chats 'Nice score 🏏🙂'; Ramesh's side-eye to camera",
+  "L4: sweating: 'that's... a new feature!' -> the login: password dots, WRONG 1/3, 2/3 (the field shakes), 🔒 ACCOUNT LOCKED",
+  "L5: angry, three chips SLOW / WEAK / DEAD, slaps the table",
+  "L6: Suresh points: the Wi-Fi chip flips to FULL ✅; zoom on the '⇪ ON' indicator ringed in red, '⇪ CAPS LOCK: ON 🤦' -> crickets, blank stares, silent follow tap",
+  "L7: the manager points at Ramesh: '🐞 RAMESH'S CODE?! 😳' -> FAAAH (burst behind Ramesh, hands on his head)",
+  "the client: 'Can Ramesh do the demo please? 🙏' -> Ramesh slides to the laptop, the manager is nudged aside, fast typing -> the dashboard, ✅ DEMO LIVE, 'Excellent! 👏👏'",
+  "L8: 'see? my team... my training!' (🏆 chip), rimshot, wide shot",
+  "L9 punch to camera: the sametha 'సార్... ఆడలేక... మద్దెల ఓడు అన్నట్టుంది!' -> FREEZE -> silence -> reaction: a maddela pops up on the table (dhum-dhum), cracks (THWACK, 'ఓడు! 💥'); the DEMO REPORT card (💻 OK ✅ 📶 OK ✅ 🖱️ OK ✅ · రమేష్ కోడ్ ✅ 🐞 = 0 · అసలు బగ్ = కీబోర్డ్ ముందు! 😅); the manager sheepishly turns Caps Lock off; high five -> ending card 'ఆడలేక...' / 'మద్దెల ఓడు! 🥁' / 'CAN'T DANCE? BLAME THE DRUM.'",
+  "L10 Gopi badge + tag prompt + three comment bubbles -> end card 'SERIES: OFFICE POLITICS · EP 11', follow/subscribe"
+ ]
+}
