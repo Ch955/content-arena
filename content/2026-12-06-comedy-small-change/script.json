@@ -1,0 +1,334 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "ఆగండి! రిలీజ్ ముందు... ఒక్క చిన్న మార్పు!",
+   "say": "[bossily] ఆగండి! [casually] రిలీజ్ ముందు… ఒక్క చిన్న మార్పు!",
+   "act": "bursting in at night, bossy and casual at once, as if it is nothing; stress on ఒక్క చిన్న",
+   "beat": "small_change",
+   "sfx": [
+    {
+     "cue": "creak",
+     "sound": "door creak, the manager walks in (intro)",
+     "on": "intro",
+     "at": "before",
+     "level": "mid"
+    },
+    {
+     "cue": "stamp",
+     "sound": "'10:58 PM · RELEASE TOMORROW · 🛠️ \"JUST ONE SMALL CHANGE\"' stamp",
+     "on": "చిన్న మార్పు",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 1.0,
+   "dur_s": 2.163
+  },
+  {
+   "who": "manager",
+   "text": "ఈ బటన్... బ్లూ వద్దు, ఆరెంజ్ చేయండి!",
+   "say": "[confidently] ఈ బటన్… బ్లూ వద్దు, [proudly] ఆరెంజ్ చేయండి!",
+   "act": "pointing at the screen, very sure of his taste; say బ్లూ and ఆరెంజ్ clearly; stress on ఆరెంజ్",
+   "beat": "orange",
+   "sfx": [
+    {
+     "cue": "donk",
+     "sound": "donk, '🔵 BLUE ➜ 🟠 ORANGE?!' chip",
+     "on": "ఆరెంజ్",
+     "at": "on",
+     "level": "mid"
+    }
+   ],
+   "start_s": 3.513,
+   "dur_s": 1.954
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్, రేపే రిలీజ్... ఇప్పుడు ముట్టుకుంటే రిస్క్!",
+   "say": "[worried] సార్, రేపే రిలీజ్… [carefully] ఇప్పుడు ముట్టుకుంటే రిస్క్!",
+   "act": "polite but worried, a careful warning; stress on రేపే and రిస్క్",
+   "beat": "risk",
+   "sfx": [],
+   "start_s": 5.818,
+   "dur_s": 2.291
+  },
+  {
+   "who": "manager",
+   "text": "రెండు నిమిషాల పని! ఏం కాదు!",
+   "say": "[dismissively] రెండు నిమిషాల పని! [confidently] ఏం కాదు!",
+   "act": "dismissive, waving it away, overconfident; stress on రెండు నిమిషాల",
+   "beat": "two_minutes",
+   "sfx": [
+    {
+     "cue": "ding",
+     "sound": "quiz ding, '⏱️ \"2 MINUTES\" 😎' chip",
+     "on": "రెండు నిమిషాల",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "change",
+     "sound": "typing 'orange' (low), ENTER click, a poof as the button vanishes, TESTS FAILED long buzzer + clunk",
+     "on": "after the line",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 8.459,
+   "dur_s": 1.592
+  },
+  {
+   "who": "manager",
+   "text": "ఏంటి?! బటన్ ఎక్కడికి పోయింది?!",
+   "say": "[shocked] ఏంటి?! [confused] బటన్ ఎక్కడికి పోయింది?!",
+   "act": "shocked and confused, staring at the screen; stress on ఎక్కడికి",
+   "beat": "where_button",
+   "sfx": [],
+   "start_s": 12.451,
+   "dur_s": 1.261
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... బటన్ ఉంది... బ్యాక్‌గ్రౌండ్ కూడా ఆరెంజే కదా!",
+   "say": "[innocently] సార్… బటన్ ఉంది… [helpfully] బ్యాక్‌గ్రౌండ్ కూడా ఆరెంజే కదా!",
+   "act": "innocent and helpful, genuinely explaining, no sarcasm; say బటన్ and బ్యాక్‌గ్రౌండ్ clearly; stress on ఆరెంజే",
+   "beat": "orange_bg",
+   "sfx": [
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, the dashed ghost outline of the invisible button",
+     "on": "బటన్ ఉంది",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "pop",
+     "sound": "chip pop '🟠 + 🟠 = 👻 INVISIBLE BUTTON'",
+     "on": "ఆరెంజే",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "crickets",
+     "sound": "crickets, blank stares, then the silent follow tap",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 14.113,
+   "dur_s": 3.006
+  },
+  {
+   "who": "manager",
+   "text": "అయితే బ్యాక్‌గ్రౌండ్ మార్చండి! ఈ రాత్రి ఎవరూ ఇంటికి వెళ్ళొద్దు!",
+   "say": "[bossily] అయితే బ్యాక్‌గ్రౌండ్ మార్చండి! [loudly] ఈ రాత్రి ఎవరూ ఇంటికి వెళ్ళొద్దు!",
+   "act": "loud and bossy, digging the hole deeper, giving an order; stress on ఎవరూ ఇంటికి",
+   "beat": "no_home",
+   "sfx": [
+    {
+     "cue": "needle_stop",
+     "sound": "needle-stop, '🏠❌ NOBODY GOES HOME?! 😳' chip",
+     "on": "ఎవరూ ఇంటికి",
+     "at": "on",
+     "level": "high"
+    },
+    {
+     "cue": "faaah",
+     "sound": "FAAAH: Ramesh + Suresh, hands on heads",
+     "on": "after the line",
+     "at": "after",
+     "level": "max"
+    },
+    {
+     "cue": "timelapse",
+     "sound": "time-lapse ticks + whirr to 2 AM (colours cycle, mugs pile up)",
+     "on": "after",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 19.019,
+   "dur_s": 2.83
+  },
+  {
+   "who": "manager",
+   "text": "పింక్ ట్రై చేయండి... లేదా పర్పుల్!",
+   "say": "[casually] పింక్ ట్రై చేయండి… [excitedly] లేదా పర్పుల్!",
+   "act": "2 AM, sipping coffee, totally relaxed while the team suffers, inventing new colours like a fashion designer; stress on పింక్ and పర్పుల్",
+   "beat": "pink",
+   "sfx": [
+    {
+     "cue": "slurp",
+     "sound": "coffee slurp (the manager)",
+     "on": "before the line",
+     "at": "before",
+     "level": "mid"
+    },
+    {
+     "cue": "pop",
+     "sound": "chip pop '🩷 PINK? 💜 PURPLE? ☕'",
+     "on": "పింక్",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "timelapse",
+     "sound": "time-lapse ticks + whirr to 5 AM (the manager dozes: Z z z)",
+     "on": "after the line",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 23.849,
+   "dur_s": 2.022
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... అంతా పాత బ్లూకే మార్చేశా!",
+   "say": "[tiredly] సార్… [flatly] అంతా పాత బ్లూకే మార్చేశా!",
+   "act": "5 AM, exhausted and sleepy, but relieved, flatly reporting; stress on పాత బ్లూకే",
+   "beat": "old_blue",
+   "sfx": [
+    {
+     "cue": "undo",
+     "sound": "ENTER click + rewind whoosh, '↩ UNDO ALL CHANGES'",
+     "on": "పాత బ్లూకే",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "tada",
+     "sound": "ta-daa, ✅ 248/248 ALL PASS",
+     "on": "after the line",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 27.071,
+   "dur_s": 3.236
+  },
+  {
+   "who": "manager",
+   "text": "చూశారా? బ్లూనే బెస్ట్... నా ఐడియా!",
+   "say": "[smugly] చూశారా? బ్లూనే బెస్ట్… [proudly] నా ఐడియా!",
+   "act": "instantly smug, taking credit for the colour he wanted gone, proud chest; stress on నా ఐడియా",
+   "beat": "my_idea",
+   "sfx": [
+    {
+     "cue": "sparkle",
+     "sound": "sparkle ding, '💡 \"MY IDEA\" 😎' chip",
+     "on": "నా ఐడియా",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "rimshot",
+     "sound": "rimshot ba-dum-tss",
+     "on": "after the line",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 31.607,
+   "dur_s": 1.959
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... అడుసు తొక్కనేల... కాలు కడగనేల!",
+   "say": "[deadpan] సార్… [slowly] అడుసు తొక్కనేల… కాలు కడగనేల!",
+   "act": "to the camera, tired after the all-nighter, calm, dry and slow like a knife, quoting an old Telugu proverb; every word clear; stress on అడుసు and కడగనేల",
+   "beat": "punch_sametha",
+   "sfx": [
+    {
+     "cue": "freeze",
+     "sound": "record scratch + FREEZE, 0.3 s silence (the music bed is cut before the line, so the proverb is said over silence)",
+     "on": "after the line",
+     "at": "after",
+     "level": "max"
+    },
+    {
+     "cue": "splosh",
+     "sound": "a shoe falls (whoosh) and SPLOSHes into a mud puddle ('అడుసు! 💥')",
+     "on": "reaction",
+     "at": "after",
+     "level": "max"
+    },
+    {
+     "cue": "splash",
+     "sound": "a bucket of water SPLASHes the shoe clean (✨); the SMALL CHANGE REPORT ping; laugh; tuba sting",
+     "on": "reaction",
+     "at": "after",
+     "level": "high"
+    },
+    {
+     "cue": "villain",
+     "sound": "villain sting: the manager's finger goes up again, '☝️ \"ONE MORE SMALL CHANGE…\" 😈' (the loop)",
+     "on": "reaction",
+     "at": "after",
+     "level": "mid"
+    },
+    {
+     "cue": "stamps",
+     "sound": "ending card: whoosh + 3 stamps 'అడుసు తొక్కనేల...' / 'కాలు కడగనేల! 🦶' / 'WHY STEP IN THE MUD, THEN WASH YOUR FEET?'",
+     "on": "card",
+     "at": "after",
+     "level": "high"
+    }
+   ],
+   "start_s": 34.665,
+   "dur_s": 4.424
+  },
+  {
+   "who": "gopi",
+   "text": "మీ బాస్ కూడా 'చిన్న మార్పు' అంటారా? Colleague ని tag చేయండి!",
+   "say": "[playfully] మీ బాస్ కూడా చిన్న మార్పు అంటారా? [mischievously] Colleague ని tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say చిన్న మార్పు, Colleague and tag clearly",
+   "beat": "cta",
+   "sfx": [
+    {
+     "cue": "bubbles",
+     "sound": "comment-bubble pops",
+     "on": "tag",
+     "at": "on",
+     "level": "mid"
+    },
+    {
+     "cue": "end_sting",
+     "sound": "end-card sting",
+     "on": "end",
+     "at": "after",
+     "level": "mid"
+    }
+   ],
+   "start_s": 44.589,
+   "dur_s": 2.836
+  }
+ ],
+ "ending_text": "అడుసు తొక్కనేల... కాలు కడగనేల! 🦶 (WHY STEP IN THE MUD, THEN WASH YOUR FEET?)",
+ "sametha": {
+  "text": "అడుసు తొక్కనేల కాలు కడగనేల",
+  "spoken_as": "సార్... అడుసు తొక్కనేల... కాలు కడగనేల!",
+  "meaning": "Why step in the mud (అడుసు = mud, mire), and then (have to) wash your feet? = why knowingly walk into trouble and then struggle to clean it up",
+  "source": "https://te.wiktionary.org/wiki/అడుసు_తొక్కనేల_కాలు_కడగనేల ; https://tv9telugu.com/lifestyle/adusu-thokkanela-kaalu-kadaganela-do-you-know-the-meaning-of-this-telugu-proverb-1946574.html"
+ },
+ "visual_plan": [
+  "0-1.0 s: the meeting room at NIGHT (dark window, generic city lights, the clock at 10:58 PM); the wall screen: our own generic release dashboard '🚀 RELEASE · TOMORROW 9:00 AM', an app preview (orange background, a blue LOGIN button), TESTS ✅ 248/248, the code strip 'button: blue;'; Ramesh stretches, done for the day; the manager walks in from the right; text hook '\"JUST ONE SMALL CHANGE!\" / …AT 10:58 PM 😱', title 'చిన్న మార్పు! 🛠️', tag 'OFFICE POLITICS · EP 12'",
+  "L1: finger up -> the stamp '10:58 PM · RELEASE TOMORROW / 🛠️ \"JUST ONE SMALL CHANGE\"'",
+  "L2: points at the screen -> '🔵 BLUE ➜ 🟠 ORANGE?!'",
+  "L3: Ramesh, worried: 'release tomorrow... a risk!'",
+  "L4: waves it away -> '⏱️ \"2 MINUTES\" 😎'",
+  "THE CHANGE: the code strip types 'button: orange;', ENTER -> the button turns orange on the orange background and VANISHES (poof) -> ❌ 37 FAILED, ⛔ RELEASE BLOCKED",
+  "L5: 'where did the button go?!' (hands out, sweat)",
+  "L6: Suresh points: a dashed ghost outline shows the button is still there -> '🟠 + 🟠 = 👻 INVISIBLE BUTTON' -> crickets, silent follow tap",
+  "L7: 'then change the background! nobody goes home tonight!' -> '🏠❌ NOBODY GOES HOME?! 😳' -> FAAAH (Ramesh + Suresh)",
+  "TIME-LAPSE 1: the clock spins 11 PM -> 2 AM, the app background cycles colours (green, yellow, teal, indigo…), failures climb 37 -> 112, coffee mugs pile up, panda eyes; chips '🕚 11 PM · ❌ 37', '🕑 2 AM · ☕☕☕'",
+  "L8: the manager sips coffee: 'try pink... or purple!' (the screen turns pink, then purple) -> '🩷 PINK? 💜 PURPLE? ☕'",
+  "TIME-LAPSE 2: to 5 AM, the window turns to dawn, the manager dozes standing (Z z z), Suresh nods off, failures 205; '🕔 5 AM · 😵'",
+  "L9: Ramesh, exhausted: 'sir... I changed it all back to the old blue' -> '↩ UNDO ALL CHANGES' -> the blue button is back, ✅ 248/248 ALL PASS",
+  "L10: 'see? blue is the best... my idea!' (💡 chip, sparkles), rimshot, wide",
+  "L11 punch to camera: the sametha 'సార్... అడుసు తొక్కనేల... కాలు కడగనేల!' -> FREEZE -> silence -> reaction: a shoe falls and SPLOSHes into a mud puddle ('అడుసు! 💥'), a bucket of water splashes it clean (✨); the card '📝 SMALL CHANGE REPORT · 🛠️ 1 LINE ⏰ 6 HOURS ☕ ×6 · ఫలితం: అదే బ్లూ! 🔵 · రిలీజ్ = సేఫ్... నిద్ర = 0 😅'; Suresh laughs; then the manager's finger goes up again: '☝️ \"ONE MORE SMALL CHANGE…\" 😈' (Ramesh + Suresh: hands on heads) = the loop -> ending card 'అడుసు తొక్కనేల...' / 'కాలు కడగనేల! 🦶' / 'WHY STEP IN THE MUD, THEN WASH YOUR FEET?'",
+  "L12 Gopi badge + tag prompt + three comment bubbles -> end card 'SERIES: OFFICE POLITICS · EP 12', follow/subscribe"
+ ]
+}

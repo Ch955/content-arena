@@ -1,0 +1,212 @@
+[
+[
+"door creak (the manager walks in)",
+"mid",
+0.05,
+0.5
+],
+[
+"STAMP: JUST ONE SMALL CHANGE",
+"high",
+2.7129999999999996,
+3.1129999999999995
+],
+[
+"donk (BLUE -> ORANGE?!)",
+"mid",
+4.803,
+5.203
+],
+[
+"quiz ding (2 MINUTES)",
+"mid",
+8.609,
+9.009
+],
+[
+"typing (orange)",
+"low",
+10.201,
+10.601
+],
+[
+"ENTER key click",
+"mid",
+11.151,
+11.211
+],
+[
+"poof (the button vanishes)",
+"mid",
+11.350999999999999,
+11.651
+],
+[
+"TESTS FAILED: long buzzer + clunk",
+"high",
+11.901,
+12.501
+],
+[
+"sparkle ding (the ghost outline)",
+"mid",
+14.823,
+15.223
+],
+[
+"chip pop (INVISIBLE BUTTON)",
+"mid",
+16.262999999999998,
+16.462999999999997
+],
+[
+"crickets (ఆరెంజే కదా!)",
+"mid",
+17.249,
+18.049
+],
+[
+"follow pop",
+"mid",
+17.839,
+18.038999999999998
+],
+[
+"follow tap + ding",
+"mid",
+18.319,
+18.819
+],
+[
+"needle-stop (ఎవరూ ఇంటికి వెళ్ళొద్దు!)",
+"high",
+20.679,
+20.878999999999998
+],
+[
+"FAAAH (Ramesh + Suresh: no going home)",
+"max",
+21.928999999999995,
+22.928999999999995
+],
+[
+"time-lapse ticks + whirr (to 2 AM)",
+"mid",
+22.528999999999996,
+23.749
+],
+[
+"coffee slurp (the manager, 2 AM)",
+"mid",
+23.399,
+23.799
+],
+[
+"chip pop (PINK? PURPLE?)",
+"mid",
+23.949,
+24.149
+],
+[
+"time-lapse ticks + whirr (to 5 AM)",
+"mid",
+25.921,
+27.021
+],
+[
+"ENTER key click (UNDO)",
+"mid",
+28.621000000000002,
+28.681
+],
+[
+"rewind whoosh (UNDO ALL)",
+"mid",
+28.671000000000003,
+29.171000000000003
+],
+[
+"ta-daa (ALL TESTS PASS)",
+"high",
+30.457,
+30.957
+],
+[
+"sparkle ding (MY IDEA)",
+"mid",
+32.946999999999996,
+33.346999999999994
+],
+[
+"rimshot ba-dum-tss (నా ఐడియా!)",
+"high",
+33.646,
+34.246
+],
+[
+"FREEZE: record scratch + flash pop",
+"max",
+39.169,
+39.468999999999994
+],
+[
+"shoe falls (whoosh)",
+"mid",
+39.93899999999999,
+40.18899999999999
+],
+[
+"mud SPLOSH (అడుసు!)",
+"max",
+40.18899999999999,
+40.638999999999996
+],
+[
+"notification ping (SMALL CHANGE REPORT card)",
+"mid",
+40.339,
+40.739
+],
+[
+"bucket of water SPLASH (కాలు కడగనేల)",
+"high",
+40.68899999999999,
+41.18899999999999
+],
+[
+"laugh track (reaction)",
+"high",
+40.739,
+41.339
+],
+[
+"comedy sting: tuba bom-bom-ba-BOM (series)",
+"high",
+41.089,
+42.089
+],
+[
+"villain sting (the finger: ONE MORE SMALL CHANGE)",
+"mid",
+41.239,
+41.839
+],
+[
+"ending card: whoosh + 3 STAMPS",
+"high",
+41.888999999999996,
+43.089
+],
+[
+"comment-bubble pops",
+"mid",
+46.769,
+47.269
+],
+[
+"end-card sting",
+"mid",
+47.125,
+48.125
+]
+]

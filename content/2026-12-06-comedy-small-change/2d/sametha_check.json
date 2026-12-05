@@ -1,0 +1,25 @@
+{
+ "by": "gemini-3-flash-preview",
+ "res": {
+  "vo/L10.wav": {
+   "text": "సార్, అడుసు తొక్కనేల కాలు కడగనేల",
+   "proverb_clear": true,
+   "note": "The proverb is spoken clearly and distinctly."
+  },
+  "vo_retake/L10d_raw.wav": {
+   "text": "సార్, అడుసు తొక్కనేల కాలు కడగనేల",
+   "proverb_clear": true,
+   "note": "The speech is slow and every word is clear."
+  },
+  "vo_orig/L10_raw_retake_c.wav": {
+   "text": "సార్, అడుసు తొక్కనేల కాలు కడగనేల",
+   "proverb_clear": true,
+   "note": "The proverb is pronounced correctly with good clarity."
+  },
+  "vo_orig/L10_raw_sametha_batchB.wav": {
+   "text": "సార్, అడుసు తొక్కనేల కాలు కడగనేల",
+   "proverb_clear": true,
+   "note": "The speaker articulates each word of the proverb clearly."
+  }
+ }
+}
