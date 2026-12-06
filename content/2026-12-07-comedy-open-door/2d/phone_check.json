@@ -1,0 +1,462 @@
+{
+ "full": {
+  "voice_p90": -14.3,
+  "hits": {
+   "STAMP: MY DOOR IS ALWAYS OPEN": {
+    "level": "high",
+    "t": 3.97,
+    "vs_voice_p90_db": 2.4
+   },
+   "sparkle ding (COME DIRECTLY)": {
+    "level": "mid",
+    "t": 5.62,
+    "vs_voice_p90_db": -2.8
+   },
+   "door click + lock (IN A MEETING)": {
+    "level": "mid",
+    "t": 8.2,
+    "vs_voice_p90_db": -4.9
+   },
+   "sign flip pop (IN A MEETING)": {
+    "level": "mid",
+    "t": 8.3,
+    "vs_voice_p90_db": -5.8
+   },
+   "SERVER DOWN siren": {
+    "level": "high",
+    "t": 8.85,
+    "vs_voice_p90_db": -0.1
+   },
+   "rush whoosh (Ramesh to the door)": {
+    "level": "mid",
+    "t": 9.2,
+    "vs_voice_p90_db": -0.1
+   },
+   "knock-knock (L3)": {
+    "level": "mid",
+    "t": 9.85,
+    "vs_voice_p90_db": -4.2
+   },
+   "chip pop (MEETING? 🎮)": {
+    "level": "mid",
+    "t": 11.98,
+    "vs_voice_p90_db": 1.6
+   },
+   "phone-game bleeps (inside)": {
+    "level": "low",
+    "t": 12.08,
+    "vs_voice_p90_db": 2.6
+   },
+   "time-lapse ticks + whirr (to 4:30 PM)": {
+    "level": "mid",
+    "t": 13.38,
+    "vs_voice_p90_db": -2.0
+   },
+   "sign flip pop 1": {
+    "level": "mid",
+    "t": 13.53,
+    "vs_voice_p90_db": -5.7
+   },
+   "knock-knock 1 (time-lapse)": {
+    "level": "mid",
+    "t": 13.78,
+    "vs_voice_p90_db": -3.0
+   },
+   "sign flip pop 2": {
+    "level": "mid",
+    "t": 14.23,
+    "vs_voice_p90_db": -5.4
+   },
+   "knock-knock 2 (time-lapse)": {
+    "level": "mid",
+    "t": 14.48,
+    "vs_voice_p90_db": -2.6
+   },
+   "sign flip pop 3": {
+    "level": "mid",
+    "t": 14.93,
+    "vs_voice_p90_db": -3.7
+   },
+   "knock-knock 3 (time-lapse)": {
+    "level": "mid",
+    "t": 15.18,
+    "vs_voice_p90_db": -2.0
+   },
+   "typing (the fix)": {
+    "level": "low",
+    "t": 15.53,
+    "vs_voice_p90_db": -7.2
+   },
+   "ta-daa (SERVER UP)": {
+    "level": "high",
+    "t": 15.98,
+    "vs_voice_p90_db": 1.0
+   },
+   "crickets (మనకు తప్ప!)": {
+    "level": "mid",
+    "t": 19.01,
+    "vs_voice_p90_db": -4.4
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 19.5,
+    "vs_voice_p90_db": -4.4
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 19.98,
+    "vs_voice_p90_db": -4.9
+   },
+   "desk phone RING (6 PM)": {
+    "level": "high",
+    "t": 20.83,
+    "vs_voice_p90_db": 0.5
+   },
+   "receiver pick-up click": {
+    "level": "mid",
+    "t": 21.51,
+    "vs_voice_p90_db": -7.0
+   },
+   "the director squawks (receiver)": {
+    "level": "mid",
+    "t": 21.55,
+    "vs_voice_p90_db": -2.0
+   },
+   "chip pop (DIRECTOR)": {
+    "level": "mid",
+    "t": 21.78,
+    "vs_voice_p90_db": -1.2
+   },
+   "receiver slam": {
+    "level": "mid",
+    "t": 23.49,
+    "vs_voice_p90_db": -5.0
+   },
+   "door BANG (he storms out)": {
+    "level": "high",
+    "t": 23.74,
+    "vs_voice_p90_db": 2.0
+   },
+   "needle-stop (నాకెందుకు చెప్పలేదు?!)": {
+    "level": "high",
+    "t": 26.04,
+    "vs_voice_p90_db": 3.4
+   },
+   "door swings shut (soft click)": {
+    "level": "low",
+    "t": 25.64,
+    "vs_voice_p90_db": -5.9
+   },
+   "six fast knocks (KNOCKS x6)": {
+    "level": "mid",
+    "t": 27.88,
+    "vs_voice_p90_db": 1.8
+   },
+   "glass BONK (his own door)": {
+    "level": "high",
+    "t": 31.9,
+    "vs_voice_p90_db": 2.5
+   },
+   "ACCESS DENIED buzz": {
+    "level": "mid",
+    "t": 32.2,
+    "vs_voice_p90_db": -3.8
+   },
+   "dun-dunn (the ID card is inside)": {
+    "level": "high",
+    "t": 32.8,
+    "vs_voice_p90_db": 6.4
+   },
+   "FAAAH (the manager, locked out)": {
+    "level": "max",
+    "t": 33.4,
+    "vs_voice_p90_db": 7.0
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 37.83,
+    "vs_voice_p90_db": 6.4
+   },
+   "whoosh (the words fly over the fort)": {
+    "level": "mid",
+    "t": 38.6,
+    "vs_voice_p90_db": 1.4
+   },
+   "brass fanfare (మాటలు కోటలు దాటుతాయి)": {
+    "level": "high",
+    "t": 38.85,
+    "vs_voice_p90_db": 8.7
+   },
+   "notification ping (OPEN DOOR REPORT card)": {
+    "level": "mid",
+    "t": 39.0,
+    "vs_voice_p90_db": 8.7
+   },
+   "doorstep THUD (కాళ్ళు గడప దాటవు)": {
+    "level": "max",
+    "t": 39.17,
+    "vs_voice_p90_db": 8.7
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 39.4,
+    "vs_voice_p90_db": 4.1
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 39.75,
+    "vs_voice_p90_db": 4.1
+   },
+   "villain sting (NEXT MONDAY: MY PHONE IS ALWAYS ON)": {
+    "level": "mid",
+    "t": 39.9,
+    "vs_voice_p90_db": 4.1
+   },
+   "ending card: whoosh + 3 STAMPS": {
+    "level": "high",
+    "t": 40.55,
+    "vs_voice_p90_db": 3.2
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 45.86,
+    "vs_voice_p90_db": -0.2
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 46.31,
+    "vs_voice_p90_db": -5.4
+   }
+  }
+ },
+ "phone>250Hz": {
+  "voice_p90": -16.1,
+  "hits": {
+   "STAMP: MY DOOR IS ALWAYS OPEN": {
+    "level": "high",
+    "t": 3.97,
+    "vs_voice_p90_db": 1.8
+   },
+   "sparkle ding (COME DIRECTLY)": {
+    "level": "mid",
+    "t": 5.62,
+    "vs_voice_p90_db": -3.6
+   },
+   "door click + lock (IN A MEETING)": {
+    "level": "mid",
+    "t": 8.2,
+    "vs_voice_p90_db": -4.4
+   },
+   "sign flip pop (IN A MEETING)": {
+    "level": "mid",
+    "t": 8.3,
+    "vs_voice_p90_db": -4.9
+   },
+   "SERVER DOWN siren": {
+    "level": "high",
+    "t": 8.85,
+    "vs_voice_p90_db": 1.7
+   },
+   "rush whoosh (Ramesh to the door)": {
+    "level": "mid",
+    "t": 9.2,
+    "vs_voice_p90_db": 1.7
+   },
+   "knock-knock (L3)": {
+    "level": "mid",
+    "t": 9.85,
+    "vs_voice_p90_db": -5.2
+   },
+   "chip pop (MEETING? 🎮)": {
+    "level": "mid",
+    "t": 11.98,
+    "vs_voice_p90_db": 1.1
+   },
+   "phone-game bleeps (inside)": {
+    "level": "low",
+    "t": 12.08,
+    "vs_voice_p90_db": 3.0
+   },
+   "time-lapse ticks + whirr (to 4:30 PM)": {
+    "level": "mid",
+    "t": 13.38,
+    "vs_voice_p90_db": -1.9
+   },
+   "sign flip pop 1": {
+    "level": "mid",
+    "t": 13.53,
+    "vs_voice_p90_db": -4.0
+   },
+   "knock-knock 1 (time-lapse)": {
+    "level": "mid",
+    "t": 13.78,
+    "vs_voice_p90_db": -3.9
+   },
+   "sign flip pop 2": {
+    "level": "mid",
+    "t": 14.23,
+    "vs_voice_p90_db": -3.7
+   },
+   "knock-knock 2 (time-lapse)": {
+    "level": "mid",
+    "t": 14.48,
+    "vs_voice_p90_db": -2.7
+   },
+   "sign flip pop 3": {
+    "level": "mid",
+    "t": 14.93,
+    "vs_voice_p90_db": -1.9
+   },
+   "knock-knock 3 (time-lapse)": {
+    "level": "mid",
+    "t": 15.18,
+    "vs_voice_p90_db": -2.4
+   },
+   "typing (the fix)": {
+    "level": "low",
+    "t": 15.53,
+    "vs_voice_p90_db": -5.5
+   },
+   "ta-daa (SERVER UP)": {
+    "level": "high",
+    "t": 15.98,
+    "vs_voice_p90_db": 2.5
+   },
+   "crickets (మనకు తప్ప!)": {
+    "level": "mid",
+    "t": 19.01,
+    "vs_voice_p90_db": -4.1
+   },
+   "follow pop": {
+    "level": "mid",
+    "t": 19.5,
+    "vs_voice_p90_db": -4.1
+   },
+   "follow tap + ding": {
+    "level": "mid",
+    "t": 19.98,
+    "vs_voice_p90_db": -4.0
+   },
+   "desk phone RING (6 PM)": {
+    "level": "high",
+    "t": 20.83,
+    "vs_voice_p90_db": 2.3
+   },
+   "receiver pick-up click": {
+    "level": "mid",
+    "t": 21.51,
+    "vs_voice_p90_db": -5.2
+   },
+   "the director squawks (receiver)": {
+    "level": "mid",
+    "t": 21.55,
+    "vs_voice_p90_db": -0.3
+   },
+   "chip pop (DIRECTOR)": {
+    "level": "mid",
+    "t": 21.78,
+    "vs_voice_p90_db": 0.5
+   },
+   "receiver slam": {
+    "level": "mid",
+    "t": 23.49,
+    "vs_voice_p90_db": -5.2
+   },
+   "door BANG (he storms out)": {
+    "level": "high",
+    "t": 23.74,
+    "vs_voice_p90_db": -0.8
+   },
+   "needle-stop (నాకెందుకు చెప్పలేదు?!)": {
+    "level": "high",
+    "t": 26.04,
+    "vs_voice_p90_db": 4.0
+   },
+   "door swings shut (soft click)": {
+    "level": "low",
+    "t": 25.64,
+    "vs_voice_p90_db": -5.2
+   },
+   "six fast knocks (KNOCKS x6)": {
+    "level": "mid",
+    "t": 27.88,
+    "vs_voice_p90_db": 0.2
+   },
+   "glass BONK (his own door)": {
+    "level": "high",
+    "t": 31.9,
+    "vs_voice_p90_db": 1.7
+   },
+   "ACCESS DENIED buzz": {
+    "level": "mid",
+    "t": 32.2,
+    "vs_voice_p90_db": -5.0
+   },
+   "dun-dunn (the ID card is inside)": {
+    "level": "high",
+    "t": 32.8,
+    "vs_voice_p90_db": 2.0
+   },
+   "FAAAH (the manager, locked out)": {
+    "level": "max",
+    "t": 33.4,
+    "vs_voice_p90_db": 6.7
+   },
+   "FREEZE: record scratch + flash pop": {
+    "level": "max",
+    "t": 37.83,
+    "vs_voice_p90_db": 7.3
+   },
+   "whoosh (the words fly over the fort)": {
+    "level": "mid",
+    "t": 38.6,
+    "vs_voice_p90_db": 2.9
+   },
+   "brass fanfare (మాటలు కోటలు దాటుతాయి)": {
+    "level": "high",
+    "t": 38.85,
+    "vs_voice_p90_db": 7.2
+   },
+   "notification ping (OPEN DOOR REPORT card)": {
+    "level": "mid",
+    "t": 39.0,
+    "vs_voice_p90_db": 7.2
+   },
+   "doorstep THUD (కాళ్ళు గడప దాటవు)": {
+    "level": "max",
+    "t": 39.17,
+    "vs_voice_p90_db": 7.2
+   },
+   "laugh track (reaction)": {
+    "level": "high",
+    "t": 39.4,
+    "vs_voice_p90_db": 4.0
+   },
+   "comedy sting: tuba bom-bom-ba-BOM (series)": {
+    "level": "high",
+    "t": 39.75,
+    "vs_voice_p90_db": 4.2
+   },
+   "villain sting (NEXT MONDAY: MY PHONE IS ALWAYS ON)": {
+    "level": "mid",
+    "t": 39.9,
+    "vs_voice_p90_db": 4.2
+   },
+   "ending card: whoosh + 3 STAMPS": {
+    "level": "high",
+    "t": 40.55,
+    "vs_voice_p90_db": 1.2
+   },
+   "comment-bubble pops": {
+    "level": "mid",
+    "t": 45.86,
+    "vs_voice_p90_db": 0.5
+   },
+   "end-card sting": {
+    "level": "mid",
+    "t": 46.31,
+    "vs_voice_p90_db": -4.3
+   }
+  }
+ }
+}

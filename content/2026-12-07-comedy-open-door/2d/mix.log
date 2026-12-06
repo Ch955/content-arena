@@ -1,0 +1,50 @@
+voice phone-band 50 ms RMS p90 (pre-master): -20.6 dBFS
+pre: I=-16.4 LUFS TP=1.0 dBTP | gain +1.4 dB | final: I=-17.5 LUFS TP=-3.5 dBTP LRA=7.3 | max limiter GR -10.1 dB
+    3.97  high   -3.2  STAMP: MY DOOR IS ALWAYS OPEN
+    5.62  mid   -14.6  sparkle ding (COME DIRECTLY)
+    8.20  mid    -8.3  door click + lock (IN A MEETING)
+    8.30  mid   -18.2  sign flip pop (IN A MEETING)
+    8.85  high  -16.2  SERVER DOWN siren
+    9.20  mid   -13.5  rush whoosh (Ramesh to the door)
+    9.85  mid    -8.3  knock-knock (L3)
+   11.98  mid   -18.1  chip pop (MEETING? 🎮)
+   12.08  low   -27.4  phone-game bleeps (inside)
+   13.38  mid    -7.2  time-lapse ticks + whirr (to 4:30 PM)
+   13.53  mid   -18.2  sign flip pop 1
+   13.78  mid    -8.1  knock-knock 1 (time-lapse)
+   14.23  mid   -18.2  sign flip pop 2
+   14.48  mid    -9.3  knock-knock 2 (time-lapse)
+   14.93  mid   -18.2  sign flip pop 3
+   15.18  mid    -7.6  knock-knock 3 (time-lapse)
+   15.53  low   -12.3  typing (the fix)
+   15.98  high   -8.1  ta-daa (SERVER UP)
+   19.01  mid   -17.9  crickets (మనకు తప్ప!)
+   19.50  mid   -18.1  follow pop
+   19.98  mid   -17.4  follow tap + ding
+   20.83  high   -7.7  desk phone RING (6 PM)
+   21.51  mid    -5.4  receiver pick-up click
+   21.55  mid   -15.6  the director squawks (receiver)
+   21.78  mid   -18.1  chip pop (DIRECTOR)
+   23.49  mid   -18.0  receiver slam
+   23.74  high   -4.4  door BANG (he storms out)
+   26.04  high   -7.7  needle-stop (నాకెందుకు చెప్పలేదు?!)
+   25.64  low   -13.9  door swings shut (soft click)
+   27.88  mid    -8.5  six fast knocks (KNOCKS x6)
+   31.90  high   -5.2  glass BONK (his own door)
+   32.20  mid   -17.7  ACCESS DENIED buzz
+   32.80  high  -11.1  dun-dunn (the ID card is inside)
+   33.40  max    -3.8  FAAAH (the manager, locked out)
+   37.83  max    -3.9  FREEZE: record scratch + flash pop
+   38.60  mid   -14.3  whoosh (the words fly over the fort)
+   38.85  high  -13.3  brass fanfare (మాటలు కోటలు దాటుతాయి)
+   39.00  mid   -18.9  notification ping (OPEN DOOR REPORT card)
+   39.17  max    -6.3  doorstep THUD (కాళ్ళు గడప దాటవు)
+   39.40  high  -11.4  laugh track (reaction)
+   39.75  high   -7.5  comedy sting: tuba bom-bom-ba-BOM (series)
+   39.90  mid   -13.9  villain sting (NEXT MONDAY: MY PHONE IS ALWAYS ON)
+   40.55  high   -3.3  ending card: whoosh + 3 STAMPS
+   45.86  mid   -17.1  comment-bubble pops
+   46.31  mid   -16.0  end-card sting
+voice peaks: [-7.6, -7.6, -7.6, -7.6, -7.6, -7.6, -7.6, -7.6, -7.6, -7.6, -7.6] | bed under voice -23.7 open -14.6
+silence 0.3 s, max 0.0
+mix ok 48.01

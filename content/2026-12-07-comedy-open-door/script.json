@@ -1,0 +1,373 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "టీమ్! ఈ సోమవారం నుంచి... నా డోర్ ఎప్పుడూ ఓపెన్!",
+   "say": "[grandly] టీమ్! ఈ సోమవారం నుంచి… [proudly] నా డోర్ ఎప్పుడూ ఓపెన్!",
+   "act": "a big motivational Monday-morning speech, grand and generous like a politician; stress on ఎప్పుడూ ఓపెన్",
+   "beat": "always_open",
+   "sfx": [
+    {
+     "sound": "STAMP: MY DOOR IS ALWAYS OPEN",
+     "level": "high",
+     "at_s": 3.97
+    }
+   ],
+   "start_s": 1.0,
+   "dur_s": 3.374
+  },
+  {
+   "who": "manager",
+   "text": "ఏ ప్రాబ్లమ్ వచ్చినా... డైరెక్ట్‌గా నా దగ్గరికి రండి!",
+   "say": "[warmly] ఏ ప్రాబ్లమ్ వచ్చినా… [generously] డైరెక్ట్‌గా నా దగ్గరికి రండి!",
+   "act": "warm and generous, arms wide, the caring leader; stress on డైరెక్ట్‌గా",
+   "beat": "come_directly",
+   "sfx": [
+    {
+     "sound": "sparkle ding (COME DIRECTLY)",
+     "level": "mid",
+     "at_s": 5.62
+    },
+    {
+     "sound": "door click + lock (IN A MEETING)",
+     "level": "mid",
+     "at_s": 8.2
+    },
+    {
+     "sound": "sign flip pop (IN A MEETING)",
+     "level": "mid",
+     "at_s": 8.3
+    },
+    {
+     "sound": "SERVER DOWN siren",
+     "level": "high",
+     "at_s": 8.85
+    },
+    {
+     "sound": "rush whoosh (Ramesh to the door)",
+     "level": "mid",
+     "at_s": 9.2
+    }
+   ],
+   "start_s": 4.724,
+   "dur_s": 2.58
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్! సర్వర్ డౌన్ అయింది!",
+   "say": "[urgently] సార్! [worried] సర్వర్ డౌన్ అయింది!",
+   "act": "urgent and worried, knocking at the closed door; stress on సర్వర్ డౌన్",
+   "beat": "server_down",
+   "sfx": [
+    {
+     "sound": "knock-knock (L3)",
+     "level": "mid",
+     "at_s": 9.85
+    }
+   ],
+   "start_s": 10.304,
+   "dur_s": 1.172
+  },
+  {
+   "who": "manager",
+   "text": "మీటింగ్‌లో ఉన్నా! తర్వాత రా!",
+   "say": "[irritated] మీటింగ్‌లో ఉన్నా! [dismissively] తర్వాత రా!",
+   "act": "from inside the cabin, irritated, not even looking up from his phone game, brushing him off; stress on తర్వాత",
+   "beat": "in_a_meeting",
+   "sfx": [
+    {
+     "sound": "chip pop (MEETING? 🎮)",
+     "level": "mid",
+     "at_s": 11.98
+    },
+    {
+     "sound": "phone-game bleeps (inside)",
+     "level": "low",
+     "at_s": 12.08
+    },
+    {
+     "sound": "time-lapse ticks + whirr (to 4:30 PM)",
+     "level": "mid",
+     "at_s": 13.38
+    },
+    {
+     "sound": "sign flip pop 1",
+     "level": "mid",
+     "at_s": 13.53
+    },
+    {
+     "sound": "knock-knock 1 (time-lapse)",
+     "level": "mid",
+     "at_s": 13.78
+    },
+    {
+     "sound": "sign flip pop 2",
+     "level": "mid",
+     "at_s": 14.23
+    },
+    {
+     "sound": "knock-knock 2 (time-lapse)",
+     "level": "mid",
+     "at_s": 14.48
+    },
+    {
+     "sound": "sign flip pop 3",
+     "level": "mid",
+     "at_s": 14.93
+    },
+    {
+     "sound": "knock-knock 3 (time-lapse)",
+     "level": "mid",
+     "at_s": 15.18
+    },
+    {
+     "sound": "typing (the fix)",
+     "level": "low",
+     "at_s": 15.53
+    }
+   ],
+   "start_s": 11.826,
+   "dur_s": 1.301
+  },
+  {
+   "who": "suresh",
+   "text": "సార్ డోర్ ఎప్పుడూ ఓపెనే... మనకు తప్ప!",
+   "say": "[innocently] సార్ డోర్ ఎప్పుడూ ఓపెనే… [helpfully] మనకు తప్ప!",
+   "act": "innocent and helpful, genuinely admiring, as if stating a simple fact, no sarcasm; stress on మనకు తప్ప",
+   "beat": "except_us",
+   "sfx": [
+    {
+     "sound": "ta-daa (SERVER UP)",
+     "level": "high",
+     "at_s": 15.98
+    },
+    {
+     "sound": "crickets (మనకు తప్ప!)",
+     "level": "mid",
+     "at_s": 19.01
+    },
+    {
+     "sound": "follow pop",
+     "level": "mid",
+     "at_s": 19.5
+    },
+    {
+     "sound": "follow tap + ding",
+     "level": "mid",
+     "at_s": 19.98
+    },
+    {
+     "sound": "desk phone RING (6 PM)",
+     "level": "high",
+     "at_s": 20.83
+    }
+   ],
+   "start_s": 16.527,
+   "dur_s": 2.355
+  },
+  {
+   "who": "manager",
+   "text": "యస్ సార్... సారీ సార్... యస్ సార్!",
+   "say": "[meekly] యస్ సార్… [nervously] సారీ సార్… [quickly] యస్ సార్!",
+   "act": "on the phone with his own big boss who is shouting at him: suddenly tiny, meek and scared, nodding fast; stress on సారీ సార్",
+   "beat": "director_call",
+   "sfx": [
+    {
+     "sound": "receiver pick-up click",
+     "level": "mid",
+     "at_s": 21.51
+    },
+    {
+     "sound": "the director squawks (receiver)",
+     "level": "mid",
+     "at_s": 21.55
+    },
+    {
+     "sound": "chip pop (DIRECTOR)",
+     "level": "mid",
+     "at_s": 21.78
+    },
+    {
+     "sound": "receiver slam",
+     "level": "mid",
+     "at_s": 23.49
+    }
+   ],
+   "start_s": 21.683,
+   "dur_s": 1.754
+  },
+  {
+   "who": "manager",
+   "text": "రమేష్! సర్వర్ డౌన్ అయితే నాకెందుకు చెప్పలేదు?!",
+   "say": "[angrily] రమేష్! [loudly] సర్వర్ డౌన్ అయితే నాకెందుకు చెప్పలేదు?!",
+   "act": "bursting out of the cabin, angry, blaming Ramesh; stress on నాకెందుకు",
+   "beat": "blame",
+   "sfx": [
+    {
+     "sound": "door BANG (he storms out)",
+     "level": "high",
+     "at_s": 23.74
+    },
+    {
+     "sound": "needle-stop (నాకెందుకు చెప్పలేదు?!)",
+     "level": "high",
+     "at_s": 26.04
+    },
+    {
+     "sound": "door swings shut (soft click)",
+     "level": "low",
+     "at_s": 25.64
+    }
+   ],
+   "start_s": 24.337,
+   "dur_s": 2.746
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... ఆరుసార్లు మీ డోర్ కొట్టాను!",
+   "say": "[calmly] సార్… [flatly] ఆరుసార్లు మీ డోర్ కొట్టాను!",
+   "act": "calm, tired, matter-of-fact; stress on ఆరుసార్లు",
+   "beat": "six_knocks",
+   "sfx": [
+    {
+     "sound": "six fast knocks (KNOCKS x6)",
+     "level": "mid",
+     "at_s": 27.88
+    }
+   ],
+   "start_s": 27.433,
+   "dur_s": 1.553
+  },
+  {
+   "who": "manager",
+   "text": "కొట్టడం ఎందుకయ్యా? నా డోర్ ఎప్పుడూ ఓపెన్!",
+   "say": "[smugly] కొట్టడం ఎందుకయ్యా? [proudly] నా డోర్ ఎప్పుడూ ఓపెన్!",
+   "act": "smug and preachy again, turning to push his own door to show how open it is; stress on ఎప్పుడూ ఓపెన్",
+   "beat": "push_door",
+   "sfx": [
+    {
+     "sound": "glass BONK (his own door)",
+     "level": "high",
+     "at_s": 31.9
+    },
+    {
+     "sound": "ACCESS DENIED buzz",
+     "level": "mid",
+     "at_s": 32.2
+    },
+    {
+     "sound": "dun-dunn (the ID card is inside)",
+     "level": "high",
+     "at_s": 32.8
+    },
+    {
+     "sound": "FAAAH (the manager, locked out)",
+     "level": "max",
+     "at_s": 33.4
+    }
+   ],
+   "start_s": 29.337,
+   "dur_s": 2.361
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... మాటలు కోటలు దాటుతాయి... కాళ్ళు గడప దాటవు!",
+   "say": "[deadpan] సార్… [slowly] మాటలు కోటలు దాటుతాయ్… కాళ్ళు గడప దాటవు!",
+   "act": "to the camera, calm, dry and slow like a knife, quoting an old Telugu proverb; every word clear; stress on కోటలు and గడప",
+   "beat": "sametha_punch",
+   "sfx": [
+    {
+     "sound": "FREEZE: record scratch + flash pop",
+     "level": "max",
+     "at_s": 37.83
+    },
+    {
+     "sound": "whoosh (the words fly over the fort)",
+     "level": "mid",
+     "at_s": 38.6
+    },
+    {
+     "sound": "brass fanfare (మాటలు కోటలు దాటుతాయి)",
+     "level": "high",
+     "at_s": 38.85
+    },
+    {
+     "sound": "notification ping (OPEN DOOR REPORT card)",
+     "level": "mid",
+     "at_s": 39.0
+    },
+    {
+     "sound": "doorstep THUD (కాళ్ళు గడప దాటవు)",
+     "level": "max",
+     "at_s": 39.17
+    },
+    {
+     "sound": "laugh track (reaction)",
+     "level": "high",
+     "at_s": 39.4
+    },
+    {
+     "sound": "comedy sting: tuba bom-bom-ba-BOM (series)",
+     "level": "high",
+     "at_s": 39.75
+    },
+    {
+     "sound": "villain sting (NEXT MONDAY: MY PHONE IS ALWAYS ON)",
+     "level": "mid",
+     "at_s": 39.9
+    },
+    {
+     "sound": "ending card: whoosh + 3 STAMPS",
+     "level": "high",
+     "at_s": 40.55
+    }
+   ],
+   "start_s": 34.497,
+   "dur_s": 3.253
+  },
+  {
+   "who": "gopi",
+   "text": "మీ బాస్ డోర్ కూడా ఇలాగే ఓపెనా? Colleague ని tag చేయండి!",
+   "say": "[playfully] మీ బాస్ డోర్ కూడా ఇలాగే ఓపెనా? [mischievously] Colleague ని tag చేయండి!",
+   "act": "laughing with the viewer, then a cheeky nudge (clear, not a whisper); say Colleague and tag clearly",
+   "beat": "gopi_tag",
+   "sfx": [
+    {
+     "sound": "comment-bubble pops",
+     "level": "mid",
+     "at_s": 45.86
+    },
+    {
+     "sound": "end-card sting",
+     "level": "mid",
+     "at_s": 46.31
+    }
+   ],
+   "start_s": 43.25,
+   "dur_s": 3.362
+  }
+ ],
+ "ending_text": "మాటలు కోటలు దాటుతాయి... కాళ్ళు గడప దాటవు! 🚪 (WORDS CROSS FORTS... FEET DON'T CROSS THE DOORSTEP!)",
+ "sametha": {
+  "text": "మాటలు కోటలు దాటుతాయి, కాళ్ళు గడప దాటవు",
+  "spoken_as": "సార్... మాటలు కోటలు దాటుతాయి... కాళ్ళు గడప దాటవు!",
+  "meaning": "Words cross forts, but the feet don't cross the doorstep = big talk, no action (said of someone who boasts or promises a lot and does nothing)",
+  "source": "https://te.wikibooks.org/wiki/సామెతలు_-_మ ; https://te.wikipedia.org/wiki/సామెతల_జాబితా ; https://www.maganti.org/NovPDFdoc/telugusametalu.pdf"
+ },
+ "visual_plan": [
+  "0-1.0 s: the open office, MONDAY 9:30 AM (wall clock); the MONDAY MOTIVATION easel ('TEAM = FAMILY 💪 / 🚪 ALWAYS OPEN'); the glass cabin with a hanging door sign 'OPEN'; the SERVER STATUS screen ✅; Ramesh and Suresh at their desks; text hook '\"MY DOOR IS ALWAYS OPEN!\" …MONDAY 9:30 AM 😇', title 'డోర్ ఎప్పుడూ ఓపెన్! 🚪', tag 'OFFICE POLITICS · EP 13'",
+  "L1: the manager's grand Monday speech, arms up -> green stamp 'MY DOOR IS ALWAYS OPEN' (STAMP)",
+  "L2: arms wide -> '🙋 ANY PROBLEM? COME DIRECTLY! 😇' (sparkle) -> he walks into his cabin, the door CLICKs shut, the sign flips to 'IN A MEETING'",
+  "SERVER DOWN: the status screen turns red '🚨 SERVER DOWN · 10:05 AM' (siren); Ramesh rushes to the glass door",
+  "L3: Ramesh knocks (knock-knock): 'sir! the server is down!'",
+  "L4: inside, the manager plays a game on his phone: 'in a meeting! come later!' -> '\"MEETING\"? 🎮📱' chip",
+  "TIME-LAPSE: the clock spins 10:05 -> 4:30 PM; the door sign flips CALL -> LUNCH 🍛 -> DO NOT DISTURB while Ramesh knocks three more times; Ramesh + Suresh fix the server themselves (typing) -> '✅ SERVER UP · FIXED BY RAMESH + SURESH' (ta-daa)",
+  "L5: Suresh, innocent: 'sir's door is always open... except for us!' -> crickets, blank stares + silent follow tap",
+  "6:00 PM: the desk phone RINGs; L6 the manager shrinks on the phone with his director ('📞 DIRECTOR: \"SERVER DOWN 6 HOURS?!\" 😡'): 'yes sir... sorry sir... yes sir!' -> slams the receiver",
+  "L7: he bursts out of the cabin (door BANG): 'Ramesh! why didn't you tell me the server was down?!' (needle-stop); the door swings shut behind him",
+  "L8: Ramesh, flat: 'sir... I knocked on your door six times!' -> '✊🚪 KNOCKS × 6' (six fast knocks)",
+  "L9: the manager, smug: 'why knock? my door is always open!' -> he pushes his own glass door: BONK (💫), the reader says ACCESS DENIED, '🔒 LOCKED · 🪪 CARD INSIDE 😱' (his ID card glows on his desk inside, dun-dunn) -> FAAAH (the manager, hands on head)",
+  "L10 punch to camera: the sametha 'సార్... మాటలు కోటలు దాటుతాయి... కాళ్ళు గడప దాటవు!' (over silence) -> FREEZE -> silence -> reaction: a speech bubble 'MY DOOR IS ALWAYS OPEN!' flies over a fort ('కోట 🏰', brass fanfare) while a pair of shoes 👞👞 slides to the doorstep ('గడప') and stops dead (THUD); the card '📝 OPEN DOOR REPORT · 🚪 OPENED 0 ✊ KNOCKS 6 · సర్వర్ = రమేష్ + సురేష్ 🛠️ · బాస్ = లోపల... 🔒😅'; laugh, tuba sting; then '☝️ NEXT MONDAY: \"MY PHONE IS ALWAYS ON!\" 📱😈' (villain sting) = the loop -> ending card 'మాటలు కోటలు దాటుతాయి...' / 'కాళ్ళు గడప దాటవు! 🚪' / 'WORDS CROSS FORTS... FEET DON'T CROSS THE DOORSTEP!'",
+  "L11 Gopi badge + tag prompt ('మీ బాస్ డోర్ కూడా ఇలాగే \"ఓపెనా?\" COLLEAGUE ని TAG చేయండి! 👇') + three comment bubbles -> end card 'SERIES: OFFICE POLITICS · EP 13', follow/subscribe"
+ ]
+}
