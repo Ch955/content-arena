@@ -1,0 +1,385 @@
+{
+ "integrated_lufs": -17.1,
+ "true_peak_dbtp": -3.4,
+ "lra": 7.6,
+ "master_gain_db": 2.0,
+ "max_gr_db": -8.21,
+ "cues": [
+  {
+   "cue": "STAMP: NO BOSS TODAY",
+   "level": "high",
+   "t": 2.91,
+   "dur": 0.7,
+   "cue_peak_dbfs": -4.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "sparkle ding (WINNER = TROPHY)",
+   "level": "mid",
+   "t": 6.06,
+   "dur": 0.5,
+   "cue_peak_dbfs": -13.9,
+   "mix_peak_in_window_dbfs": -6.3
+  },
+  {
+   "cue": "time-lapse ticks + whirr (the quiz)",
+   "level": "low",
+   "t": 7.34,
+   "dur": 2.95,
+   "cue_peak_dbfs": -16.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "BZZT Ramesh (Q1)",
+   "level": "mid",
+   "t": 7.59,
+   "dur": 0.22,
+   "cue_peak_dbfs": -16.0,
+   "mix_peak_in_window_dbfs": -12.6
+  },
+  {
+   "cue": "ding ✅ (Q1)",
+   "level": "mid",
+   "t": 7.81,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.2,
+   "mix_peak_in_window_dbfs": -11.3
+  },
+  {
+   "cue": "BZZT Suresh (Q2)",
+   "level": "mid",
+   "t": 8.29,
+   "dur": 0.22,
+   "cue_peak_dbfs": -16.5,
+   "mix_peak_in_window_dbfs": -11.0
+  },
+  {
+   "cue": "ding ✅ (Q2)",
+   "level": "mid",
+   "t": 8.52,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.2,
+   "mix_peak_in_window_dbfs": -4.4
+  },
+  {
+   "cue": "wrong buzzer ❌ (Q3, the boss)",
+   "level": "high",
+   "t": 8.99,
+   "dur": 0.45,
+   "cue_peak_dbfs": -6.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "score ticks (5 · 3 · 0)",
+   "level": "mid",
+   "t": 9.7,
+   "dur": 0.7,
+   "cue_peak_dbfs": -7.3,
+   "mix_peak_in_window_dbfs": -4.9
+  },
+  {
+   "cue": "chip pop (NEW RULE)",
+   "level": "mid",
+   "t": 12.09,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.4,
+   "mix_peak_in_window_dbfs": -9.2
+  },
+  {
+   "cue": "chip pop (0 x 2 = 0)",
+   "level": "mid",
+   "t": 15.24,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.4,
+   "mix_peak_in_window_dbfs": -6.7
+  },
+  {
+   "cue": "crickets (సున్నానే కదా!)",
+   "level": "mid",
+   "t": 16.17,
+   "dur": 1.0,
+   "cue_peak_dbfs": -17.2,
+   "mix_peak_in_window_dbfs": -7.2
+  },
+  {
+   "cue": "eye-twitch tinks (the boss)",
+   "level": "mid",
+   "t": 16.34,
+   "dur": 0.8,
+   "cue_peak_dbfs": -13.4,
+   "mix_peak_in_window_dbfs": -7.2
+  },
+  {
+   "cue": "follow pop",
+   "level": "mid",
+   "t": 16.76,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.4,
+   "mix_peak_in_window_dbfs": -7.2
+  },
+  {
+   "cue": "follow tap + ding",
+   "level": "mid",
+   "t": 17.24,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.7,
+   "mix_peak_in_window_dbfs": -12.5
+  },
+  {
+   "cue": "chip pop (LAST QUESTION)",
+   "level": "mid",
+   "t": 20.89,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.4,
+   "mix_peak_in_window_dbfs": -16.6
+  },
+  {
+   "cue": "drumroll (the last question)",
+   "level": "low",
+   "t": 22.63,
+   "dur": 1.25,
+   "cue_peak_dbfs": -18.0,
+   "mix_peak_in_window_dbfs": -7.0
+  },
+  {
+   "cue": "BZZT (his OWN buzzer)",
+   "level": "high",
+   "t": 23.88,
+   "dur": 0.3,
+   "cue_peak_dbfs": -10.2,
+   "mix_peak_in_window_dbfs": -7.7
+  },
+  {
+   "cue": "ding ✅ (నేనే!)",
+   "level": "mid",
+   "t": 24.94,
+   "dur": 0.5,
+   "cue_peak_dbfs": -16.2,
+   "mix_peak_in_window_dbfs": -6.6
+  },
+  {
+   "cue": "score roll 0 -> 100",
+   "level": "mid",
+   "t": 25.14,
+   "dur": 0.95,
+   "cue_peak_dbfs": -6.0,
+   "mix_peak_in_window_dbfs": -4.9
+  },
+  {
+   "cue": "ta-daa (BOSS 💯)",
+   "level": "high",
+   "t": 25.99,
+   "dur": 0.6,
+   "cue_peak_dbfs": -7.4,
+   "mix_peak_in_window_dbfs": -6.5
+  },
+  {
+   "cue": "whoosh (he lifts the trophy)",
+   "level": "mid",
+   "t": 26.24,
+   "dur": 0.3,
+   "cue_peak_dbfs": -13.3,
+   "mix_peak_in_window_dbfs": -6.5
+  },
+  {
+   "cue": "chip pop (RULES BY BOSS)",
+   "level": "mid",
+   "t": 29.03,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.5,
+   "mix_peak_in_window_dbfs": -6.8
+  },
+  {
+   "cue": "party popper + confetti (his own)",
+   "level": "high",
+   "t": 31.1,
+   "dur": 1.0,
+   "cue_peak_dbfs": -4.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "brass fanfare (BEST TEAM PLAYER: ME!)",
+   "level": "mid",
+   "t": 31.45,
+   "dur": 0.55,
+   "cue_peak_dbfs": -17.4,
+   "mix_peak_in_window_dbfs": -7.3
+  },
+  {
+   "cue": "FAAAH (Ramesh + Suresh)",
+   "level": "max",
+   "t": 32.1,
+   "dur": 1.2,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "FREEZE: record scratch + flash pop",
+   "level": "max",
+   "t": 37.06,
+   "dur": 0.3,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "pop (the rabbit appears)",
+   "level": "mid",
+   "t": 37.8,
+   "dur": 0.25,
+   "cue_peak_dbfs": -17.3,
+   "mix_peak_in_window_dbfs": -17.3
+  },
+  {
+   "cue": "count tink 1",
+   "level": "mid",
+   "t": 38.08,
+   "dur": 0.18,
+   "cue_peak_dbfs": -15.0,
+   "mix_peak_in_window_dbfs": -14.6
+  },
+  {
+   "cue": "count tink 2",
+   "level": "mid",
+   "t": 38.28,
+   "dur": 0.18,
+   "cue_peak_dbfs": -14.7,
+   "mix_peak_in_window_dbfs": -11.7
+  },
+  {
+   "cue": "count tink 3",
+   "level": "mid",
+   "t": 38.48,
+   "dur": 0.18,
+   "cue_peak_dbfs": -14.6,
+   "mix_peak_in_window_dbfs": -13.2
+  },
+  {
+   "cue": "notification ping (FUN FRIDAY REPORT card)",
+   "level": "mid",
+   "t": 38.23,
+   "dur": 0.6,
+   "cue_peak_dbfs": -17.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "THUD-STAMP 'మూడే!' (THREE)",
+   "level": "max",
+   "t": 38.7,
+   "dur": 0.6,
+   "cue_peak_dbfs": -6.8,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "4th-leg BOING (ignored)",
+   "level": "mid",
+   "t": 38.83,
+   "dur": 0.6,
+   "cue_peak_dbfs": -20.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "laugh track (reaction)",
+   "level": "high",
+   "t": 38.63,
+   "dur": 2.2,
+   "cue_peak_dbfs": -8.8,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comedy sting: tuba bom-bom-ba-BOM (series)",
+   "level": "high",
+   "t": 38.98,
+   "dur": 1.35,
+   "cue_peak_dbfs": -6.1,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "villain sting (NEXT FRIDAY: UMPIRE = BOSS)",
+   "level": "mid",
+   "t": 39.13,
+   "dur": 0.9,
+   "cue_peak_dbfs": -11.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "ending card: whoosh + 3 STAMPS",
+   "level": "high",
+   "t": 39.78,
+   "dur": 1.9,
+   "cue_peak_dbfs": -3.8,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comment-bubble pops",
+   "level": "mid",
+   "t": 45.28,
+   "dur": 0.5,
+   "cue_peak_dbfs": -23.4,
+   "mix_peak_in_window_dbfs": -7.3
+  },
+  {
+   "cue": "end-card sting",
+   "level": "mid",
+   "t": 45.47,
+   "dur": 1.1,
+   "cue_peak_dbfs": -15.2,
+   "mix_peak_in_window_dbfs": -9.0
+  }
+ ],
+ "voices": [
+  {
+   "line": 0,
+   "who": "manager",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 1,
+   "who": "manager",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 2,
+   "who": "manager",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 3,
+   "who": "suresh",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 4,
+   "who": "manager",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 5,
+   "who": "manager",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 6,
+   "who": "ramesh",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 7,
+   "who": "manager",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 8,
+   "who": "ramesh",
+   "final_peak_dbfs": -7.0
+  },
+  {
+   "line": 9,
+   "who": "gopi",
+   "final_peak_dbfs": -7.0
+  }
+ ],
+ "music_bed_peak_under_voice_dbfs": -23.0,
+ "music_bed_peak_open_dbfs": -14.2,
+ "silence_before_punch_s": 0.3,
+ "silence_max_abs": 0.0
+}

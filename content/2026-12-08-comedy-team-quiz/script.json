@@ -1,0 +1,336 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "టీమ్! ఈ రోజు నేను బాస్ కాదు... మీ ఫ్రెండ్‌ని!",
+   "say": "[grandly] టీమ్! ఈ రోజు నేను బాస్ కాదు… [warmly] మీ ఫ్రెండ్‌ని!",
+   "act": "a big friendly Friday-fun speech, grand and generous like a politician; stress on బాస్ కాదు",
+   "beat": "no_boss",
+   "sfx": [
+    {
+     "sound": "STAMP: NO BOSS TODAY",
+     "level": "high",
+     "at_s": 2.91
+    }
+   ],
+   "start_s": 1.0,
+   "dur_s": 3.289
+  },
+  {
+   "who": "manager",
+   "text": "క్విజ్‌లో ఎవరు గెలిచినా... ట్రోఫీ వాళ్ళదే!",
+   "say": "[excitedly] క్విజ్‌లో ఎవరు గెలిచినా… [generously] ట్రోఫీ వాళ్ళదే!",
+   "act": "generous and excited, lifting the trophy high like a game-show host; stress on ట్రోఫీ",
+   "beat": "trophy",
+   "sfx": [
+    {
+     "sound": "sparkle ding (WINNER = TROPHY)",
+     "level": "mid",
+     "at_s": 6.06
+    },
+    {
+     "sound": "time-lapse ticks + whirr (the quiz)",
+     "level": "low",
+     "at_s": 7.34
+    },
+    {
+     "sound": "BZZT Ramesh (Q1)",
+     "level": "mid",
+     "at_s": 7.59
+    },
+    {
+     "sound": "ding ✅ (Q1)",
+     "level": "mid",
+     "at_s": 7.81
+    },
+    {
+     "sound": "BZZT Suresh (Q2)",
+     "level": "mid",
+     "at_s": 8.29
+    },
+    {
+     "sound": "ding ✅ (Q2)",
+     "level": "mid",
+     "at_s": 8.52
+    },
+    {
+     "sound": "wrong buzzer ❌ (Q3, the boss)",
+     "level": "high",
+     "at_s": 8.99
+    },
+    {
+     "sound": "score ticks (5 · 3 · 0)",
+     "level": "mid",
+     "at_s": 9.7
+    }
+   ],
+   "start_s": 4.639,
+   "dur_s": 2.506
+  },
+  {
+   "who": "manager",
+   "text": "ఆగండి! కొత్త రూల్... బాస్ పాయింట్స్ డబుల్!",
+   "say": "[irritated] ఆగండి! [slyly] కొత్త రూల్… బాస్ పాయింట్స్ డబుల్!",
+   "act": "losing badly, irritated, then sly as he invents a rule on the spot; stress on డబుల్",
+   "beat": "new_rule",
+   "sfx": [
+    {
+     "sound": "chip pop (NEW RULE)",
+     "level": "mid",
+     "at_s": 12.09
+    }
+   ],
+   "start_s": 10.546,
+   "dur_s": 2.912
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... సున్నాకి డబుల్ కూడా సున్నానే కదా!",
+   "say": "[innocently] సార్… [helpfully] సున్నాకి డబుల్ కూడా సున్నానే కదా!",
+   "act": "innocent and helpful, genuinely trying to help with the maths, no sarcasm at all; stress on సున్నానే",
+   "beat": "zero_double",
+   "sfx": [
+    {
+     "sound": "chip pop (0 x 2 = 0)",
+     "level": "mid",
+     "at_s": 15.24
+    },
+    {
+     "sound": "crickets (సున్నానే కదా!)",
+     "level": "mid",
+     "at_s": 16.17
+    },
+    {
+     "sound": "eye-twitch tinks (the boss)",
+     "level": "mid",
+     "at_s": 16.34
+    },
+    {
+     "sound": "follow pop",
+     "level": "mid",
+     "at_s": 16.76
+    },
+    {
+     "sound": "follow tap + ding",
+     "level": "mid",
+     "at_s": 17.24
+    }
+   ],
+   "start_s": 13.808,
+   "dur_s": 2.232
+  },
+  {
+   "who": "manager",
+   "text": "అయితే... లాస్ట్ క్వశ్చన్‌కి వంద పాయింట్స్!",
+   "say": "[desperately] అయితే… [grandly, slowly] లాస్ట్ క్వశ్చన్‌కి… వంద… పాయింట్స్!",
+   "act": "desperate, then grand and slow, savouring his idea; the number is వంద (VAN-da = 100, a full, open V and a clear N-D), with a small beat before and after it; NOT వెయ్యి, NOT 'one'; stress on వంద",
+   "beat": "last_question",
+   "sfx": [
+    {
+     "sound": "chip pop (LAST QUESTION)",
+     "level": "mid",
+     "at_s": 20.89
+    }
+   ],
+   "start_s": 18.639,
+   "dur_s": 3.493
+  },
+  {
+   "who": "manager",
+   "text": "బెస్ట్ మేనేజర్ ఎవరు?... నేనే!",
+   "say": "[like a quiz host] బెస్ట్ మేనేజర్ ఎవరు?… [proudly] నేనే!",
+   "act": "reading the question card like a quiz host, a short pause, then answering it himself instantly and proudly; stress on నేనే",
+   "beat": "best_manager",
+   "sfx": [
+    {
+     "sound": "drumroll (the last question)",
+     "level": "low",
+     "at_s": 22.63
+    },
+    {
+     "sound": "BZZT (his OWN buzzer)",
+     "level": "high",
+     "at_s": 23.88
+    },
+    {
+     "sound": "ding ✅ (నేనే!)",
+     "level": "mid",
+     "at_s": 24.94
+    },
+    {
+     "sound": "score roll 0 -> 100",
+     "level": "mid",
+     "at_s": 25.14
+    },
+    {
+     "sound": "ta-daa (BOSS 💯)",
+     "level": "high",
+     "at_s": 25.99
+    },
+    {
+     "sound": "whoosh (he lifts the trophy)",
+     "level": "mid",
+     "at_s": 26.24
+    }
+   ],
+   "start_s": 22.582,
+   "dur_s": 2.307
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... ఆ క్వశ్చన్ మీరే రాశారు!",
+   "say": "[calmly] సార్… [flatly] ఆ క్వశ్చన్ మీరే రాశారు!",
+   "act": "calm, tired, matter-of-fact; stress on మీరే",
+   "beat": "you_wrote_it",
+   "sfx": [],
+   "start_s": 26.889,
+   "dur_s": 1.541
+  },
+  {
+   "who": "manager",
+   "text": "రూల్స్ కూడా నేనే రాశా! ఫెయిర్ గేమ్!",
+   "say": "[smugly] రూల్స్ కూడా నేనే రాశా! [proudly] ఫెయిర్ గేమ్!",
+   "act": "smug and shameless, hugging the trophy; stress on రూల్స్ and ఫెయిర్",
+   "beat": "rules_too",
+   "sfx": [
+    {
+     "sound": "chip pop (RULES BY BOSS)",
+     "level": "mid",
+     "at_s": 29.03
+    },
+    {
+     "sound": "party popper + confetti (his own)",
+     "level": "high",
+     "at_s": 31.1
+    },
+    {
+     "sound": "brass fanfare (BEST TEAM PLAYER: ME!)",
+     "level": "mid",
+     "at_s": 31.45
+    },
+    {
+     "sound": "FAAAH (Ramesh + Suresh)",
+     "level": "max",
+     "at_s": 32.1
+    }
+   ],
+   "start_s": 28.78,
+   "dur_s": 2.173
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... తాను పట్టిన కుందేటికి... మూడే కాళ్లు!",
+   "say": "[deadpan] సార్… [slowly] తాను పట్టిన కుందేటికి… మూడే కాళ్లు!",
+   "act": "to the camera, calm, dry and slow like a knife, quoting an old Telugu proverb; every word clear; stress on కుందేటికి and మూడే",
+   "beat": "sametha_punch",
+   "sfx": [
+    {
+     "sound": "FREEZE: record scratch + flash pop",
+     "level": "max",
+     "at_s": 37.06
+    },
+    {
+     "sound": "pop (the rabbit appears)",
+     "level": "mid",
+     "at_s": 37.8
+    },
+    {
+     "sound": "count tink 1",
+     "level": "mid",
+     "at_s": 38.08
+    },
+    {
+     "sound": "count tink 2",
+     "level": "mid",
+     "at_s": 38.28
+    },
+    {
+     "sound": "count tink 3",
+     "level": "mid",
+     "at_s": 38.48
+    },
+    {
+     "sound": "notification ping (FUN FRIDAY REPORT card)",
+     "level": "mid",
+     "at_s": 38.23
+    },
+    {
+     "sound": "THUD-STAMP 'మూడే!' (THREE)",
+     "level": "max",
+     "at_s": 38.7
+    },
+    {
+     "sound": "4th-leg BOING (ignored)",
+     "level": "mid",
+     "at_s": 38.83
+    },
+    {
+     "sound": "laugh track (reaction)",
+     "level": "high",
+     "at_s": 38.63
+    },
+    {
+     "sound": "comedy sting: tuba bom-bom-ba-BOM (series)",
+     "level": "high",
+     "at_s": 38.98
+    },
+    {
+     "sound": "villain sting (NEXT FRIDAY: UMPIRE = BOSS)",
+     "level": "mid",
+     "at_s": 39.13
+    },
+    {
+     "sound": "ending card: whoosh + 3 STAMPS",
+     "level": "high",
+     "at_s": 39.78
+    }
+   ],
+   "start_s": 33.253,
+   "dur_s": 3.731
+  },
+  {
+   "who": "gopi",
+   "text": "మీ బాస్ కూడా ఇలాగే గెలుస్తారా? Colleague ని tag చేయండి!",
+   "say": "[playfully] మీ బాస్ కూడా ఇలాగే గెలుస్తారా? [mischievously] Colleague ని… tag చేయండి!",
+   "act": "a warm friend talking to the viewer, a small smile, no laugh before the words; బాస్ is BOSS (a clear S); Colleague is the English word KOL-eeg with a crisp K at the start, said clearly; a tiny beat, then tag చేయండి",
+   "beat": "gopi_tag",
+   "sfx": [
+    {
+     "sound": "comment-bubble pops",
+     "level": "mid",
+     "at_s": 45.28
+    },
+    {
+     "sound": "end-card sting",
+     "level": "mid",
+     "at_s": 45.47
+    }
+   ],
+   "start_s": 42.484,
+   "dur_s": 3.29
+  }
+ ],
+ "ending_text": "తాను పట్టిన కుందేటికి... మూడే కాళ్లు! 🐇 (\"THE RABBIT I CAUGHT HAS ONLY THREE LEGS!\" = I'M RIGHT, WHATEVER THE TRUTH)",
+ "sametha": {
+  "text": "తాను పట్టిన కుందేటికి మూడే కాళ్లు",
+  "spoken_as": "సార్... తాను పట్టిన కుందేటికి... మూడే కాళ్లు!",
+  "meaning": "'The rabbit I caught has only three legs' = said of a stubborn person who insists his own word must win, whatever the facts (te.wikibooks: 'తన మాటే చెల్లాలనే మొండి వాళ్ల గురించి')",
+  "source": "https://te.wikibooks.org/wiki/సామెతలు_-_త ; https://te.wikipedia.org/wiki/సామెతల_జాబితా"
+ },
+ "visual_plan": [
+  "0-1.0 s: the open office, FRIDAY 4 PM (wall clock), bunting; the FUN FRIDAY easel ('TEAM QUIZ ❓ / NO BOSS TODAY 😇 / 🏆 WINNER = TROPHY'); the QUIZ SCORE screen (RAMESH 0 · SURESH 0 · BOSS 0); Ramesh and Suresh at their desks with quiz buzzers; the manager with a clipboard next to the QUIZ MASTER podium (his own gold buzzer + the trophy); text hook '\"TODAY: NO BOSS, JUST FUN!\" …FRIDAY TEAM QUIZ 🏆', title 'బాస్ గెలవాల్సిందే! 🏆' a beat later",
+  "L1 the manager, grand: 'టీమ్! ఈ రోజు నేను బాస్ కాదు... మీ ఫ్రెండ్‌ని!' -> the green STAMP 'FUN FRIDAY / 😇 \"NO BOSS TODAY!\"' (camera punch-in)",
+  "L2 'క్విజ్‌లో ఎవరు గెలిచినా... ట్రోఫీ వాళ్ళదే!' -> he points at the trophy (glow), chip '🏆 WINNER TAKES THE TROPHY! ✨' with sparkles; Suresh claps",
+  "the quiz (time-lapse, clock 4:00 -> 4:45): Q1 Ramesh slams his red buzzer (BZZT!) ✅ ding; Q2 Suresh (blue) ✅; Q3 the boss answers ❌ (wrong buzzer, sweat); the scoreboard ticks to RAMESH 5 · SURESH 3 · BOSS 0",
+  "L3 'ఆగండి! కొత్త రూల్... బాస్ పాయింట్స్ డబుల్!' -> chip '📜 NEW RULE: BOSS POINTS DOUBLE!', the BOSS row flashes '0 x2'; Ramesh goes blank",
+  "L4 Suresh, innocently helpful: 'సార్... సున్నాకి డబుల్ కూడా సున్నానే కదా!' -> chip '0 × 2 = 0 🤓', board '0 x2 = 0' -> PUNCHLINE PAUSE: crickets, blank stares, the manager's eye twitch (close-up) + the silent follow tap",
+  "L5 'అయితే... లాస్ట్ క్వశ్చన్‌కి వంద పాయింట్స్!' -> he walks to the podium; chip '🔥 LAST QUESTION = 💯 POINTS'",
+  "L6 reading the card (chip '❓ \"WHO IS THE BEST MANAGER?\"', drumroll): 'బెస్ట్ మేనేజర్ ఎవరు?...' -> he slams HIS OWN gold buzzer (BZZT!) before Ramesh's hand moves -> 'నేనే!' (ding)",
+  "the scoreboard rolls BOSS 0 -> 💯 (slot ticks, ta-daa, chip 'BOSS: 0 → 💯 🏆'); he lifts the trophy over his head; Ramesh + Suresh gasp",
+  "L7 Ramesh, calm, pointing at the clipboard: 'సార్... ఆ క్వశ్చన్ మీరే రాశారు!'",
+  "L8 hugging the trophy: 'రూల్స్ కూడా నేనే రాశా! ఫెయిర్ గేమ్!' -> chip '✍️ QUESTION & RULES BY: BOSS'",
+  "he pops his own party popper (confetti) and garlands himself (chip '💐 BEST TEAM PLAYER: ME! 🏆', fanfare) -> FAAAH (Ramesh + Suresh, hands on heads, red burst)",
+  "L9 punch to camera: the sametha 'సార్... తాను పట్టిన కుందేటికి... మూడే కాళ్లు!' (over silence) -> FREEZE -> silence -> reaction: a cartoon rabbit with FOUR legs; a finger counts '1... 2... 3!' -> THUD-stamp 'మూడే! ✅' while the 4th leg wiggles with a '?' (boing); the card '📝 FUN FRIDAY REPORT · RAMESH 5 SURESH 3 BOSS 💯 · ప్రశ్న = బాస్ · రూల్స్ = బాస్ ✍️ · ట్రోఫీ = బాస్ దగ్గరే 🏆😅'; laugh, tuba sting; then '☝️ NEXT FRIDAY: CRICKET 🏏 · UMPIRE = BOSS 😈' (villain sting) = the loop -> ending card 'తాను పట్టిన కుందేటికి...' / 'మూడే కాళ్లు! 🐇' / '\"THE RABBIT I CAUGHT HAS ONLY THREE LEGS!\" = I'M RIGHT, WHATEVER THE TRUTH'",
+  "L10 Gopi badge + tag prompt ('మీ బాస్ కూడా ఇలాగే \"గెలుస్తారా?\" COLLEAGUE ని TAG చేయండి! 👇') + three comment bubbles -> end card 'SERIES: OFFICE POLITICS · EP 14', follow/subscribe"
+ ]
+}

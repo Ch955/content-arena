@@ -1,0 +1,72 @@
+{
+ "L0": {
+  "expected": "టీమ్! ఈ రోజు నేను బాస్ కాదు… మీ ఫ్రెండ్‌ని!",
+  "heard": "game, i roju nenu boss kadu, me friend ni.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L1": {
+  "expected": "క్విజ్‌లో ఎవరు గెలిచినా… ట్రోఫీ వాళ్ళదే!",
+  "heard": "quiz lo evaru gelichina trophy vaaladhe.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L2": {
+  "expected": "ఆగండి! కొత్త రూల్… బాస్ పాయింట్స్ డబుల్!",
+  "heard": "aagandi, kotha rule... boss points double.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L3": {
+  "expected": "సార్… సున్నాకి డబుల్ కూడా సున్నానే కదా!",
+  "heard": "sir, sunna ki double kooda sunna ne kada, aithe last question ki 100 points.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L4": {
+  "expected": "అయితే… లాస్ట్ క్వశ్చన్‌కి వంద పాయింట్స్!",
+  "heard": "best manager evaru? nene.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L5": {
+  "expected": "బెస్ట్ మేనేజర్ ఎవరు?… నేనే!",
+  "heard": "sir, aa question meere raasaru.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L6": {
+  "expected": "సార్… ఆ క్వశ్చన్ మీరే రాశారు!",
+  "heard": "rules kooda nene raasa, fair game sir.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L7": {
+  "expected": "రూల్స్ కూడా నేనే రాశా! ఫెయిర్ గేమ్!",
+  "heard": "thaanu pattina kundetiki moode kaallu.",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L8": {
+  "expected": "సార్… తాను పట్టిన కుందేటికి… మూడే కాళ్లు!",
+  "heard": "me boss kooda ilaage gelustara?",
+  "issue": "none",
+  "sim": 0.0,
+  "by": "gemini-3.5-flash-lite"
+ },
+ "L9": {
+  "expected": "మీ బాస్ కూడా ఇలాగే గెలుస్తారా? Colleague ని tag చేయండి!",
+  "heard": "colleague ni tag cheyandi.",
+  "issue": "none",
+  "sim": 0.36,
+  "by": "gemini-3.5-flash-lite"
+ }
+}
