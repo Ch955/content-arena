@@ -40,6 +40,9 @@ special-day reel is added only when the owner asks. The four types repeat in ord
 **From Mon 30 Nov 2026 (owner, 25 Nov): Office Politics every day** — the comedy series with Ramesh (hero), the
 same manager (villain) and Suresh (support), one episode a day at 7:30 AM (`OFFICE_START` in `schedule.py`; pillar
 `office-comedy`). The four-type rotation above is paused until the owner says otherwise.
+**On break from 10 Dec 2026 (owner, 8 Dec: "from tomorrow let's stop the reels… let's take a break"):** no new reels
+are made (the evening/morning office runs are paused) until the owner comes back with a new plan; approved rows still
+post through `publish.yml`.
 **Samethalu (owner, 4 Dec 2026, from the 5 Dec reel):** every reel says its point through a Telugu సామెత that
 matches the story instead of stating it directly — e.g. a character answers the manager with the proverb, or the
 ending card is the proverb ("ఆడలేక మద్దెల ఓడు అన్నట్టు…"). Use real, well-known traditional samethalu only (never invent
