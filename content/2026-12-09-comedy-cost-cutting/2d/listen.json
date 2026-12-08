@@ -1,0 +1,72 @@
+{
+ "L0": {
+  "expected": "టీమ్! కంపెనీ నష్టాల్లో ఉంది… ఈ రోజు నుంచి కాస్ట్ కటింగ్!",
+  "heard": "Team, company నష్టాల్లో ఉంది. ఈరోజు నుంచి cost cutting.",
+  "issue": "none",
+  "sim": 0.51,
+  "by": "gemini-3-flash-preview"
+ },
+ "L1": {
+  "expected": "ఫ్రీ టీ బంద్! ప్రింటర్ బంద్! AC కూడా బంద్!",
+  "heard": "Free tea బంద్, printer బంద్, AC కూడా బంద్.",
+  "issue": "none",
+  "sim": 0.56,
+  "by": "gemini-3-flash-preview"
+ },
+ "L2": {
+  "expected": "సార్… కనీసం ఫ్యాన్ అయినా వేయండి సార్!",
+  "heard": "Sir, కనీసం fan అయినా వేయండి Sir.",
+  "issue": "none",
+  "sim": 0.58,
+  "by": "gemini-3-flash-preview"
+ },
+ "L3": {
+  "expected": "ఫ్యాన్ ఎందుకు? చేతిలో ఫైల్ ఉందిగా!",
+  "heard": "Fan ఎందుకు? చేతిలో file ఉందిగా.",
+  "issue": "none",
+  "sim": 0.68,
+  "by": "gemini-3-flash-preview"
+ },
+ "L4": {
+  "expected": "సార్… ఇది ఏంటి సార్?",
+  "heard": "Sir, ఇదేంటి Sir?",
+  "issue": "none",
+  "sim": 0.37,
+  "by": "gemini-3-flash-preview"
+ },
+ "L5": {
+  "expected": "ఇది ఖర్చు కాదు… ఇన్వెస్ట్‌మెంట్!",
+  "heard": "ఇది ఖర్చు కాదు, investment.",
+  "issue": "none",
+  "sim": 0.5,
+  "by": "gemini-3-flash-preview"
+ },
+ "L6": {
+  "expected": "సార్… AC బంద్ అన్నారు కదా?",
+  "heard": "Sir, AC బంద్ అన్నారు కదా?",
+  "issue": "none",
+  "sim": 0.82,
+  "by": "gemini-3-flash-preview"
+ },
+ "L7": {
+  "expected": "ఆఫీస్‌కి బంద్… నా కుర్చీకి కాదు!",
+  "heard": "Office కి బంద్, నా కుర్చీకి కాదు.",
+  "issue": "none",
+  "sim": 0.78,
+  "by": "gemini-3-flash-preview"
+ },
+ "L8": {
+  "expected": "సార్… మింగ మెతుకు లేదు… మీసాలకి సంపెంగ నూనె!",
+  "heard": "Sir, మింగ మెతుకు లేదు, మీసాలకి సంపెంగ నూనె.",
+  "issue": "none",
+  "sim": 0.9,
+  "by": "gemini-3-flash-preview"
+ },
+ "L9": {
+  "expected": "మీ ఆఫీస్‌లో కూడా ఇంతేనా? Comment చేయండి!",
+  "heard": "మీ office లో కూడా ఇంతేనా? comment చేయండి.",
+  "issue": "none",
+  "sim": 0.83,
+  "by": "gemini-3-flash-preview"
+ }
+}

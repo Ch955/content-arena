@@ -1,0 +1,409 @@
+{
+ "integrated_lufs": -16.0,
+ "true_peak_dbtp": -3.5,
+ "lra": 6.2,
+ "master_gain_db": 3.4,
+ "max_gr_db": -6.51,
+ "cues": [
+  {
+   "cue": "STAMP: COST CUTTING",
+   "level": "high",
+   "t": 3.79,
+   "dur": 0.7,
+   "cue_peak_dbfs": -4.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "padlock CLUNK (free tea)",
+   "level": "mid",
+   "t": 5.45,
+   "dur": 0.55,
+   "cue_peak_dbfs": -12.9,
+   "mix_peak_in_window_dbfs": -4.4
+  },
+  {
+   "cue": "tape RIIIP (printer)",
+   "level": "mid",
+   "t": 6.24,
+   "dur": 0.35,
+   "cue_peak_dbfs": -10.1,
+   "mix_peak_in_window_dbfs": -5.2
+  },
+  {
+   "cue": "AC power-down",
+   "level": "mid",
+   "t": 7.61,
+   "dur": 0.6,
+   "cue_peak_dbfs": -10.5,
+   "mix_peak_in_window_dbfs": -6.2
+  },
+  {
+   "cue": "time-lapse ticks + whirr (the heat)",
+   "level": "low",
+   "t": 7.92,
+   "dur": 2.5,
+   "cue_peak_dbfs": -14.7,
+   "mix_peak_in_window_dbfs": -11.3
+  },
+  {
+   "cue": "heat shimmer drone",
+   "level": "low",
+   "t": 8.02,
+   "dur": 2.9,
+   "cue_peak_dbfs": -16.9,
+   "mix_peak_in_window_dbfs": -6.5
+  },
+  {
+   "cue": "chip pop (24° -> 36°)",
+   "level": "mid",
+   "t": 8.27,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.1,
+   "mix_peak_in_window_dbfs": -13.0
+  },
+  {
+   "cue": "file slap (into Suresh's hands)",
+   "level": "mid",
+   "t": 13.78,
+   "dur": 0.22,
+   "cue_peak_dbfs": -12.5,
+   "mix_peak_in_window_dbfs": -4.3
+  },
+  {
+   "cue": "chip pop (FILE = FREE FAN)",
+   "level": "mid",
+   "t": 13.97,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.2,
+   "mix_peak_in_window_dbfs": -4.3
+  },
+  {
+   "cue": "crickets (ఫైల్ ఉందిగా!)",
+   "level": "mid",
+   "t": 14.74,
+   "dur": 1.0,
+   "cue_peak_dbfs": -16.9,
+   "mix_peak_in_window_dbfs": -10.0
+  },
+  {
+   "cue": "file fanning fwip 1",
+   "level": "low",
+   "t": 14.86,
+   "dur": 0.22,
+   "cue_peak_dbfs": -21.7,
+   "mix_peak_in_window_dbfs": -15.8
+  },
+  {
+   "cue": "file fanning fwip 2",
+   "level": "low",
+   "t": 15.1,
+   "dur": 0.22,
+   "cue_peak_dbfs": -22.4,
+   "mix_peak_in_window_dbfs": -11.3
+  },
+  {
+   "cue": "file fanning fwip 3",
+   "level": "low",
+   "t": 15.34,
+   "dur": 0.22,
+   "cue_peak_dbfs": -21.6,
+   "mix_peak_in_window_dbfs": -10.0
+  },
+  {
+   "cue": "file fanning fwip 4",
+   "level": "low",
+   "t": 15.58,
+   "dur": 0.22,
+   "cue_peak_dbfs": -22.0,
+   "mix_peak_in_window_dbfs": -11.3
+  },
+  {
+   "cue": "follow pop",
+   "level": "mid",
+   "t": 15.18,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.1,
+   "mix_peak_in_window_dbfs": -11.3
+  },
+  {
+   "cue": "follow tap + ding",
+   "level": "mid",
+   "t": 15.66,
+   "dur": 0.5,
+   "cue_peak_dbfs": -13.8,
+   "mix_peak_in_window_dbfs": -11.3
+  },
+  {
+   "cue": "doorbell DING-DONG",
+   "level": "high",
+   "t": 16.21,
+   "dur": 1.0,
+   "cue_peak_dbfs": -8.4,
+   "mix_peak_in_window_dbfs": -7.1
+  },
+  {
+   "cue": "trolley rattle (the box rolls in)",
+   "level": "low",
+   "t": 16.41,
+   "dur": 0.8,
+   "cue_peak_dbfs": -16.3,
+   "mix_peak_in_window_dbfs": -7.1
+  },
+  {
+   "cue": "box POP (poof)",
+   "level": "high",
+   "t": 17.31,
+   "dur": 0.35,
+   "cue_peak_dbfs": -6.7,
+   "mix_peak_in_window_dbfs": -4.8
+  },
+  {
+   "cue": "ta-daa (the gold chair)",
+   "level": "high",
+   "t": 17.39,
+   "dur": 0.6,
+   "cue_peak_dbfs": -7.1,
+   "mix_peak_in_window_dbfs": -4.8
+  },
+  {
+   "cue": "sparkle (the chair)",
+   "level": "mid",
+   "t": 17.56,
+   "dur": 0.5,
+   "cue_peak_dbfs": -13.6,
+   "mix_peak_in_window_dbfs": -6.2
+  },
+  {
+   "cue": "ooh (the chair)",
+   "level": "mid",
+   "t": 17.61,
+   "dur": 1.3,
+   "cue_peak_dbfs": -7.9,
+   "mix_peak_in_window_dbfs": -6.2
+  },
+  {
+   "cue": "cushion pfff (he sinks in)",
+   "level": "mid",
+   "t": 20.61,
+   "dur": 0.4,
+   "cue_peak_dbfs": -12.2,
+   "mix_peak_in_window_dbfs": -6.4
+  },
+  {
+   "cue": "chip pop (INVESTMENT)",
+   "level": "mid",
+   "t": 21.69,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.2,
+   "mix_peak_in_window_dbfs": -7.4
+  },
+  {
+   "cue": "chair button beep",
+   "level": "mid",
+   "t": 22.82,
+   "dur": 0.12,
+   "cue_peak_dbfs": -23.2,
+   "mix_peak_in_window_dbfs": -15.7
+  },
+  {
+   "cue": "massage motor BRRRR",
+   "level": "mid",
+   "t": 22.97,
+   "dur": 1.65,
+   "cue_peak_dbfs": -10.0,
+   "mix_peak_in_window_dbfs": -7.5
+  },
+  {
+   "cue": "motor under the lines (quiet)",
+   "level": "low",
+   "t": 24.62,
+   "dur": 4.82,
+   "cue_peak_dbfs": -16.6,
+   "mix_peak_in_window_dbfs": -5.0
+  },
+  {
+   "cue": "the chair's AC: whoosh + frost sparkle",
+   "level": "mid",
+   "t": 23.32,
+   "dur": 0.5,
+   "cue_peak_dbfs": -13.3,
+   "mix_peak_in_window_dbfs": -7.6
+  },
+  {
+   "cue": "chip pop (AC: OFFICE ❌ BOSS CHAIR ✅)",
+   "level": "mid",
+   "t": 28.7,
+   "dur": 0.2,
+   "cue_peak_dbfs": -17.2,
+   "mix_peak_in_window_dbfs": -6.5
+  },
+  {
+   "cue": "hydraulic lift whirr",
+   "level": "high",
+   "t": 29.45,
+   "dur": 0.9,
+   "cue_peak_dbfs": -4.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "crown: sparkle + brass (KING OF COST CUTTING)",
+   "level": "high",
+   "t": 30.15,
+   "dur": 0.55,
+   "cue_peak_dbfs": -13.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "FAAAH (Ramesh + Suresh)",
+   "level": "max",
+   "t": 30.65,
+   "dur": 1.2,
+   "cue_peak_dbfs": -3.5,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "FREEZE: record scratch + flash pop",
+   "level": "max",
+   "t": 35.75,
+   "dur": 0.3,
+   "cue_peak_dbfs": -3.6,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "bottle tilt (whoosh)",
+   "level": "low",
+   "t": 36.55,
+   "dur": 0.25,
+   "cue_peak_dbfs": -21.2,
+   "mix_peak_in_window_dbfs": -20.4
+  },
+  {
+   "cue": "oil drop BLOOP",
+   "level": "mid",
+   "t": 36.94,
+   "dur": 0.22,
+   "cue_peak_dbfs": -19.9,
+   "mix_peak_in_window_dbfs": -5.6
+  },
+  {
+   "cue": "moustache gleam TING",
+   "level": "high",
+   "t": 37.02,
+   "dur": 0.4,
+   "cue_peak_dbfs": -10.9,
+   "mix_peak_in_window_dbfs": -5.6
+  },
+  {
+   "cue": "THUD-STAMP (the plate: one grain)",
+   "level": "max",
+   "t": 37.42,
+   "dur": 0.6,
+   "cue_peak_dbfs": -7.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "laugh track (reaction)",
+   "level": "high",
+   "t": 37.37,
+   "dur": 2.2,
+   "cue_peak_dbfs": -10.0,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comedy sting: tuba bom-bom-ba-BOM (series)",
+   "level": "high",
+   "t": 37.72,
+   "dur": 1.35,
+   "cue_peak_dbfs": -6.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "villain sting (NEXT WEEK: TEAM CHAIRS -> STOOLS)",
+   "level": "mid",
+   "t": 37.97,
+   "dur": 0.9,
+   "cue_peak_dbfs": -12.4,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "ending card: whoosh + 3 STAMPS",
+   "level": "high",
+   "t": 38.87,
+   "dur": 1.9,
+   "cue_peak_dbfs": -3.3,
+   "mix_peak_in_window_dbfs": -3.5
+  },
+  {
+   "cue": "comment-bubble pops",
+   "level": "mid",
+   "t": 43.44,
+   "dur": 0.5,
+   "cue_peak_dbfs": -19.1,
+   "mix_peak_in_window_dbfs": -6.0
+  },
+  {
+   "cue": "end-card sting",
+   "level": "mid",
+   "t": 43.41,
+   "dur": 1.1,
+   "cue_peak_dbfs": -15.0,
+   "mix_peak_in_window_dbfs": -6.0
+  }
+ ],
+ "voices": [
+  {
+   "line": 0,
+   "who": "manager",
+   "final_peak_dbfs": -6.3
+  },
+  {
+   "line": 1,
+   "who": "manager",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 2,
+   "who": "suresh",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 3,
+   "who": "manager",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 4,
+   "who": "ramesh",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 5,
+   "who": "manager",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 6,
+   "who": "suresh",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 7,
+   "who": "manager",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 8,
+   "who": "ramesh",
+   "final_peak_dbfs": -5.6
+  },
+  {
+   "line": 9,
+   "who": "gopi",
+   "final_peak_dbfs": -5.6
+  }
+ ],
+ "music_bed_peak_under_voice_dbfs": -22.2,
+ "music_bed_peak_open_dbfs": -12.6,
+ "silence_before_punch_s": 0.3,
+ "silence_max_abs": 0.0
+}

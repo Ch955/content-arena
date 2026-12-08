@@ -1,0 +1,48 @@
+voice phone-band 50 ms RMS p90 (pre-master): -21.6 dBFS
+pre: I=-18.4 LUFS TP=-0.5 dBTP | gain +3.4 dB | final: I=-16.0 LUFS TP=-3.5 dBTP LRA=6.2 | max limiter GR -6.5 dB
+    3.79  high   -4.0  STAMP: COST CUTTING
+    5.45  mid   -12.9  padlock CLUNK (free tea)
+    6.24  mid   -10.1  tape RIIIP (printer)
+    7.61  mid   -10.5  AC power-down
+    7.92  low   -14.7  time-lapse ticks + whirr (the heat)
+    8.02  low   -16.9  heat shimmer drone
+    8.27  mid   -17.1  chip pop (24° -> 36°)
+   13.78  mid   -12.5  file slap (into Suresh's hands)
+   13.97  mid   -17.2  chip pop (FILE = FREE FAN)
+   14.74  mid   -16.9  crickets (ఫైల్ ఉందిగా!)
+   14.86  low   -21.7  file fanning fwip 1
+   15.10  low   -22.4  file fanning fwip 2
+   15.34  low   -21.6  file fanning fwip 3
+   15.58  low   -22.0  file fanning fwip 4
+   15.18  mid   -17.1  follow pop
+   15.66  mid   -13.8  follow tap + ding
+   16.21  high   -8.4  doorbell DING-DONG
+   16.41  low   -16.3  trolley rattle (the box rolls in)
+   17.31  high   -6.7  box POP (poof)
+   17.39  high   -7.1  ta-daa (the gold chair)
+   17.56  mid   -13.6  sparkle (the chair)
+   17.61  mid    -7.9  ooh (the chair)
+   20.61  mid   -12.2  cushion pfff (he sinks in)
+   21.69  mid   -17.2  chip pop (INVESTMENT)
+   22.82  mid   -23.2  chair button beep
+   22.97  mid   -10.0  massage motor BRRRR
+   24.62  low   -16.6  motor under the lines (quiet)
+   23.32  mid   -13.3  the chair's AC: whoosh + frost sparkle
+   28.70  mid   -17.2  chip pop (AC: OFFICE ❌ BOSS CHAIR ✅)
+   29.45  high   -4.3  hydraulic lift whirr
+   30.15  high  -13.6  crown: sparkle + brass (KING OF COST CUTTING)
+   30.65  max    -3.5  FAAAH (Ramesh + Suresh)
+   35.75  max    -3.6  FREEZE: record scratch + flash pop
+   36.55  low   -21.2  bottle tilt (whoosh)
+   36.94  mid   -19.9  oil drop BLOOP
+   37.02  high  -10.9  moustache gleam TING
+   37.42  max    -7.0  THUD-STAMP (the plate: one grain)
+   37.37  high  -10.0  laugh track (reaction)
+   37.72  high   -6.3  comedy sting: tuba bom-bom-ba-BOM (series)
+   37.97  mid   -12.4  villain sting (NEXT WEEK: TEAM CHAIRS -> STOOLS)
+   38.87  high   -3.3  ending card: whoosh + 3 STAMPS
+   43.44  mid   -19.1  comment-bubble pops
+   43.41  mid   -15.0  end-card sting
+voice peaks: [-6.3, -5.6, -5.6, -5.6, -5.6, -5.6, -5.6, -5.6, -5.6, -5.6] | bed under voice -22.2 open -12.6
+silence 0.3 s, max 0.0
+mix ok 45.31

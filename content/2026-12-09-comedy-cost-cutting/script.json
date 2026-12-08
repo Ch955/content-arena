@@ -1,0 +1,351 @@
+{
+ "lines": [
+  {
+   "who": "manager",
+   "text": "టీమ్! కంపెనీ నష్టాల్లో ఉంది... ఈ రోజు నుంచి కాస్ట్ కటింగ్!",
+   "say": "[gravely] టీమ్! కంపెనీ నష్టాల్లో ఉంది… [firmly] ఈ రోజు నుంచి కాస్ట్ కటింగ్!",
+   "act": "grave and dramatic like a leader announcing a crisis, hand on heart; then firm; stress on నష్టాల్లో and కాస్ట్ కటింగ్",
+   "beat": "memo_stamp",
+   "sfx": [
+    {
+     "sound": "STAMP: COST CUTTING",
+     "level": "high",
+     "at_s": 3.79
+    }
+   ],
+   "start_s": 1.0,
+   "dur_s": 3.294
+  },
+  {
+   "who": "manager",
+   "text": "ఫ్రీ టీ బంద్! ప్రింటర్ బంద్! AC కూడా బంద్!",
+   "say": "[strictly] ఫ్రీ టీ బంద్! ప్రింటర్ బంద్! [firmly] AC కూడా బంద్!",
+   "act": "strict and quick, like ticking items off a list, a tiny beat after each బంద్; stress on each బంద్",
+   "beat": "tea_printer_ac_off",
+   "sfx": [
+    {
+     "sound": "padlock CLUNK (free tea)",
+     "level": "mid",
+     "at_s": 5.45
+    },
+    {
+     "sound": "tape RIIIP (printer)",
+     "level": "mid",
+     "at_s": 6.24
+    },
+    {
+     "sound": "AC power-down",
+     "level": "mid",
+     "at_s": 7.61
+    },
+    {
+     "sound": "time-lapse ticks + whirr (the heat)",
+     "level": "low",
+     "at_s": 7.92
+    },
+    {
+     "sound": "heat shimmer drone",
+     "level": "low",
+     "at_s": 8.02
+    },
+    {
+     "sound": "chip pop (24° -> 36°)",
+     "level": "mid",
+     "at_s": 8.27
+    }
+   ],
+   "start_s": 4.644,
+   "dur_s": 3.123
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... కనీసం ఫ్యాన్ అయినా వేయండి సార్!",
+   "say": "[meekly] సార్… [pleading] కనీసం ఫ్యాన్ అయినా వేయండి సార్!",
+   "act": "sweating, meek and pleading, almost whining, very polite; stress on ఫ్యాన్",
+   "beat": "fan_plea",
+   "sfx": [],
+   "start_s": 10.566,
+   "dur_s": 2.026
+  },
+  {
+   "who": "manager",
+   "text": "ఫ్యాన్ ఎందుకు? చేతిలో ఫైల్ ఉందిగా!",
+   "say": "[dismissively] ఫ్యాన్ ఎందుకు? [briskly] చేతిలో ఫైల్ ఉందిగా!",
+   "act": "brisk and dismissive, as if it is obvious; stress on ఫైల్",
+   "beat": "file_punch",
+   "sfx": [
+    {
+     "sound": "file slap (into Suresh's hands)",
+     "level": "mid",
+     "at_s": 13.78
+    },
+    {
+     "sound": "chip pop (FILE = FREE FAN)",
+     "level": "mid",
+     "at_s": 13.97
+    },
+    {
+     "sound": "crickets (ఫైల్ ఉందిగా!)",
+     "level": "mid",
+     "at_s": 14.74
+    },
+    {
+     "sound": "file fanning fwip 1",
+     "level": "low",
+     "at_s": 14.86
+    },
+    {
+     "sound": "file fanning fwip 2",
+     "level": "low",
+     "at_s": 15.1
+    },
+    {
+     "sound": "file fanning fwip 3",
+     "level": "low",
+     "at_s": 15.34
+    },
+    {
+     "sound": "file fanning fwip 4",
+     "level": "low",
+     "at_s": 15.58
+    },
+    {
+     "sound": "follow pop",
+     "level": "mid",
+     "at_s": 15.18
+    },
+    {
+     "sound": "follow tap + ding",
+     "level": "mid",
+     "at_s": 15.66
+    },
+    {
+     "sound": "doorbell DING-DONG",
+     "level": "high",
+     "at_s": 16.21
+    },
+    {
+     "sound": "trolley rattle (the box rolls in)",
+     "level": "low",
+     "at_s": 16.41
+    },
+    {
+     "sound": "box POP (poof)",
+     "level": "high",
+     "at_s": 17.31
+    },
+    {
+     "sound": "ta-daa (the gold chair)",
+     "level": "high",
+     "at_s": 17.39
+    },
+    {
+     "sound": "sparkle (the chair)",
+     "level": "mid",
+     "at_s": 17.56
+    },
+    {
+     "sound": "ooh (the chair)",
+     "level": "mid",
+     "at_s": 17.61
+    }
+   ],
+   "start_s": 12.942,
+   "dur_s": 1.666
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... ఇది ఏంటి సార్?",
+   "say": "[flatly] సార్… [suspiciously] ఇది ఏంటి సార్?",
+   "act": "calm, flat, suspicious, staring at the giant gold chair; stress on ఇది",
+   "beat": "what_is_this",
+   "sfx": [],
+   "start_s": 18.808,
+   "dur_s": 1.106
+  },
+  {
+   "who": "manager",
+   "text": "ఇది ఖర్చు కాదు... ఇన్వెస్ట్‌మెంట్!",
+   "say": "[smugly] ఇది ఖర్చు కాదు… [blissfully] ఇన్వెస్ట్‌మెంట్!",
+   "act": "sinking into a soft chair, smug and blissful, like a CEO giving a wise lesson; stress on ఖర్చు కాదు and ఇన్వెస్ట్‌మెంట్",
+   "beat": "investment",
+   "sfx": [
+    {
+     "sound": "cushion pfff (he sinks in)",
+     "level": "mid",
+     "at_s": 20.61
+    },
+    {
+     "sound": "chip pop (INVESTMENT)",
+     "level": "mid",
+     "at_s": 21.69
+    },
+    {
+     "sound": "chair button beep",
+     "level": "mid",
+     "at_s": 22.82
+    },
+    {
+     "sound": "massage motor BRRRR",
+     "level": "mid",
+     "at_s": 22.97
+    },
+    {
+     "sound": "the chair's AC: whoosh + frost sparkle",
+     "level": "mid",
+     "at_s": 23.32
+    }
+   ],
+   "start_s": 20.414,
+   "dur_s": 2.258
+  },
+  {
+   "who": "suresh",
+   "text": "సార్... AC బంద్ అన్నారు కదా?",
+   "say": "[innocently] సార్… [confused] AC బంద్ అన్నారు కదా?",
+   "act": "innocent and confused, sweating, genuinely asking; stress on బంద్",
+   "beat": "ac_question",
+   "sfx": [
+    {
+     "sound": "motor under the lines (quiet)",
+     "level": "low",
+     "at_s": 24.62
+    }
+   ],
+   "start_s": 24.672,
+   "dur_s": 1.69
+  },
+  {
+   "who": "manager",
+   "text": "ఆఫీస్‌కి బంద్... నా కుర్చీకి కాదు!",
+   "say": "[relaxed] ఆఫీస్‌కి బంద్… [shamelessly] నా కుర్చీకి కాదు!",
+   "act": "eyes closed, relaxed and shameless, enjoying the cool air; stress on ఆఫీస్‌కి and కుర్చీకి",
+   "beat": "not_for_my_chair",
+   "sfx": [
+    {
+     "sound": "chip pop (AC: OFFICE ❌ BOSS CHAIR ✅)",
+     "level": "mid",
+     "at_s": 28.7
+    },
+    {
+     "sound": "hydraulic lift whirr",
+     "level": "high",
+     "at_s": 29.45
+    },
+    {
+     "sound": "crown: sparkle + brass (KING OF COST CUTTING)",
+     "level": "high",
+     "at_s": 30.15
+    },
+    {
+     "sound": "FAAAH (Ramesh + Suresh)",
+     "level": "max",
+     "at_s": 30.65
+    }
+   ],
+   "start_s": 26.812,
+   "dur_s": 2.483
+  },
+  {
+   "who": "ramesh",
+   "text": "సార్... మింగ మెతుకు లేదు... మీసాలకి సంపెంగ నూనె!",
+   "say": "[deadpan] సార్… [slowly] మింగ మెతుకు లేదు… మీసాలకి సంపెంగ నూనె!",
+   "act": "to the camera, calm, dry and slow like a knife, quoting an old Telugu proverb; every word clear; stress on మెతుకు and సంపెంగ నూనె",
+   "beat": "sametha_punch",
+   "sfx": [
+    {
+     "sound": "FREEZE: record scratch + flash pop",
+     "level": "max",
+     "at_s": 35.75
+    },
+    {
+     "sound": "bottle tilt (whoosh)",
+     "level": "low",
+     "at_s": 36.55
+    },
+    {
+     "sound": "oil drop BLOOP",
+     "level": "mid",
+     "at_s": 36.94
+    },
+    {
+     "sound": "moustache gleam TING",
+     "level": "high",
+     "at_s": 37.02
+    },
+    {
+     "sound": "THUD-STAMP (the plate: one grain)",
+     "level": "max",
+     "at_s": 37.42
+    },
+    {
+     "sound": "laugh track (reaction)",
+     "level": "high",
+     "at_s": 37.37
+    },
+    {
+     "sound": "comedy sting: tuba bom-bom-ba-BOM (series)",
+     "level": "high",
+     "at_s": 37.72
+    },
+    {
+     "sound": "villain sting (NEXT WEEK: TEAM CHAIRS -> STOOLS)",
+     "level": "mid",
+     "at_s": 37.97
+    },
+    {
+     "sound": "ending card: whoosh + 3 STAMPS",
+     "level": "high",
+     "at_s": 38.87
+    }
+   ],
+   "start_s": 31.895,
+   "dur_s": 3.777
+  },
+  {
+   "who": "gopi",
+   "text": "మీ ఆఫీస్‌లో కూడా ఇంతేనా? Comment చేయండి!",
+   "say": "[playfully] మీ ఆఫీస్‌లో కూడా ఇంతేనా? [warmly] Comment చేయండి!",
+   "act": "laughing with the viewer, then a friendly nudge (clear, not a whisper); say Comment clearly",
+   "beat": "cta_comment",
+   "sfx": [
+    {
+     "sound": "comment-bubble pops",
+     "level": "mid",
+     "at_s": 43.44
+    },
+    {
+     "sound": "end-card sting",
+     "level": "mid",
+     "at_s": 43.41
+    }
+   ],
+   "start_s": 41.672,
+   "dur_s": 2.043
+  }
+ ],
+ "ending_text": "మింగ మెతుకు లేదు... మీసాలకి సంపెంగ నూనె! ✨ (\"NO RICE TO SWALLOW, YET PERFUMED OIL FOR THE MOUSTACHE!\" = NO MONEY FOR BASICS, ALL MONEY FOR SHOW)",
+ "sametha": {
+  "text": "మింగ మెతుకు లేదు మీసాలకి సంపెంగ నూనె",
+  "spoken_as": "సార్... మింగ మెతుకు లేదు... మీసాలకి సంపెంగ నూనె!",
+  "meaning": "'Not a grain of rice to swallow, yet champak (sampenga) oil for the moustache' = spending on show while the basics are missing; said of someone not content with what they have, who wants luxuries (te.wikibooks: 'తినటానికి తిండి లేనపుడు మీసాలకి సంపెంగ నూనె కావాలనడం వినేవారికి హాస్యాస్పదంగా ఉంటుంది')",
+  "source": "https://te.wikibooks.org/wiki/సామెతలు_-_మ ; https://te.wikipedia.org/wiki/సామెతల_జాబితా"
+ },
+ "visual_plan": [
+  "0-1.0 s: the open office, MONDAY 10 AM (wall clock); the MEMO notice board ('💸 COST CUTTING / ☕ FREE TEA / 🖨️ PRINTER / ❄️ AC'), the wall AC (24°), the FREE TEA machine, the printer on Ramesh's desk; the manager with a clipboard; text hook '\"THE COMPANY IS IN LOSS!\" …COST CUTTING 💸', title 'కాస్ట్ కటింగ్! 💸' a beat later",
+  "L1 the manager, grave, hand on heart: 'టీమ్! కంపెనీ నష్టాల్లో ఉంది... ఈ రోజు నుంచి కాస్ట్ కటింగ్!' -> the red STAMP 'MONDAY MEMO / 💸 COST CUTTING!' (camera punch-in)",
+  "L2 'ఫ్రీ టీ బంద్! ప్రింటర్ బంద్! AC కూడా బంద్!' -> on each బంద్: a padlock + chain on the tea machine (CLUNK), OUT OF ORDER tape on the printer (RIIIP), the AC display goes OFF (power-down); chips '☕ FREE TEA ❌', '🖨️ PRINTER ❌', '❄️ AC ❌'; the memo items get red crosses",
+  "the heat montage (2.8 s): the clock runs to 1 PM, a warm haze, '🌡️ 24° → 36° 🥵', both sweat (drops), Suresh fans with his hand, Ramesh wipes his forehead",
+  "L3 Suresh, meek, hands together: 'సార్... కనీసం ఫ్యాన్ అయినా వేయండి సార్!'",
+  "L4 the manager slaps a FILE into his hands: 'ఫ్యాన్ ఎందుకు? చేతిలో ఫైల్ ఉందిగా!' -> chip '📁 FILE = FREE FAN 🌀'; crickets, blank stares, Suresh fans himself with the file (fwip fwip); silent follow tap",
+  "DING-DONG: a giant box on a trolley ('📦 DELIVERY · BOSS CABIN 👑 · 💰💰💰 · FRAGILE') rolls to the cabin and pops open: a gold-and-maroon MASSAGE CHAIR with its own AC vent, buttons, a cup holder (ta-daa, sparkle, 'ooh'); chip '👑 PREMIUM MASSAGE CHAIR ✨'",
+  "L5 Ramesh, flat: 'సార్... ఇది ఏంటి సార్?' (the boss walks to the chair)",
+  "L6 he sinks in (cushion pfff): 'ఇది ఖర్చు కాదు... ఇన్వెస్ట్‌మెంట్!' -> chip '📈 \"NOT EXPENSE: INVESTMENT!\"'",
+  "he presses a button: the massage (BRRRR, the chair shakes) + its own AC blows snowflakes on him; chip '💆 MASSAGE: ON · ❄️ CHAIR AC: ON'",
+  "L7 Suresh, sweating: 'సార్... AC బంద్ అన్నారు కదా?'",
+  "L8 eyes shut, shameless: 'ఆఫీస్‌కి బంద్... నా కుర్చీకి కాదు!' -> chip '❄️ AC: OFFICE ❌ · BOSS CHAIR ✅'",
+  "the chair rises like a throne (hydraulic whirr), a gold crown pops up, a disco ball + beams (chip '👑 KING OF COST CUTTING!', brass) -> FAAAH (Ramesh + Suresh, hands on heads, red burst)",
+  "L9 punch to camera: the sametha 'సార్... మింగ మెతుకు లేదు... మీసాలకి సంపెంగ నూనె!' (over silence) -> FREEZE -> silence -> reaction: zoom on the boss's moustache; a gold bottle of సంపెంగ నూనె tips, a drop lands (bloop), the moustache gleams (TING); chip 'బాస్ మీసాలకి: సంపెంగ నూనె ✨'; THUD: a plate with ONE rice grain 'టీమ్‌కి: ఒక్క మెతుకు 🍚'; laugh, tuba sting; then '☝️ NEXT WEEK: TEAM CHAIRS → STOOLS 🪑 😈' (villain sting) = the loop -> ending card 'మింగ మెతుకు లేదు...' / 'మీసాలకి సంపెంగ నూనె! ✨' / '\"NO RICE TO SWALLOW, YET PERFUMED OIL FOR THE MOUSTACHE!\" = NO MONEY FOR BASICS, ALL MONEY FOR SHOW'",
+  "L10 Gopi badge + comment prompt ('మీ ఆఫీస్‌లో కూడా ఇంతేనా? 🤔 COMMENT చేయండి! 👇') + three comment bubbles -> end card 'SERIES: OFFICE POLITICS · EP 15', follow/subscribe"
+ ]
+}
